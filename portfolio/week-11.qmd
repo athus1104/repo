@@ -789,13 +789,41 @@ Untuk menindaklanjuti usulan Kafka, saya merangkum titik sepakat (jam 20.00 dan 
 
 **Kaitan dengan minggu ini:** Dissent dari Kafka kini ditindaklanjuti dengan opsi kompromi, bukan diabaikan atau diputuskan sepihak. Dua dari tiga pihak (saya dan Rasya) sudah setuju. Decision record baru lengkap setelah Kafka, sebagai pihak yang menyampaikan dissent, menyatakan apakah kompromi ini sesuai dengan kepentingannya.
 
+### Persetujuan Kafka dan Decision Record (12 November 2026, 21.46–21.47)
+
+Karena Kafka belum menanggapi kompromi, saya menandainya dan menanyakan langsung, lalu menutup diskusi dengan rangkuman keputusan.
+
+![Persetujuan Kafka atas kompromi dan rangkuman keputusan](images/evidence/grup-2026-11-12-decision-record.jpg)
+
+**Pesan saya (21.46):** "@Kafka gimana bre, kompromi tiap hari sampai besok terus 2 hari sekali oke gak buat lu? Kan lu yang usul 😄"
+
+**Jawaban Kafka (21.46, dikutip apa adanya):** "iya astuss", yang saya pahami sebagai persetujuan.
+
+**Decision record (21.47):** "Oke fix ya: cek progres jam 8 malem, tiap hari sampai 13 Nov, mulai 14 Nov jadi 2 hari sekali. Pin tetap. Tanggal 15 kita evaluasi bareng."
+
+| Keputusan | Isi | Disetujui |
+|---|---|---|
+| Jam cek progres | 20.00 WIB | Kafka, Rasya, saya |
+| Frekuensi | Setiap hari sampai 13 November 2026; mulai 14 November 2026 setiap 2 hari | Rasya ("s7", 21.41), Kafka ("iya astuss", 21.46), saya (pengusul) |
+| Pesan pin | Tetap dipakai | Kafka dan Rasya (12 November, 21.35) |
+| Evaluasi | Bersama pada 15 November 2026 | Diumumkan sejak 9 November |
+| Owner pengingat | Saya | Sesuai agreement 8 November |
+
+**Yang bisa dan tidak bisa saya simpulkan:**
+
+- Kompromi frekuensi kini disetujui ketiga anggota grup, termasuk Kafka sebagai pihak yang menyampaikan dissent.
+- Pesan rangkuman keputusan masih bercentang abu-abu saat screenshot diambil, artinya belum dibaca. Belum ada tanggapan atas rangkuman itu sendiri.
+- Ada pesan antara pukul 21.41 dan 21.46 (termasuk pesan saya "siap" pukul 21.45) yang hanya terlihat sebagian dan tidak saya gunakan sebagai evidence.
+
+**Kaitan dengan minggu ini:** Siklus negosiasi multi-pihak lengkap dalam satu malam: dissent muncul (Kafka, 21.35), opsi kompromi diajukan (21.41), kedua pihak lain menyetujui (Rasya 21.41, Kafka 21.46), lalu keputusan dicatat sebagai decision record (21.47). Kepentingan Kafka (cek progres tidak terlalu sering) terpenuhi setelah deadline internal, sementara kebutuhan kelompok untuk memantau progres menjelang deadline tetap terjaga.
+
 ### Perubahan yang Saya Lakukan
 
 | Bagian yang dikritik | Perubahan | Status |
 |---|---|---|
 | Negosiasi multi-pihak hanya berupa skenario | Saya memfasilitasi diskusi nyata dengan ketua, penanggung jawab tugas, dan perwakilan anggota (atau teman sekelas sebagai pihak eksternal) | Berjalan: usulan dibuka ke grup (9 November 2026); Rasya ditanya langsung dan menyatakan setuju beserta alasannya (10 November 2026); Kafka mengusulkan frekuensi cek progres 2–3 hari sekali (12 November 2026); evaluasi bersama 15 November 2026 belum terjadi |
-| Dissent belum divalidasi oleh pihak yang menyampaikannya | Catatan dissent dikirim ke pihak terkait untuk dikonfirmasi apakah rumusannya sudah sesuai | Dissent pertama muncul 12 November 2026 (Kafka: cek progres 2–3 hari sekali); kompromi sudah diajukan (harian sampai 13 November, lalu 2 hari sekali); tanggapan Kafka belum ada |
-| Decision record belum disetujui stakeholder | Decision record dibagikan ke grup dan konfirmasi tiap pihak didokumentasikan | Sebagian: uji coba disetujui ketua (8 November 2026) dan Rasya (10 November 2026); kompromi frekuensi cek progres diajukan 12 November 2026 dan disetujui Rasya, Kafka belum menanggapi; decision record final menunggu evaluasi 15 November 2026 |
+| Dissent belum divalidasi oleh pihak yang menyampaikannya | Catatan dissent dikirim ke pihak terkait untuk dikonfirmasi apakah rumusannya sudah sesuai | Dissent pertama muncul 12 November 2026 (Kafka: cek progres 2–3 hari sekali); kompromi (harian sampai 13 November, lalu 2 hari sekali) disetujui Kafka sebagai pihak yang menyampaikan dissent (12 November 2026) |
+| Decision record belum disetujui stakeholder | Decision record dibagikan ke grup dan konfirmasi tiap pihak didokumentasikan | Sebagian: uji coba disetujui ketua (8 November 2026) dan Rasya (10 November 2026); decision record frekuensi cek progres disetujui ketiga anggota (12 November 2026); keputusan lanjut/ubah/stop menunggu evaluasi 15 November 2026 |
 
 ### Pesan untuk Memperoleh Konfirmasi Target
 
@@ -819,9 +847,10 @@ Untuk mengonfirmasi catatan percakapan setelah kelas, saya mengirim pesan beriku
 | Screenshot pendapat Rasya tentang mekanisme | **Sudah dikumpulkan (10 November 2026)**: setuju jam 20.00 dan pesan pin, tanpa usul perubahan atau keberatan | `images/evidence/grup-2026-11-10-tanggapan-rasya.webp` |
 | Screenshot partisipasi Rasya pada cek progres 12 November | **Sudah dikumpulkan (12 November 2026)**; belum berpendapat tentang mekanisme | `images/evidence/grup-2026-11-12-cek-progres.jpg` |
 | Screenshot pendapat Kafka dan Rasya tentang mekanisme | **Sudah dikumpulkan (12 November 2026)**: sepakat jam 20.00 dan pin; Kafka mengusulkan frekuensi 2–3 hari sekali | `images/evidence/grup-2026-11-12-pendapat-mekanisme.jpg` |
-| Screenshot usulan kompromi frekuensi dan persetujuan Rasya | **Sebagian (12 November 2026)**: Rasya setuju, Kafka belum | `images/evidence/grup-2026-11-12-kompromi-frekuensi.jpg` |
+| Screenshot usulan kompromi frekuensi dan persetujuan Rasya | **Sudah dikumpulkan (12 November 2026)**: Rasya setuju (21.41) | `images/evidence/grup-2026-11-12-kompromi-frekuensi.jpg` |
+| Screenshot persetujuan Kafka dan decision record | **Sudah dikumpulkan (12 November 2026)**: disetujui ketiga anggota | `images/evidence/grup-2026-11-12-decision-record.jpg` |
 | Transkrip atau rekaman diskusi multi-pihak (dengan izin) | Belum dikumpulkan | `images/evidence/w11-transkrip-diskusi.png` (rencana nama file) |
-| Screenshot konfirmasi decision record dari tiap pihak | Belum dikumpulkan | `images/evidence/w11-konfirmasi-keputusan.png` (rencana nama file) |
+| Screenshot konfirmasi decision record dari tiap pihak | **Sebagian (12 November 2026)**: keputusan frekuensi disetujui ketiga anggota; decision record evaluasi 15 November belum ada | `images/evidence/w11-konfirmasi-keputusan.png` (rencana nama file) |
 | Screenshot konfirmasi rumusan dissent dari perwakilan anggota | Belum dikumpulkan | `images/evidence/w11-konfirmasi-dissent.png` (rencana nama file) |
 
 Setelah bukti terkumpul, file disimpan di folder `portfolio/images/evidence/` dan ditampilkan di bagian ini. Respons asli target akan menggantikan respons role-play sebagai dasar penilaian agreement dan action.

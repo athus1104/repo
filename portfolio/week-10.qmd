@@ -705,6 +705,34 @@ Untuk menindaklanjuti usulan Kafka, saya merangkum titik sepakat (jam 20.00 dan 
 
 **Kaitan dengan minggu ini:** Masukan anggota mulai mengubah action plan: jadwal cek progres akan berubah menjadi 2 hari sekali setelah 13 November jika Kafka menyetujui. Perubahan ini perlu dicatat dengan tanggal berlaku dan owner pengingat yang sama, yaitu saya.
 
+### Persetujuan Kafka dan Decision Record (12 November 2026, 21.46–21.47)
+
+Karena Kafka belum menanggapi kompromi, saya menandainya dan menanyakan langsung, lalu menutup diskusi dengan rangkuman keputusan.
+
+![Persetujuan Kafka atas kompromi dan rangkuman keputusan](images/evidence/grup-2026-11-12-decision-record.jpg)
+
+**Pesan saya (21.46):** "@Kafka gimana bre, kompromi tiap hari sampai besok terus 2 hari sekali oke gak buat lu? Kan lu yang usul 😄"
+
+**Jawaban Kafka (21.46, dikutip apa adanya):** "iya astuss", yang saya pahami sebagai persetujuan.
+
+**Decision record (21.47):** "Oke fix ya: cek progres jam 8 malem, tiap hari sampai 13 Nov, mulai 14 Nov jadi 2 hari sekali. Pin tetap. Tanggal 15 kita evaluasi bareng."
+
+| Keputusan | Isi | Disetujui |
+|---|---|---|
+| Jam cek progres | 20.00 WIB | Kafka, Rasya, saya |
+| Frekuensi | Setiap hari sampai 13 November 2026; mulai 14 November 2026 setiap 2 hari | Rasya ("s7", 21.41), Kafka ("iya astuss", 21.46), saya (pengusul) |
+| Pesan pin | Tetap dipakai | Kafka dan Rasya (12 November, 21.35) |
+| Evaluasi | Bersama pada 15 November 2026 | Diumumkan sejak 9 November |
+| Owner pengingat | Saya | Sesuai agreement 8 November |
+
+**Yang bisa dan tidak bisa saya simpulkan:**
+
+- Kompromi frekuensi kini disetujui ketiga anggota grup, termasuk Kafka sebagai pihak yang menyampaikan dissent.
+- Pesan rangkuman keputusan masih bercentang abu-abu saat screenshot diambil, artinya belum dibaca. Belum ada tanggapan atas rangkuman itu sendiri.
+- Ada pesan antara pukul 21.41 dan 21.46 (termasuk pesan saya "siap" pukul 21.45) yang hanya terlihat sebagian dan tidak saya gunakan sebagai evidence.
+
+**Kaitan dengan minggu ini:** Action plan resmi diperbarui berdasarkan masukan anggota: frekuensi cek progres berubah mulai 14 November 2026, dengan owner pengingat tetap saya. Ini menunjukkan mekanisme review berjalan sebelum evaluasi akhir.
+
 ### Perubahan yang Saya Lakukan
 
 | Bagian yang dikritik | Perubahan | Status |
@@ -735,7 +763,8 @@ Untuk mengonfirmasi catatan percakapan setelah kelas, saya mengirim pesan beriku
 | Screenshot cek progres harian | **Sebagian**: 9 November (ketiga anggota melapor) dan 12 November (terlambat; 11 November terlewat dan diakui; 10 November belum terdokumentasi) | `images/evidence/grup-2026-11-09-cek-progres.jpg`, `grup-2026-11-12-cek-progres.jpg` |
 | Screenshot tindak lanjut laporan cek progres dan review pin dari Rasya | **Sudah dikumpulkan (10 November 2026)**: kebutuhan info sudah terpenuhi, jam 20.00 dan pin dinilai membantu | `images/evidence/grup-2026-11-10-tanggapan-rasya.webp` |
 | Screenshot masukan anggota terhadap mekanisme | **Sudah dikumpulkan (12 November 2026)** | `images/evidence/grup-2026-11-12-pendapat-mekanisme.jpg` |
-| Screenshot usulan perubahan frekuensi cek progres | **Sebagian (12 November 2026)**: Rasya setuju, Kafka belum | `images/evidence/grup-2026-11-12-kompromi-frekuensi.jpg` |
+| Screenshot usulan perubahan frekuensi cek progres | **Sudah dikumpulkan (12 November 2026)**: Rasya setuju (21.41) | `images/evidence/grup-2026-11-12-kompromi-frekuensi.jpg` |
+| Screenshot persetujuan Kafka dan decision record | **Sudah dikumpulkan (12 November 2026)**: disetujui ketiga anggota | `images/evidence/grup-2026-11-12-decision-record.jpg` |
 | Screenshot prototype pusat informasi kelompok | Belum dikumpulkan | `images/evidence/w10-prototype.png` (rencana nama file) |
 | Screenshot catatan review dari ketua | **Sudah dikumpulkan (9 November 2026)**: isi pin diperiksa, tidak ada koreksi | `images/evidence/japri-ketua-2026-11-09-cek-pin.jpg` |
 | Screenshot catatan review prototype lengkap dari ketua | Belum dikumpulkan | `images/evidence/w10-review-ketua.png` (rencana nama file) |
