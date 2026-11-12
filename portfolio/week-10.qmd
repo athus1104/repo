@@ -634,6 +634,34 @@ Pada cek progres hari pertama, Rasya menyebut masih membutuhkan informasi dari a
 
 **Kaitan dengan minggu ini:** Bukti ini menunjukkan action berlanjut setelah hari pertama: pengingat menghasilkan laporan, dan laporan itu ditindaklanjuti. Review pin dari Rasya melengkapi pemeriksaan isi oleh ketua (9 November), sehingga mekanisme kini sudah dinilai oleh dua anggota selain saya. Hasil akhir action baru dapat dinilai saat evaluasi bersama pada 15 November 2026.
 
+### Cek Progres 12 November 2026 (21.15–21.24)
+
+Pada 12 November 2026 saya mengirim pengingat cek progres pukul 21.15, terlambat sekitar satu jam dari jadwal 20.00. Screenshot ini tidak memuat penanda tanggal; tanggalnya berdasarkan catatan saya saat mengambil screenshot.
+
+![Cek progres 12 November dan pengakuan pengingat yang terlewat](images/evidence/grup-2026-11-12-cek-progres.jpg)
+
+**Pesan saya (21.15):** "Malam guys, izin cek progres terakhir buat minggu ini ya 🙏 Gimana hasil pengecekan dan revisi tugas masing-masing? Ada yang masih perlu dilengkapin atau udah aman semua? ..."
+
+**Balasan anggota (dikutip apa adanya):**
+
+- **Rasya (21.16):** "Dokumentasi udah lumayan banyak yang selesai, tinggal nyesuaiin penjelasan beberapa fitur sama hasil prototype biar konsisten."
+- **Kafka (21.16):** "Bagian analisis kebutuhan gua udah selesai bro, sekarang lagi bantu ngecek apakah fitur-fitur yang ada di prototype udah sesuai sama kebutuhan yang kita tentuin BREKU"
+- **Rasya (21.19):** "Laporan udah hampir selesai bro, tinggal nambahin beberapa screenshot prototype sama ngerapiin format dokumennya aja. Harusnya bisa selesai sesuai target."
+- **Kafka (21.24, setelah saya tandai):** "Sejauh ini bagian gua udah aman, tadi gua juga udah cek lagi hasil analisis sama prototype. Ada sedikit masukan yang nanti gua tulis di Docs.ky"
+
+**Pengakuan saya di grup (21.17):** "Oiya guys, sorry ya kemarin gua belum sempet ngingetin buat cek progres karena ada beberapa kegiatan. Jadi sekalian hari ini gua mau mastiin perkembangan tugas masing-masing dari beberapa hari terakhir. ..."
+
+**Yang bisa dan tidak bisa saya simpulkan:**
+
+- Saya tidak menjalankan peran saya sebagai pengingat cek progres pada 11 November, dan saya mengakuinya secara terbuka ke grup. Cek progres 10 November belum terdokumentasi.
+- Pengingat 12 November terlambat sekitar satu jam dari jadwal.
+- Meski ada hari yang terlewat, kedua anggota tetap melaporkan progres dalam sembilan menit, tanpa melaporkan kendala.
+- Kebutuhan Rasya pada 9 November (informasi dari anggota lain) tampak sudah bergerak: kini ia hanya menyesuaikan penjelasan fitur dengan prototype, dan menilai laporannya bisa selesai sesuai target (deadline internal 13 November).
+- "Prototype" yang disebut Kafka dan Rasya adalah prototype **tugas kelompok**, bukan Prototype V3 pusat informasi di portofolio ini.
+- Rasya masih belum menyampaikan pendapat tentang mekanisme uji coba itu sendiri.
+
+**Kaitan dengan minggu ini:** Ini bukti penyimpangan dari action plan oleh owner-nya sendiri, yaitu saya: pengingat 11 November terlewat dan pengingat 12 November terlambat. Penyimpangan itu saya akui ke grup, lalu saya tutup dengan meminta update dari beberapa hari terakhir. Anggota tetap melapor, sehingga mekanisme tidak berhenti walaupun pelaksanaan saya tidak sempurna.
+
 ### Perubahan yang Saya Lakukan
 
 | Bagian yang dikritik | Perubahan | Status |
@@ -661,7 +689,7 @@ Untuk mengonfirmasi catatan percakapan setelah kelas, saya mengirim pesan beriku
 | Screenshot pengumuman uji coba dan pesan info kelompok di grup | **Sudah dikumpulkan (9 November 2026)** | `images/evidence/grup-2026-11-09-pengumuman.jpg` |
 | Screenshot pesan info yang disematkan dan konfirmasi ketua di grup | **Sudah dikumpulkan (9 November 2026)** | `images/evidence/grup-2026-11-09-pin-konfirmasi.jpg` |
 | Screenshot banner pin dengan tautan Google Docs | **Sudah dikumpulkan (9 November 2026)**; tautan disensor; dipasang sebelum diperiksa ulang ketua | `images/evidence/grup-2026-11-09-pin-link-docs.jpg` |
-| Screenshot cek progres harian | **Hari 1 sudah dikumpulkan (9 November 2026)**: ketiga anggota melapor | `images/evidence/grup-2026-11-09-cek-progres.jpg` |
+| Screenshot cek progres harian | **Sebagian**: 9 November (ketiga anggota melapor) dan 12 November (terlambat; 11 November terlewat dan diakui; 10 November belum terdokumentasi) | `images/evidence/grup-2026-11-09-cek-progres.jpg`, `grup-2026-11-12-cek-progres.jpg` |
 | Screenshot tindak lanjut laporan cek progres dan review pin dari Rasya | **Sudah dikumpulkan (10 November 2026)**: kebutuhan info sudah terpenuhi, jam 20.00 dan pin dinilai membantu | `images/evidence/grup-2026-11-10-tanggapan-rasya.webp` |
 | Screenshot prototype pusat informasi kelompok | Belum dikumpulkan | `images/evidence/w10-prototype.png` (rencana nama file) |
 | Screenshot catatan review dari ketua | **Sudah dikumpulkan (9 November 2026)**: isi pin diperiksa, tidak ada koreksi | `images/evidence/japri-ketua-2026-11-09-cek-pin.jpg` |

@@ -640,6 +640,34 @@ Sampai 9 November, ketua sudah menyetujui pesan info dan mekanisme uji coba, tet
 
 **Kaitan dengan minggu ini:** Ini respons asli target terhadap Prototype V3, yang sebelumnya hanya ada dalam skenario role-play. Target menerima prinsip intinya dan sekaligus menyesuaikannya. Bentuk yang ia inginkan, yaitu penunjuk ke sumber ditambah informasi kunci di pin, sejalan dengan format hybrid yang saya kembangkan di Minggu 11 (Prototype V4). Bedanya, kini format itu didasarkan pada permintaan target sendiri, bukan hanya rancangan saya.
 
+### Cek Progres 12 November 2026 (21.15–21.24)
+
+Pada 12 November 2026 saya mengirim pengingat cek progres pukul 21.15, terlambat sekitar satu jam dari jadwal 20.00. Screenshot ini tidak memuat penanda tanggal; tanggalnya berdasarkan catatan saya saat mengambil screenshot.
+
+![Cek progres 12 November dan pengakuan pengingat yang terlewat](images/evidence/grup-2026-11-12-cek-progres.jpg)
+
+**Pesan saya (21.15):** "Malam guys, izin cek progres terakhir buat minggu ini ya 🙏 Gimana hasil pengecekan dan revisi tugas masing-masing? Ada yang masih perlu dilengkapin atau udah aman semua? ..."
+
+**Balasan anggota (dikutip apa adanya):**
+
+- **Rasya (21.16):** "Dokumentasi udah lumayan banyak yang selesai, tinggal nyesuaiin penjelasan beberapa fitur sama hasil prototype biar konsisten."
+- **Kafka (21.16):** "Bagian analisis kebutuhan gua udah selesai bro, sekarang lagi bantu ngecek apakah fitur-fitur yang ada di prototype udah sesuai sama kebutuhan yang kita tentuin BREKU"
+- **Rasya (21.19):** "Laporan udah hampir selesai bro, tinggal nambahin beberapa screenshot prototype sama ngerapiin format dokumennya aja. Harusnya bisa selesai sesuai target."
+- **Kafka (21.24, setelah saya tandai):** "Sejauh ini bagian gua udah aman, tadi gua juga udah cek lagi hasil analisis sama prototype. Ada sedikit masukan yang nanti gua tulis di Docs.ky"
+
+**Pengakuan saya di grup (21.17):** "Oiya guys, sorry ya kemarin gua belum sempet ngingetin buat cek progres karena ada beberapa kegiatan. Jadi sekalian hari ini gua mau mastiin perkembangan tugas masing-masing dari beberapa hari terakhir. ..."
+
+**Yang bisa dan tidak bisa saya simpulkan:**
+
+- Saya tidak menjalankan peran saya sebagai pengingat cek progres pada 11 November, dan saya mengakuinya secara terbuka ke grup. Cek progres 10 November belum terdokumentasi.
+- Pengingat 12 November terlambat sekitar satu jam dari jadwal.
+- Meski ada hari yang terlewat, kedua anggota tetap melaporkan progres dalam sembilan menit, tanpa melaporkan kendala.
+- Kebutuhan Rasya pada 9 November (informasi dari anggota lain) tampak sudah bergerak: kini ia hanya menyesuaikan penjelasan fitur dengan prototype, dan menilai laporannya bisa selesai sesuai target (deadline internal 13 November).
+- "Prototype" yang disebut Kafka dan Rasya adalah prototype **tugas kelompok**, bukan Prototype V3 pusat informasi di portofolio ini.
+- Rasya masih belum menyampaikan pendapat tentang mekanisme uji coba itu sendiri.
+
+**Kaitan dengan minggu ini:** *Desired state* ketua, yaitu anggota saling mengingatkan progres sebelum mendekati deadline, terlihat sehari sebelum deadline internal. Respons ketua terhadap Prototype V3 tetap belum ada.
+
 ### Perubahan yang Saya Lakukan
 
 | Bagian yang dikritik | Perubahan | Status |

@@ -426,6 +426,7 @@ Pada malam hari yang sama, saya mengirim pengingat cek progres pertama ke grup p
 | 9 November | Ketua menjalankan perannya | Memeriksa isi pin lewat japri: "ams beyy kirim aja" |
 | 9 November | Ketua mendukung secara terbuka di grup | "amngs beyy, udah bener kok ituh"; pesan info disematkan |
 | 9 November malam | Seluruh anggota menjalankan cek progres | Rasya dan Kafka melapor progres pukul 20.05–20.08 |
+| 12 November malam | Cek progres tetap berjalan meski pengingat 11 November terlewat | Rasya dan Kafka melapor progres pukul 21.16–21.24 |
 
 ### Perbedaan antara skenario dan kenyataan
 
