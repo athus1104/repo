@@ -415,6 +415,29 @@ Pada malam hari yang sama, saya mengirim pengingat cek progres pertama ke grup p
 - Screenshot ini juga memperlihatkan balasan Kafka "amsbey" pukul 15.43, setelah pesan info versi bertautan disematkan.
 - Antara pukul 15.43 dan 20.03 ada beberapa pesan obrolan di luar topik tugas yang tidak tampak pada screenshot ini.
 
+### Pendapat Anggota tentang Mekanisme (12 November 2026, 21.34–21.35)
+
+Setelah cek progres, pukul 21.34 saya meminta pendapat terbuka di grup: apakah cek progres pukul 20.00 cocok atau lebih baik diubah, apakah info di pin terpakai, dan apakah Rasya masih kekurangan informasi untuk dokumentasi. Saya menutupnya dengan "kalau ada yang ganggu atau gak enak bilang aja, nanti kita ubah bareng."
+
+![Pendapat Kafka dan Rasya tentang mekanisme cek progres dan pesan pin](images/evidence/grup-2026-11-12-pendapat-mekanisme.jpg)
+
+**Tanggapan (dikutip apa adanya):**
+
+- **Kafka (21.34):** "ganggu lu ajg" (candaan), lalu **(21.35):** "eh ajg menurut gua jam 8 malem udah pas sih bro, cuma mungkin ga harus tiap hari juga. Bisa 2 atau 3 hari sekali biar ga terlalu sering. Terus info di pin udah cukup ngebantu, apalagi link Docs sama deadline jadi gampang dicari. Sejauh ini ga ada masalah sih"
+- **Rasya (21.35):** "Kalau gua jam 8 malem aman bro, biasanya udah ga terlalu sibuk juga. Buat info di pin udah oke, jadi ga perlu scroll chat lama buat nyari informasi tugas. Terus soal dokumentasi yang kemarin, info yang gua butuhin udah ketemu semua kok, jadi sekarang ga ada yang kurang. Tinggal lanjutin ngerapiin laporannya aja"
+
+**Catatan:** Setelah balasan pertama Kafka, saya menulis "yg bener lah bre", dan Kafka mengirim ulang isi yang sama tanpa kata pembuka "eh ajg" (21.35). Isi pendapatnya tidak berubah, sehingga yang saya kutip adalah balasan pertamanya. Ada dua pesan belum terbaca di bawah screenshot ini yang belum saya dokumentasikan.
+
+**Yang bisa dan tidak bisa saya simpulkan:**
+
+- **Ada perbedaan pendapat nyata, yang pertama sejak uji coba dimulai.** Kafka mengusulkan cek progres cukup 2–3 hari sekali agar tidak terlalu sering. Rasya hanya menyatakan jam 20.00 aman dan tidak berkomentar tentang frekuensi.
+- **Ada kesepakatan:** kedua anggota setuju jam 20.00 sudah tepat, dan keduanya menilai pesan pin membantu.
+- **Masalah awal terkonfirmasi oleh anggota sendiri.** Rasya menulis bahwa dengan pin ia "ga perlu scroll chat lama buat nyari informasi tugas", yang sesuai dengan masalah informasi tertimbun di chat yang saya angkat sejak Week 6.
+- **Jawaban Rasya konsisten dengan jawabannya pada 10 November:** jam 20.00 aman, pin membantu, dan informasi yang ia butuhkan sudah ketemu. Pertanyaan saya kali ini sebagian mengulang pertanyaan 10 November, sehingga jawabannya saya anggap sebagai konfirmasi ulang, bukan pendapat baru.
+- Belum ada keputusan tentang frekuensi cek progres, dan rumusan perbedaan pendapat ini belum dikonfirmasi ulang kepada Kafka dan Rasya.
+
+**Kaitan dengan minggu ini:** Anggota selain ketua memakai kata-katanya sendiri untuk menggambarkan masalah yang saya angkat di attention pitch, yaitu harus scroll chat lama untuk mencari informasi tugas. Jadi framing awal saya tidak salah, hanya belum lengkap tanpa masalah sungkan bertanya yang disampaikan ketua.
+
 ### State assessment berdasarkan bukti nyata
 
 | Tahap | State | Evidence nyata |
@@ -427,6 +450,7 @@ Pada malam hari yang sama, saya mengirim pengingat cek progres pertama ke grup p
 | 9 November | Ketua mendukung secara terbuka di grup | "amngs beyy, udah bener kok ituh"; pesan info disematkan |
 | 9 November malam | Seluruh anggota menjalankan cek progres | Rasya dan Kafka melapor progres pukul 20.05–20.08 |
 | 12 November malam | Cek progres tetap berjalan meski pengingat 11 November terlewat | Rasya dan Kafka melapor progres pukul 21.16–21.24 |
+| 12 November malam | Anggota menilai solusi membantu | Rasya: "ga perlu scroll chat lama buat nyari informasi tugas"; Kafka mengusulkan frekuensi 2–3 hari sekali |
 
 ### Perbedaan antara skenario dan kenyataan
 
@@ -441,7 +465,7 @@ Pada malam hari yang sama, saya mengirim pengingat cek progres pertama ke grup p
 
 ### Yang belum ada
 
-- Pendapat Rasya (anggota ketiga di grup) tentang mekanisme uji coba. Ia sudah ikut cek progres, tetapi belum menanggapi usulannya.
+- Keputusan bersama tentang frekuensi cek progres setelah usulan Kafka.
 - Hasil evaluasi uji coba pada 15 November 2026.
 
 ## Self-Assessment

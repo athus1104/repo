@@ -740,18 +740,41 @@ Pada 12 November 2026 saya mengirim pengingat cek progres pukul 21.15, terlambat
 - Saya tidak menjalankan peran saya sebagai pengingat cek progres pada 11 November, dan saya mengakuinya secara terbuka ke grup. Cek progres 10 November belum terdokumentasi.
 - Pengingat 12 November terlambat sekitar satu jam dari jadwal.
 - Meski ada hari yang terlewat, kedua anggota tetap melaporkan progres dalam sembilan menit, tanpa melaporkan kendala.
-- Kebutuhan Rasya pada 9 November (informasi dari anggota lain) tampak sudah bergerak: kini ia hanya menyesuaikan penjelasan fitur dengan prototype, dan menilai laporannya bisa selesai sesuai target (deadline internal 13 November).
+- Kebutuhan Rasya pada 9 November (informasi dari anggota lain) sudah terpenuhi sejak 10 November. Kini ia hanya menyesuaikan penjelasan fitur dengan prototype, dan menilai laporannya bisa selesai sesuai target (deadline internal 13 November).
 - "Prototype" yang disebut Kafka dan Rasya adalah prototype **tugas kelompok**, bukan Prototype V3 pusat informasi di portofolio ini.
-- Rasya masih belum menyampaikan pendapat tentang mekanisme uji coba itu sendiri.
+- Pendapat Rasya tentang mekanisme sudah ia sampaikan pada 10 November, saat ia menyatakan jam 20.00 pas dan pesan pin membantu.
 
-**Kaitan dengan minggu ini:** Rasya kembali berpartisipasi dan menyatakan bagiannya bisa selesai sesuai target. Kepentingannya pada 9 November tampak sudah terpenuhi sebagian. Namun, negosiasi tentang mekanisme belum terjadi karena Rasya belum menyatakan setuju, mengusulkan perubahan, atau keberatan.
+**Kaitan dengan minggu ini:** Rasya kembali berpartisipasi dan menyatakan bagiannya bisa selesai sesuai target, sejalan dengan persetujuannya terhadap mekanisme pada 10 November.
+
+### Pendapat Anggota tentang Mekanisme (12 November 2026, 21.34–21.35)
+
+Setelah cek progres, pukul 21.34 saya meminta pendapat terbuka di grup: apakah cek progres pukul 20.00 cocok atau lebih baik diubah, apakah info di pin terpakai, dan apakah Rasya masih kekurangan informasi untuk dokumentasi. Saya menutupnya dengan "kalau ada yang ganggu atau gak enak bilang aja, nanti kita ubah bareng."
+
+![Pendapat Kafka dan Rasya tentang mekanisme cek progres dan pesan pin](images/evidence/grup-2026-11-12-pendapat-mekanisme.jpg)
+
+**Tanggapan (dikutip apa adanya):**
+
+- **Kafka (21.34):** "ganggu lu ajg" (candaan), lalu **(21.35):** "eh ajg menurut gua jam 8 malem udah pas sih bro, cuma mungkin ga harus tiap hari juga. Bisa 2 atau 3 hari sekali biar ga terlalu sering. Terus info di pin udah cukup ngebantu, apalagi link Docs sama deadline jadi gampang dicari. Sejauh ini ga ada masalah sih"
+- **Rasya (21.35):** "Kalau gua jam 8 malem aman bro, biasanya udah ga terlalu sibuk juga. Buat info di pin udah oke, jadi ga perlu scroll chat lama buat nyari informasi tugas. Terus soal dokumentasi yang kemarin, info yang gua butuhin udah ketemu semua kok, jadi sekarang ga ada yang kurang. Tinggal lanjutin ngerapiin laporannya aja"
+
+**Catatan:** Setelah balasan pertama Kafka, saya menulis "yg bener lah bre", dan Kafka mengirim ulang isi yang sama tanpa kata pembuka "eh ajg" (21.35). Isi pendapatnya tidak berubah, sehingga yang saya kutip adalah balasan pertamanya. Ada dua pesan belum terbaca di bawah screenshot ini yang belum saya dokumentasikan.
+
+**Yang bisa dan tidak bisa saya simpulkan:**
+
+- **Ada perbedaan pendapat nyata, yang pertama sejak uji coba dimulai.** Kafka mengusulkan cek progres cukup 2–3 hari sekali agar tidak terlalu sering. Rasya hanya menyatakan jam 20.00 aman dan tidak berkomentar tentang frekuensi.
+- **Ada kesepakatan:** kedua anggota setuju jam 20.00 sudah tepat, dan keduanya menilai pesan pin membantu.
+- **Masalah awal terkonfirmasi oleh anggota sendiri.** Rasya menulis bahwa dengan pin ia "ga perlu scroll chat lama buat nyari informasi tugas", yang sesuai dengan masalah informasi tertimbun di chat yang saya angkat sejak Week 6.
+- **Jawaban Rasya konsisten dengan jawabannya pada 10 November:** jam 20.00 aman, pin membantu, dan informasi yang ia butuhkan sudah ketemu. Pertanyaan saya kali ini sebagian mengulang pertanyaan 10 November, sehingga jawabannya saya anggap sebagai konfirmasi ulang, bukan pendapat baru.
+- Belum ada keputusan tentang frekuensi cek progres, dan rumusan perbedaan pendapat ini belum dikonfirmasi ulang kepada Kafka dan Rasya.
+
+**Kaitan dengan minggu ini:** Ini dissent pertama dalam uji coba. Sampai 10 November tidak ada dissent meski ruang keberatan sudah dibuka dua kali; pada kesempatan ketiga, ketua sendiri yang mengusulkan perubahan. Posisi para pihak kini: Kafka setuju jam 20.00 dan pin, tetapi ingin frekuensi 2–3 hari sekali; Rasya setuju jam 20.00 dan pin, tanpa pendapat tentang frekuensi; saya belum menyatakan posisi. Kepentingan di balik usulan Kafka adalah agar cek progres tidak terasa terlalu sering. Langkah berikutnya: mengonfirmasi rumusan dissent ini kepada Kafka, menanyakan pendapat Rasya tentang frekuensi, lalu mengambil keputusan bersama sebagai decision record.
 
 ### Perubahan yang Saya Lakukan
 
 | Bagian yang dikritik | Perubahan | Status |
 |---|---|---|
-| Negosiasi multi-pihak hanya berupa skenario | Saya memfasilitasi diskusi nyata dengan ketua, penanggung jawab tugas, dan perwakilan anggota (atau teman sekelas sebagai pihak eksternal) | Berjalan: usulan dibuka ke grup (9 November 2026); Rasya ditanya langsung dan menyatakan setuju beserta alasannya (10 November 2026); evaluasi bersama 15 November 2026 belum terjadi |
-| Dissent belum divalidasi oleh pihak yang menyampaikannya | Catatan dissent dikirim ke pihak terkait untuk dikonfirmasi apakah rumusannya sudah sesuai | Tidak ada dissent sampai 10 November 2026 meski ruang keberatan dibuka dua kali; akan ditanyakan lagi saat evaluasi |
+| Negosiasi multi-pihak hanya berupa skenario | Saya memfasilitasi diskusi nyata dengan ketua, penanggung jawab tugas, dan perwakilan anggota (atau teman sekelas sebagai pihak eksternal) | Berjalan: usulan dibuka ke grup (9 November 2026); Rasya ditanya langsung dan menyatakan setuju beserta alasannya (10 November 2026); Kafka mengusulkan frekuensi cek progres 2–3 hari sekali (12 November 2026); evaluasi bersama 15 November 2026 belum terjadi |
+| Dissent belum divalidasi oleh pihak yang menyampaikannya | Catatan dissent dikirim ke pihak terkait untuk dikonfirmasi apakah rumusannya sudah sesuai | Dissent pertama muncul 12 November 2026 (Kafka: cek progres 2–3 hari sekali); rumusannya belum dikonfirmasi ke Kafka |
 | Decision record belum disetujui stakeholder | Decision record dibagikan ke grup dan konfirmasi tiap pihak didokumentasikan | Sebagian: uji coba disetujui ketua (8 November 2026) dan Rasya (10 November 2026); decision record final menunggu evaluasi 15 November 2026 |
 
 ### Pesan untuk Memperoleh Konfirmasi Target
@@ -775,6 +798,7 @@ Untuk mengonfirmasi catatan percakapan setelah kelas, saya mengirim pesan beriku
 | Screenshot susunan anggota grup (Kafka, Rasya, saya) dan tanggapan pertama Rasya | **Sudah dikumpulkan (9 November 2026)**; Rasya ikut cek progres, belum berpendapat tentang mekanisme | `images/evidence/grup-2026-11-09-pin-link-docs.jpg` |
 | Screenshot pendapat Rasya tentang mekanisme | **Sudah dikumpulkan (10 November 2026)**: setuju jam 20.00 dan pesan pin, tanpa usul perubahan atau keberatan | `images/evidence/grup-2026-11-10-tanggapan-rasya.webp` |
 | Screenshot partisipasi Rasya pada cek progres 12 November | **Sudah dikumpulkan (12 November 2026)**; belum berpendapat tentang mekanisme | `images/evidence/grup-2026-11-12-cek-progres.jpg` |
+| Screenshot pendapat Kafka dan Rasya tentang mekanisme | **Sudah dikumpulkan (12 November 2026)**: sepakat jam 20.00 dan pin; Kafka mengusulkan frekuensi 2–3 hari sekali | `images/evidence/grup-2026-11-12-pendapat-mekanisme.jpg` |
 | Transkrip atau rekaman diskusi multi-pihak (dengan izin) | Belum dikumpulkan | `images/evidence/w11-transkrip-diskusi.png` (rencana nama file) |
 | Screenshot konfirmasi decision record dari tiap pihak | Belum dikumpulkan | `images/evidence/w11-konfirmasi-keputusan.png` (rencana nama file) |
 | Screenshot konfirmasi rumusan dissent dari perwakilan anggota | Belum dikumpulkan | `images/evidence/w11-konfirmasi-dissent.png` (rencana nama file) |
