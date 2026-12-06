@@ -5,11 +5,23 @@ title: "Refleksi Individual"
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/04-refleksi-individual.qmd)
 
 
-Ulangi untuk setiap anggota atau tautkan halaman refleksi masing-masing.
+## Azka Atha'Us Salam — 18225011
 
-## [Nama — NIM]
+- **Kontribusi:** Ketua Tim 09 (L/C). Menulis bagian Masalah, Target, Alternatif dan keputusan, serta Evaluasi di Case C-V01 ([PR #9](https://github.com/azral1962/kipp-triune-academic-commons/pull/9)), spesifikasi Agent Package ([PR #11](https://github.com/azral1962/kipp-triune-academic-commons/pull/11)), draf Learning Path ([PR #55](https://github.com/azral1962/kipp-triune-academic-commons/pull/55)), membuka Issue #47–#50, mewawancarai R01, dan mereview [PR #22](https://github.com/azral1962/kipp-triune-academic-commons/pull/22#pullrequestreview-6209483078) Tim 08.
+- **Komunikasi dan kolaborasi:** Review Olsen (Tim 10) pada PR #11 membuat saya menambah bagian Keluaran, lanjutan presentasi, dan cara umpan balik. Hasil wawancara R01–R04 mengubah bagian Target pengguna.
+- **Integritas AI:** Claude membantu menyusun draf; saya memeriksanya terhadap paper Freeman dkk. (2014), petunjuk proyek, dan file repo. AI pernah salah membaca arah review di `team-roster.csv`, dan saya meralat permintaan review ke Tim 08.
+- **Pembelajaran:** Keluaran AI harus diverifikasi sebelum dipakai. Langkah perbaikan: memastikan arti aturan atau data sebelum bertindak dan mencatat dasar keputusannya di catatan keputusan tim.
 
-- **Kontribusi:** [Peran, keputusan dan pekerjaan sendiri; tautkan Issue, PR, komentar atau bukti uji].
-- **Komunikasi dan kolaborasi:** [Satu percakapan, review, atau masukan pengguna yang mengubah keputusan Anda].
-- **Integritas AI:** [Bantuan yang dipakai atau ditolak, cara memeriksa, keterbatasan; nyatakan bila tidak digunakan].
-- **Pembelajaran:** [Apa yang berubah dan satu langkah perbaikan yang dapat diperiksa].
+### Refleksi lengkap
+
+**Peran utama dan pendukung.** Saya ketua Tim 09 dengan peran L/C. Di Case C-V01 saya menulis bagian Masalah, Target, Alternatif dan keputusan, serta Evaluasi. Saya juga memegang brief dan catatan keputusan tim, menulis spesifikasi Agent Package tema 05, dan menjadi kontak utama ke Tim 10.
+
+**Satu pengalaman komunikasi yang sulit dan adaptasi yang dilakukan.** Yang paling berat buat saya adalah menunggu. Bagian saya bergantung pada pekerjaan anggota lain: Case butuh infografik dari Obert, dan evaluasi akhirnya butuh uji pengguna dari Sarah serta presentasi dari Tim 10. Saya mengirim usulan pembagian kerja ke Tim 10 pada 23 November, dan mereka baru merespons setelah kami membuat grup gabungan pada 5 Desember. Selama menunggu, saya menulis bagian saya sebagai draf dan menandai bagian yang belum ada dengan nama penanggung jawabnya. Setelah grup gabungan terbentuk, saya mengundang anggota Tim 10 ke fork dan memperbarui Case setiap kali ada hasil baru.
+
+**Penggunaan dan verifikasi AI.** Saya memakai AI (Claude) untuk menyusun draf Case, VKS, infografik v0.2, spesifikasi Agent Package, panduan wawancara, pesan koordinasi, dan draf refleksi ini. Saya memeriksa keluarannya dengan mencocokkan ke paper Freeman dkk. (2014), petunjuk proyek, dan file di repo. Dari proyek ini saya belajar bahwa keluaran AI harus diverifikasi sebelum dipakai. Draf awal infografik memuat klaim yang lebih luas dari isi paper ("semua disiplin"). AI juga salah membaca arah review di `team-roster.csv`, sehingga saya sempat meminta review ke Tim 08 sebelum meralatnya. Saat mengecek infografik v1.0 dengan bantuan AI, saya menemukan tulisan "turun 12 persen" yang seharusnya 12 poin persen. Pengecekan seperti ini tetap bergantung pada ketelitian orang, jadi Obert mencocokkan ulang 12 angka di Tabel verifikasi ke paper.
+
+**Masukan yang diterima, perubahan, dan pembelajaran.** Masukan terbesar saya terima dari empat wawancara calon pengguna dan dari review Olsen (Tim 10) di PR #11. Tiga responden pernah mendapat angka dari AI yang berbeda dari sumbernya, dan satu responden meminta label yang membedakan hasil ukur dari estimasi penulis, jadi saya menulis ulang bagian Target pengguna. Setelah membaca review Olsen, saya menambah bagian Keluaran, lanjutan ke presentasi, dan cara memberi umpan balik (commit c2b2517). Sarannya soal reviewer dari tema lain saya jawab dengan merujuk `team-roster.csv`. [Isi setelah masuk: temuan review PR #9 dan hasil uji U01/U02, beserta perubahannya.]
+
+**Nilai bagi pengguna atau tim.** Lewat Case C-V01, mahasiswa bisa melihat contoh alur dari paper ke VKS, infografik, dan Tabel verifikasi angka. Alur ini menjawab masalah salah salin angka yang diceritakan R03. Di Agent Package, saya melarang AI mengarang angka dan memilihkan temuan untuk pengguna. Untuk tim, dokumen koordinasi dan Issue #47 sampai #50 membantu anggota melacak pembagian kerja dan progres di satu tempat.
+
+**Komitmen pengembangan pribadi.** Sebelum bertindak berdasarkan sebuah aturan atau data, saya akan memastikan artinya dulu. Saya salah membaca kolom `review_partner` dan harus meralat permintaan review ke Tim 08. Di proyek berikutnya, saya akan mengecek sumber aturannya atau bertanya ke koordinator sebelum menghubungi pihak lain, lalu mencatat dasar keputusan itu di catatan keputusan tim.

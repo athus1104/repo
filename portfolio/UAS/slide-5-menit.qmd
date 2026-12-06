@@ -1,0 +1,110 @@
+---
+title: "Setiap Angka Bisa Dicek"
+subtitle: "Case C-V01, Visualization Agent, dan Learning Path tema 05"
+author: "Azka Atha'Us Salam (18225011), Tim 09"
+date: "2026-12-06"
+lang: id
+format:
+  revealjs:
+    slide-number: true
+    transition: fade
+---
+
+## Angka dari AI belum tentu ada di paper
+
+```{mermaid}
+flowchart LR
+  A["Kondisi saat ini: angka diambil dari ringkasan AI"] --> B["Kesenjangan: asal angka tidak tercatat"]
+  B --> C["Akibat: salah salin dan angka rekaan lolos"]
+  C --> D["Target: setiap angka punya lokasi di paper"]
+```
+
+- 3 dari 4 responden pernah dapat angka AI berbeda
+- Satu responden salah salin satuan dari tabel
+- Target: mahasiswa S1 yang membuat infografik dan presentasi
+
+::: {.notes}
+Bayangkan dosen menanyakan angka di infografik Anda berasal dari tabel mana, dan Anda tidak bisa menjawab. Dalam wawancara Tim 09 dengan empat mahasiswa, tiga orang pernah mendapat angka dari AI yang berbeda dari sumbernya. Satu orang pernah salah menyalin satuan dari tabel paper ke visual. Akar masalahnya ada di alur kerja: tidak ada langkah yang mencatat asal setiap angka, jadi kesalahan sulit dilacak, apalagi kalau AI ikut meringkas paper yang panjang dan padat angka. Karena itu target kami sederhana: mahasiswa S1 yang sudah bisa membaca abstrak dan grafik dapat membuat infografik dan presentasi lima menit dari satu paper, dan setiap angkanya bisa dicek ke lokasi di paper oleh rekan. Ukuran keberhasilannya juga jelas: semua angka cocok dengan paper, dan pembaca di luar tim bisa menangkap pesan utamanya. Dalam lima menit ini saya akan menunjukkan alurnya, buktinya, dan cara Anda mencobanya sendiri.
+:::
+
+## Dua jalur dari paper ke visual
+
+```{mermaid}
+flowchart TD
+  P["Paper sumber"] --> X["AI sembarangan: minta ringkasan"]
+  X --> Y["Pilih angka menarik, langsung desain"]
+  Y --> Z["Kesalahan ketahuan setelah dipakai"]
+  P --> V["Triune: catat temuan dan lokasinya (VKS)"]
+  V --> W["AI usulkan visual, manusia memilih"]
+  W --> T["Tabel verifikasi sebelum dipakai"]
+```
+
+- Jalur biasa tidak mencatat asal angka
+- Responden minta langkah runtut dan checklist
+- Label hasil ukur vs estimasi penulis
+
+::: {.notes}
+Ada dua jalur dari paper ke visual. Jalur kiri yang biasa kita pakai: minta AI meringkas, pilih angka yang menarik, lalu langsung desain. Jalur ini cepat, tetapi kesalahan baru ketahuan setelah visual dipakai, kalau ketahuan. Jalur kanan adalah jalur Triune. Kita mencatat temuan dan lokasinya lebih dulu dalam Visual Knowledge Specification, membiarkan AI mengusulkan bentuk visual tetapi manusia yang memilih, lalu mengisi tabel verifikasi sebelum visual dipakai. Jalur ini juga menjawab permintaan responden: keempatnya meminta panduan yang runtut atau checklist, dan satu responden meminta label yang membedakan hasil ukur langsung dari estimasi penulis, karena keduanya sering tercampur saat diringkas. R04 menambahkan kesulitan lain, yaitu memilih informasi mana yang masuk ke satu halaman, dan VKS membantu memutuskannya sebelum desain dimulai.
+:::
+
+## Cara kerja paket tema 05
+
+```{mermaid}
+sequenceDiagram
+  participant M as Mahasiswa
+  participant A as Artefak K-V01 dan S-V01
+  participant AI as AI dengan prompt P-V01
+  participant R as Rekan
+  M->>A: Pelajari prinsip visual jujur
+  M->>AI: Kirim temuan beserta lokasinya
+  AI-->>M: Dua alternatif visual, tanpa angka baru
+  M->>R: Minta cek Tabel verifikasi
+  R-->>M: Angka cocok atau perlu revisi
+```
+
+- Learning Path mengurutkan 8 langkah dalam siklus PUDAL
+- Agent Package membatasi apa yang boleh dilakukan AI
+- Case C-V01 jadi contoh lengkap
+
+::: {.notes}
+Paket tema 05 terdiri dari tiga karya yang saya kerjakan bersama tim. Learning Path mengurutkan artefak tema dalam siklus PUDAL: mahasiswa mempelajari prinsip visual jujur di K-V01 dan S-V01, lalu mengirim temuan beserta lokasinya ke AI memakai prompt P-V01. AI hanya boleh memberi dua alternatif visual dan tidak boleh menambah atau menghitung ulang angka. Batas ini ditulis di spesifikasi Agent Package, termasuk larangan memilihkan temuan dan menyatakan visual sudah akurat. Keputusan akhir tetap pada manusia: mahasiswa memilih visual, lalu meminta rekan mengecek Tabel verifikasi. Case C-V01 menunjukkan seluruh alur ini pada satu paper nyata, sehingga pengguna punya contoh yang bisa diikuti langkah demi langkah. Pengguna yang hanya butuh infografik bisa berhenti di tengah, sedangkan yang perlu presentasi lanjut ke artefak Tim 10.
+:::
+
+## Bukti dan batasannya
+
+```{mermaid}
+flowchart TD
+  F["Paper Freeman dkk. 2014"] --> V["12 angka dicocokkan ke paper"]
+  V --> K["3 kesalahan dikoreksi"]
+  P["Prompt P-V01 v0.2"] --> U["Uji 4 skenario"]
+  O["Review Olsen, Tim 10"] --> R["7 poin ditanggapi"]
+  K --> B["Belum: uji pembaca U01 dan U02"]
+  U --> B
+  R --> B
+```
+
+- Koreksi: "turun 12 persen" menjadi 12 poin persen
+- "Hingga 6%" menjadi "sekitar 6%, perkiraan penulis"
+- Belum diuji pembaca di luar tim
+
+::: {.notes}
+Buktinya ada di repositori. Di Case C-V01 dengan paper Freeman dan rekan tahun 2014, Obert mencocokkan 12 angka ke paper. Proses ini menemukan tiga kesalahan nyata: klaim yang lebih luas dari isi paper, tulisan "turun 12 persen" yang seharusnya 12 poin persen, dan "hingga 6 persen" yang seharusnya "sekitar 6 persen, perkiraan penulis". Prompt P-V01 versi 0.2 diuji pada empat skenario, termasuk masukan kurang lengkap dan instruksi menyesatkan. Spesifikasi Agent Package sudah direview Olsen dari Tim 10, dan ketujuh poinnya sudah ditanggapi. Saya juga harus jujur soal batasannya: uji pembaca oleh dua pengguna di luar Tim 09 dan 10 belum selesai, jadi kegunaannya bagi pengguna lain belum terbukti. Bagian presentasi dari Tim 10 juga masih dikerjakan. Kedua hal ini sudah kami catat sebagai pekerjaan berikutnya, dan hasilnya akan kami tambahkan ke Case.
+:::
+
+## Coba dalam sekitar 25 menit
+
+```{mermaid}
+flowchart LR
+  A["Buka Learning Path tema 05"] --> B["Pilih paper dan 3 temuan"]
+  B --> C["Jalankan prompt P-V01"]
+  C --> D["Isi tabel verifikasi"]
+  D --> E["Kirim umpan balik ke Issue 50"]
+```
+
+- Pilih paper open access, catat 3 angka dan lokasinya
+- Tolak usulan AI yang menambah angka baru
+- Umpan balik: Issue #50 di repositori kelas
+
+::: {.notes}
+Sekarang giliran Anda. Buka Learning Path tema 05 di repositori kelas. Pilih satu paper open access dan tulis tiga angka beserta lokasinya, sekitar lima menit. Tandai jenis setiap angka, lalu jalankan prompt P-V01 untuk mendapatkan dua alternatif visual per temuan, sekitar sepuluh menit. Kalau AI menambah angka yang tidak ada di paper, tolak usulan itu. Setelah itu isi tabel verifikasi untuk ketiga angka, sekitar lima menit. Terakhir, minta satu rekan menyebutkan pesan utama visual Anda. Kalau jawabannya berbeda dari kalimat pesan yang Anda tulis di awal, perbaiki visualnya dulu. Kalau Anda menemukan langkah yang membingungkan atau kesalahan di artefak kami, tulis di Issue nomor 50. Masukan Anda akan kami pakai untuk revisi berikutnya, karena commons ini hanya berguna kalau penggunanya ikut memperbaiki. Terima kasih.
+:::

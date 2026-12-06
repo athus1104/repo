@@ -5,11 +5,14 @@ title: "Review, Uji Pengguna, dan Revisi"
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/02-review-dan-uji.qmd)
 
 
-**ID artefak, PR, dan hasil validasi:** [Tautkan].
+**ID artefak, PR, dan hasil validasi:** C-V01 ([PR #9](https://github.com/azral1962/kipp-triune-academic-commons/pull/9)), Agent Package ([PR #11](https://github.com/azral1962/kipp-triune-academic-commons/pull/11)), Learning Path ([PR #55](https://github.com/azral1962/kipp-triune-academic-commons/pull/55)). `python scripts/check_artifacts.py`: PASS pada ketiga branch; `python scripts/check_portal.py`: PASS pada branch Learning Path.
 
 | Bukti | Temuan/masukan | Tindakan dan hasil revisi | Kontributor dan tautan |
 |---|---|---|---|
-| Review lintas tim | [Isi reviewer, tanggal, komentar substantif] | [Isi] | [Isi] |
-| Uji pengguna di luar tim | [Isi tugas, minimal 2 pengguna, hasil dan batas uji] | [Isi] | [Isi] |
+| Review lintas tim | Olsen (Tim 10), 6 Des 2026, PR #11: wawancara baru 2; moda "alamiah" belum dijelaskan; T1–T4 belum ada hasil; cakupan presentasi belum ada; belum ada bagian Keluaran, prasyarat K-V02/P-V02, dan cara umpan balik; [TODO] di catatan AI; saran reviewer dari tema lain | 5 poin diperbaiki, 1 sebagian (T4 menunggu uji pengguna), 1 dijelaskan (reviewer sesuai `team-roster.csv`); revisi di commit c2b2517 dan tanggapan per poin di PR #11 | Reviewer: Olsen; tanggapan: Azka ([PR #11](https://github.com/azral1962/kipp-triune-academic-commons/pull/11)) |
+| Verifikasi angka internal (C-V01) | 12 angka infografik dicocokkan ke Freeman dkk. (2014); ditemukan klaim "semua disiplin", "turun 12 persen", dan "hingga 6%" | Dikoreksi menjadi klaim sesuai paper, "12 poin persen", dan "sekitar 6% (perkiraan penulis)"; tercatat di Tabel jejak perbaikan | Obert, Azka ([PR #9](https://github.com/azral1962/kipp-triune-academic-commons/pull/9)) |
+| Uji pengguna di luar tim | Belum dilakukan untuk C-V01, Agent Package, dan Learning Path. Uji pembaca U01/U02 (5 pertanyaan) dikoordinasikan Sarah | Akan dicatat setelah uji selesai | Sarah (koordinator uji) |
 
-Cantumkan sumber yang diperiksa dan deklarasi AI: alat, tujuan, keluaran yang dipakai/ditolak, pemeriksaan manusia dan keterbatasan. Jangan publikasikan data pribadi atau materi tanpa izin.
+**Sumber yang diperiksa:** Freeman dkk. (2014), PNAS 111(23): 8410–8415, <https://doi.org/10.1073/pnas.1319030111>, dibuka langsung untuk mencocokkan 12 angka.
+
+**Deklarasi AI:** AI generatif (Claude) dipakai untuk menyusun draf C-V01, VKS, infografik v0.2, spesifikasi Agent Package, Learning Path, pesan koordinasi, serta paper dan slide portfolio ini. Keluaran yang ditolak atau dikoreksi antara lain klaim "semua disiplin" dan pembacaan arah review di `team-roster.csv` yang keliru. Semua angka diperiksa manusia terhadap paper. Keterbatasan: belum ada uji pengguna di luar tim untuk karya integrasi. Tidak ada data pribadi responden yang dipublikasikan; responden memakai kode R01–R04.

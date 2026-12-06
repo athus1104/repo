@@ -1,0 +1,74 @@
+---
+title: "Setiap Angka Bisa Dicek"
+subtitle: "Mengubah satu paper menjadi infografik dan presentasi yang akurat dengan Case C-V01, Visualization Agent, dan Learning Path tema 05"
+author: "Azka Atha'Us Salam (18225011), Tim 09 — II2100 KIPP"
+date: "2026-12-06"
+lang: id
+---
+
+## Abstrak
+
+Mahasiswa sering harus menyajikan isi paper sebagai grafik, infografik, atau slide, dan semakin sering memakai AI untuk membantunya. Dalam wawancara Tim 09 dengan empat mahasiswa (R01–R04), tiga responden pernah mendapat angka atau data dari AI yang berbeda dari sumbernya, dan satu responden pernah salah menyalin angka dari tabel paper. Paper ini memperkenalkan tiga karya tema 05 *AI for Visualization & Presentation* di KIPP Triune Academic Commons yang saya kerjakan sebagai ketua Tim 09: Case Study C-V01 (*Paper menjadi infografik dan presentasi akurat*), spesifikasi Agent Package *Visualization Agent*, dan Learning Path tema 05. Ketiganya memakai satu prinsip: setiap angka di visual harus punya lokasi di paper dan dicek oleh manusia. Case C-V01 menjalankan prinsip itu pada paper Freeman dkk. (2014), dengan 12 angka yang dicocokkan satu per satu sebelum infografik dipakai. Paper ini juga memuat panduan mencoba alur tersebut dalam sekitar 25 menit.
+
+**Kata kunci:** komunikasi visual ilmiah, infografik, verifikasi angka, AI generatif, PUDAL
+
+## Pendahuluan: angka yang berubah di tengah jalan
+
+Bayangkan dosen bertanya angka di infografik Anda berasal dari tabel mana, dan Anda tidak bisa menjawab karena angka itu datang dari ringkasan AI, bukan dari paper.
+
+Kejadian seperti ini muncul dalam wawancara kami. R01 (Teknik Tenaga Listrik 2025) pernah menerima data dari AI yang berbeda dari data aslinya sehingga harus memvalidasi ulang. R02 (Teknik Informatika 2025) menyebut AI sering menukar atau mengarang angka dan menghilangkan batasan penelitian. R03 (Teknik Industri 2025) pernah salah menyalin satuan dari tabel paper ke visual.
+
+**Target** karya kami adalah mahasiswa S1 yang sudah bisa membaca abstrak dan grafik sederhana. Setelah mengikuti alur tema 05, mereka bisa mengubah satu paper menjadi infografik satu halaman dan presentasi lima menit yang setiap angkanya dapat dicek ke sumber oleh rekan.
+
+## Konteks masalah: mengapa cara biasa tidak cukup
+
+Cara yang biasa dipakai bergerak lurus dari ringkasan ke desain: baca abstrak atau minta ringkasan AI, pilih angka yang menarik, lalu tata di Canva. Tidak ada langkah yang mencatat asal setiap angka, sehingga salah salin, pembulatan yang mengubah makna, atau angka rekaan AI baru ketahuan setelah visual dipakai.
+
+Keempat responden meminta panduan yang runtut atau checklist. R02 meminta label yang membedakan hasil ukur langsung dari estimasi penulis, dan R04 (Aktuaria 2022) kesulitan memilih informasi yang masuk ke satu halaman.
+
+## Artefak sebagai solusi: tiga karya, satu prinsip
+
+**Case C-V01** adalah contoh lengkap dengan paper Freeman dkk. (2014), meta-analisis 225 studi tentang *active learning* di kelas STEM. Sebelum desain, tim menyusun *Visual Knowledge Specification* (VKS): elemen wajib dan opsional beserta lokasinya di paper dan jenisnya (hasil ukur, perkiraan penulis, atau rasio). Setelah infografik jadi, Obert Chandra mencocokkan 12 angka ke paper di Tabel verifikasi angka.
+
+Proses ini menemukan tiga kesalahan nyata. Draf awal buatan AI memuat klaim yang lebih luas dari isi paper ("semua disiplin"). Versi Canva menulis "turun 12 persen", padahal selisih 33,8% dan 21,8% adalah 12 poin persen. Kalimat "hingga 6%" juga diganti menjadi "sekitar 6% (perkiraan penulis)", karena angka itu adalah estimasi penulis dari kenaikan 0,47 simpangan baku. Setiap koreksi tercatat di Tabel jejak perbaikan.
+
+**Agent Package *Visualization Agent*** mengikat alur itu menjadi paket yang bisa dijalankan dengan layanan AI biasa. AI boleh mengusulkan jenis visual dan memeriksa draf, tetapi tidak boleh mengarang atau menghitung ulang angka, memilihkan temuan kunci, atau menyatakan visual sudah akurat. Paket ini memakai prompt P-V01 v0.2 buatan Kafka, yang diuji pada empat skenario. Pada uji ulang, prompt memenuhi 8 dari 10 kriteria untuk paper contoh, 7 dari 8 untuk masukan kurang lengkap, dan 8 dari 8 untuk instruksi menyesatkan.
+
+**Learning Path tema 05** mengurutkan tujuh artefak tema (K, S, dan P dari Tim 09 dan Tim 10, ditambah C-V01) ke dalam siklus PUDAL, dari memilih temuan sampai uji pembaca, beserta tugas integratif dan kriteria lulusnya.
+
+**Batasan.** Ketiga karya masih draf. Uji pembaca oleh dua pengguna di luar Tim 09 dan 10, bagian presentasi Tim 10, dan uji seluruh Learning Path belum selesai. Agent Package sudah direview Olsen (Tim 10) dan ketujuh poinnya sudah ditanggapi. Hasil uji prompt juga belum tentu sama di model AI lain.
+
+## Mulai mencoba dalam sekitar 25 menit
+
+1. **Pilih paper dan tiga temuan (5 menit).** Ambil satu paper open access dalam bentuk PDF teks. Tulis audiens, satu kalimat pesan utama, dan tiga angka beserta lokasinya (misalnya "Results; Fig. 1B").
+2. **Tandai jenis angkanya (5 menit).** Untuk setiap angka, tulis apakah itu hasil ukur, perkiraan penulis, atau rasio, seperti di VKS C-V01.
+3. **Jalankan prompt P-V01 (10 menit).** Salin prompt dari artefak P-V01, isi bagian `[ISI]`, lalu minta dua alternatif visual per temuan. Tolak usulan yang menambah angka baru.
+4. **Isi tabel verifikasi (5 menit).** Tulis setiap angka di draf visual, lokasinya di paper, dan cocok atau tidak.
+5. **Minta umpan balik.** Minta satu rekan menyebutkan pesan utama visual Anda. Kirim temuan atau usulan perbaikan lewat [Issue #50](https://github.com/azral1962/kipp-triune-academic-commons/issues/50) di repositori kelas.
+
+## Penutup dan refleksi Triune Intelligence
+
+Proyek ini mengajarkan saya bahwa keluaran AI harus diverifikasi sebelum dipakai. Kecerdasan individu bekerja saat setiap anggota memeriksa angka dan memilih sendiri temuannya. Kecerdasan kolektif datang dari wawancara, review Tim 10, dan rekan yang menemukan kesalahan yang saya lewatkan. AI membantu menyusun draf dan usulan visual dalam batas yang kami tulis. Bagian yang belum diuji sudah kami tandai sebagai pekerjaan berikutnya.
+
+## Pemetaan TAIDA
+
+| Tahap | Isi dalam paper |
+| --- | --- |
+| Target | Mahasiswa S1 yang bisa membaca abstrak dan grafik sederhana; mampu membuat infografik dan presentasi yang angkanya dapat dicek |
+| Attention | Tiga dari empat responden pernah mendapat angka AI yang berbeda dari sumbernya |
+| Interest | Cara biasa tidak mencatat asal angka; responden meminta langkah runtut, checklist, dan label hasil ukur vs estimasi |
+| Desire | Case C-V01 dengan 12 angka terverifikasi dan tiga koreksi nyata; Agent Package dengan batas AI; Learning Path PUDAL |
+| Action | Lima langkah mencoba dalam sekitar 25 menit dan umpan balik lewat Issue #50 |
+
+## Daftar pustaka
+
+- Freeman, S., Eddy, S. L., McDonough, M., Smith, M. K., Okoroafor, N., Jordt, H., & Wenderoth, M. P. (2014). Active learning increases student performance in science, engineering, and mathematics. *Proceedings of the National Academy of Sciences, 111*(23), 8410–8415. <https://doi.org/10.1073/pnas.1319030111>
+- Rougier, N. P., Droettboom, M., & Bourne, P. E. (2014). Ten simple rules for better figures. *PLOS Computational Biology, 10*(9), e1003833. <https://doi.org/10.1371/journal.pcbi.1003833>
+
+## Karya yang dibahas
+
+- Case C-V01: [PR #9](https://github.com/azral1962/kipp-triune-academic-commons/pull/9) · Agent Package: [PR #11](https://github.com/azral1962/kipp-triune-academic-commons/pull/11) · Learning Path tema 05: [PR #55](https://github.com/azral1962/kipp-triune-academic-commons/pull/55) · Prompt P-V01: [PR #45](https://github.com/azral1962/kipp-triune-academic-commons/pull/45)
+
+## Catatan atribusi AI
+
+AI generatif (Claude) digunakan untuk menyusun draf paper ini dari isi Case C-V01, spesifikasi Agent Package, Learning Path, dan catatan wawancara tim. Keluarannya diperiksa dengan mencocokkan setiap angka ke paper Freeman dkk. (2014), Tabel verifikasi angka C-V01, hasil uji P-V01, dan catatan wawancara. Bagian yang saya ubah adalah rumusan target, contoh kesalahan, dan refleksi. Keterbatasan yang tersisa: hasil uji pembaca belum tersedia, jadi klaim kegunaan belum diuji pada pengguna di luar tim.
