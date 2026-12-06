@@ -5,6 +5,49 @@ title: "Showcase dan Hasil"
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/03-showcase.qmd)
 
 
-**Tautan artefak/katalog dan bahan atau bukti showcase:** [Isi].
+**Tautan artefak/katalog dan bahan atau bukti showcase:** [Slide 5 menit](slide-5-menit.qmd) · [Paper TAIDA](paper-taida.qmd) · Case C-V01 ([PR #9](https://github.com/azral1962/kipp-triune-academic-commons/pull/9)) · Agent Package ([PR #11](https://github.com/azral1962/kipp-triune-academic-commons/pull/11)) · Learning Path tema 05 ([PR #55](https://github.com/azral1962/kipp-triune-academic-commons/pull/55)) · Prompt P-V01 ([PR #45](https://github.com/azral1962/kipp-triune-academic-commons/pull/45)) · Umpan balik pengguna: [Issue #50](https://github.com/azral1962/kipp-triune-academic-commons/issues/50)
 
-Jelaskan kebutuhan pengguna, peragakan penggunaan artefak, perlihatkan hasil uji, perubahan, dampak dan keterbatasan. Tunjukkan TAIDA dalam penyajian serta peran II, CI dan AI. Catat pertanyaan dan saran dari tim lain, jawaban, dan tindak lanjut.
+## Kebutuhan pengguna
+
+Tim 09 mewawancarai empat mahasiswa S1 (R01–R04). Tiga di antaranya pernah menerima angka dari AI yang berbeda dari sumbernya, dan satu orang salah menyalin satuan dari tabel paper ke visual. Keempatnya meminta langkah yang runtut atau checklist. R02 juga meminta label yang memisahkan hasil ukur dari perkiraan penulis.
+
+## Peragaan
+
+Saya membawakan showcase dengan [slide 5 menit](slide-5-menit.qmd), satu slide per menit:
+
+1. Masalah: angka dari ringkasan AI tidak tercatat asalnya.
+2. Perbandingan jalur biasa dengan jalur Triune yang mencatat temuan dan lokasinya lebih dulu.
+3. Cara ketiga karya bekerja bersama: Learning Path mengurutkan langkah, Agent Package membatasi AI, dan Case C-V01 menjadi contoh lengkap.
+4. Bukti dari Case C-V01: Tabel verifikasi 12 angka dan tiga koreksi.
+5. Ajakan mencoba alur ini dalam sekitar 25 menit, lalu mengirim umpan balik ke Issue #50.
+
+Saat peragaan, saya membuka Tabel verifikasi angka di Case C-V01 dan menunjukkan baris "turun 12 persen" yang kami koreksi menjadi "12 poin persen".
+
+## Hasil uji dan perubahan
+
+| Bukti | Hasil | Perubahan |
+|---|---|---|
+| Verifikasi angka C-V01 | 12 angka dicocokkan ke Freeman dkk. (2014), 3 kesalahan ditemukan | Klaim "semua disiplin" dihapus; "turun 12 persen" menjadi "12 poin persen"; "hingga 6%" menjadi "sekitar 6% (perkiraan penulis)" |
+| Uji prompt P-V01 v0.2 | 8/10 (paper contoh), 7/8 (masukan kurang lengkap), 8/8 (instruksi menyesatkan) | Skenario T1–T3 dicatat di Agent Package; T4 menunggu uji pengguna |
+| Review Olsen (Tim 10) pada PR #11 | 7 poin masukan | 5 diperbaiki, 1 sebagian, 1 dijelaskan |
+| Uji pembaca U01/U02 | Belum ada hasil | [Isi setelah uji Sarah selesai] |
+
+## Dampak dan keterbatasan
+
+Pengguna bisa melacak setiap angka di infografik C-V01 ke lokasinya di paper. Agent Package juga melarang AI menambah atau menghitung ulang angka. Uji pembaca di luar Tim 09 dan 10 belum dilakukan, jadi kami belum bisa mengklaim karya ini memudahkan pengguna. Bagian presentasi (K-V02, P-V02) masih dikerjakan Tim 10, dan hasil prompt bisa berbeda di model AI lain.
+
+## TAIDA dalam penyajian
+
+Slide 2 menyentuh **Target** dan **Attention** dengan data wawancara. Slide 3 membangun **Interest** dengan membandingkan dua jalur. Slide 4 dan 5 memunculkan **Desire** lewat cara kerja dan bukti koreksi. Slide 6 berisi **Action**: lima langkah mencoba dan tautan umpan balik.
+
+## Peran II, CI, dan AI
+
+- **II (kecerdasan individu):** saya menulis Case C-V01 dan Agent Package, memeriksa angka, dan memilih temuan yang masuk ke visual.
+- **CI (kecerdasan kolektif):** wawancara R01–R04, verifikasi angka oleh Obert, prompt dari Kafka, dan review Olsen dari Tim 10.
+- **AI:** Claude menyusun draf dan mengusulkan bentuk visual. Setiap angka keluarannya kami cocokkan ke paper sebelum dipakai.
+
+## Pertanyaan, saran, dan tindak lanjut
+
+| Penanya (tim) | Pertanyaan atau saran | Jawaban | Tindak lanjut |
+|---|---|---|---|
+| [Isi setelah sesi showcase] | | | |
