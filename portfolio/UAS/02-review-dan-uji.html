@@ -289,14 +289,8 @@ ul.task-list li input[type="checkbox"] {
 
 
 <p><a href="../../portfolio/UAS/index.html">Indeks</a> · <a href="../../examples/UAS/02-review-dan-uji.qmd">Contoh</a></p>
-<p><strong>ID artefak, PR, dan hasil validasi:</strong> [Tautkan].</p>
+<p><strong>ID artefak, PR, dan hasil validasi:</strong> C-V01 (<a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/9">PR #9</a>), Agent Package (<a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/11">PR #11</a>), Learning Path (<a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/55">PR #55</a>). <code>python scripts/check_artifacts.py</code>: PASS pada ketiga branch; <code>python scripts/check_portal.py</code>: PASS pada branch Learning Path.</p>
 <table class="caption-top table">
-<colgroup>
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-</colgroup>
 <thead>
 <tr class="header">
 <th>Bukti</th>
@@ -308,19 +302,26 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>Review lintas tim</td>
-<td>[Isi reviewer, tanggal, komentar substantif]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td>Olsen (Tim 10), 6 Des 2026, PR #11: wawancara baru 2; moda “alamiah” belum dijelaskan; T1–T4 belum ada hasil; cakupan presentasi belum ada; belum ada bagian Keluaran, prasyarat K-V02/P-V02, dan cara umpan balik; [TODO] di catatan AI; saran reviewer dari tema lain</td>
+<td>5 poin diperbaiki, 1 sebagian (T4 menunggu uji pengguna), 1 dijelaskan (reviewer sesuai <code>team-roster.csv</code>); revisi di commit c2b2517 dan tanggapan per poin di PR #11</td>
+<td>Reviewer: Olsen; tanggapan: Azka (<a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/11">PR #11</a>)</td>
 </tr>
 <tr class="even">
+<td>Verifikasi angka internal (C-V01)</td>
+<td>12 angka infografik dicocokkan ke Freeman dkk. (2014); ditemukan klaim “semua disiplin”, “turun 12 persen”, dan “hingga 6%”</td>
+<td>Dikoreksi menjadi klaim sesuai paper, “12 poin persen”, dan “sekitar 6% (perkiraan penulis)”; tercatat di Tabel jejak perbaikan</td>
+<td>Obert, Azka (<a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/9">PR #9</a>)</td>
+</tr>
+<tr class="odd">
 <td>Uji pengguna di luar tim</td>
-<td>[Isi tugas, minimal 2 pengguna, hasil dan batas uji]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td>Belum dilakukan untuk C-V01, Agent Package, dan Learning Path. Uji pembaca U01/U02 (5 pertanyaan) dikoordinasikan Sarah</td>
+<td>Akan dicatat setelah uji selesai</td>
+<td>Sarah (koordinator uji)</td>
 </tr>
 </tbody>
 </table>
-<p>Cantumkan sumber yang diperiksa dan deklarasi AI: alat, tujuan, keluaran yang dipakai/ditolak, pemeriksaan manusia dan keterbatasan. Jangan publikasikan data pribadi atau materi tanpa izin.</p>
+<p><strong>Sumber yang diperiksa:</strong> Freeman dkk. (2014), PNAS 111(23): 8410–8415, <a href="https://doi.org/10.1073/pnas.1319030111" class="uri">https://doi.org/10.1073/pnas.1319030111</a>, dibuka langsung untuk mencocokkan 12 angka.</p>
+<p><strong>Deklarasi AI:</strong> AI generatif (Claude) dipakai untuk menyusun draf C-V01, VKS, infografik v0.2, spesifikasi Agent Package, Learning Path, pesan koordinasi, serta paper dan slide portfolio ini. Keluaran yang ditolak atau dikoreksi antara lain klaim “semua disiplin” dan pembacaan arah review di <code>team-roster.csv</code> yang keliru. Semua angka diperiksa manusia terhadap paper. Keterbatasan: belum ada uji pengguna di luar tim untuk karya integrasi. Tidak ada data pribadi responden yang dipublikasikan; responden memakai kode R01–R04.</p>
 
 
 
