@@ -1,0 +1,43 @@
+/*-- scss:defaults --*/
+$body-bg: #ffffff;
+$body-color: #1f2933;
+$link-color: #0f766e;
+$presentation-heading-color: #12263a;
+$presentation-font-size-root: 32px;
+$presentation-h2-font-size: 1.35em;
+$presentation-heading-font-weight: 700;
+
+/*-- scss:rules --*/
+.reveal h2 {
+  margin-bottom: 0.2em;
+}
+.reveal h2::after {
+  content: "";
+  display: block;
+  width: 2.2em;
+  height: 5px;
+  margin-top: 0.25em;
+  border-radius: 3px;
+  background: #0f766e;
+}
+.reveal .cell-output-display {
+  margin: 0.6em 0 0.8em;
+}
+.reveal .cell-output-display svg {
+  display: block;
+  margin: 0 auto;
+  max-width: 100% !important;
+  width: 100%;
+  height: auto;
+  max-height: 330px;
+}
+.reveal .slides section ul {
+  font-size: 0.88em;
+  color: #3e4c59;
+}
+.reveal .slides section ul li { margin-bottom: 0.45em; }
+.reveal .slides section ul li::marker { color: #0f766e; }
+.reveal .title-slide h1.title { font-size: 2.2em; }
+.reveal .title-slide .subtitle { color: #0f766e; font-size: 0.9em; }
+.reveal .title-slide .quarto-title-author-name,
+.reveal .title-slide .date { color: #52606d; font-size: 0.75em; }

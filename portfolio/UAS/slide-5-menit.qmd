@@ -8,15 +8,20 @@ format:
   revealjs:
     slide-number: true
     transition: fade
+    theme: [default, slide.scss]
+execute:
+  eval: true
 ---
 
 ## Angka dari AI belum tentu ada di paper
 
 ```{mermaid}
 flowchart LR
-  A["Kondisi saat ini: angka diambil dari ringkasan AI"] --> B["Kesenjangan: asal angka tidak tercatat"]
-  B --> C["Akibat: salah salin dan angka rekaan lolos"]
-  C --> D["Target: setiap angka punya lokasi di paper"]
+  A["Ringkasan AI"]:::bad --> B["Angka disalin ke visual"]:::bad --> C["Asal angka tidak tercatat"]:::bad
+  D["Catat temuan dan lokasinya"]:::good --> E["Visual hanya dari temuan"]:::good --> F["Rekan cek tiap angka"]:::good
+  classDef base fill:#ffffff,stroke:#9aa5b1,color:#1f2933,font-size:17px
+  classDef bad fill:#fdf2f0,stroke:#d98c80,color:#8a2a1f,font-size:17px
+  classDef good fill:#eaf6f3,stroke:#5fa89b,color:#0b4f47,font-size:17px
 ```
 
 - 3 dari 4 responden pernah dapat angka AI berbeda
@@ -30,13 +35,12 @@ Bayangkan dosen menanyakan angka di infografik Anda berasal dari tabel mana, dan
 ## Dua jalur dari paper ke visual
 
 ```{mermaid}
-flowchart TD
-  P["Paper sumber"] --> X["AI sembarangan: minta ringkasan"]
-  X --> Y["Pilih angka menarik, langsung desain"]
-  Y --> Z["Kesalahan ketahuan setelah dipakai"]
-  P --> V["Triune: catat temuan dan lokasinya (VKS)"]
-  V --> W["AI usulkan visual, manusia memilih"]
-  W --> T["Tabel verifikasi sebelum dipakai"]
+flowchart LR
+  P["Paper sumber"]:::base --> X1["Minta ringkasan AI"]:::bad --> X2["Pilih angka menarik"]:::bad --> X3["Salah ketahuan belakangan"]:::bad
+  P --> V1["Catat temuan dan lokasi"]:::good --> V2["AI usul, manusia pilih"]:::good --> V3["Tabel verifikasi dulu"]:::good
+  classDef base fill:#ffffff,stroke:#9aa5b1,color:#1f2933,font-size:17px
+  classDef bad fill:#fdf2f0,stroke:#d98c80,color:#8a2a1f,font-size:17px
+  classDef good fill:#eaf6f3,stroke:#5fa89b,color:#0b4f47,font-size:17px
 ```
 
 - Jalur biasa tidak mencatat asal angka
@@ -50,16 +54,12 @@ Ada dua jalur dari paper ke visual. Jalur kiri yang biasa kita pakai: minta AI m
 ## Cara kerja paket tema 05
 
 ```{mermaid}
-sequenceDiagram
-  participant M as Mahasiswa
-  participant A as Artefak K-V01 dan S-V01
-  participant AI as AI dengan prompt P-V01
-  participant R as Rekan
-  M->>A: Pelajari prinsip visual jujur
-  M->>AI: Kirim temuan beserta lokasinya
-  AI-->>M: Dua alternatif visual, tanpa angka baru
-  M->>R: Minta cek Tabel verifikasi
-  R-->>M: Angka cocok atau perlu revisi
+flowchart LR
+  LP["Learning Path: urutan belajar"]:::base --> K["K-V01 dan S-V01: prinsip"]:::good --> AI["AI usulkan visual (P-V01)"]:::good
+  AG["Agent Package: batas AI"]:::base --> M["Mahasiswa memilih"]:::good --> R["Rekan cek angka"]:::good
+  classDef base fill:#ffffff,stroke:#9aa5b1,color:#1f2933,font-size:17px
+  classDef bad fill:#fdf2f0,stroke:#d98c80,color:#8a2a1f,font-size:17px
+  classDef good fill:#eaf6f3,stroke:#5fa89b,color:#0b4f47,font-size:17px
 ```
 
 - Learning Path mengurutkan 8 langkah dalam siklus PUDAL
@@ -73,14 +73,13 @@ Paket tema 05 terdiri dari tiga karya yang saya kerjakan bersama tim. Learning P
 ## Bukti dan batasannya
 
 ```{mermaid}
-flowchart TD
-  F["Paper Freeman dkk. 2014"] --> V["12 angka dicocokkan ke paper"]
-  V --> K["3 kesalahan dikoreksi"]
-  P["Prompt P-V01 v0.2"] --> U["Uji 4 skenario"]
-  O["Review Olsen, Tim 10"] --> R["7 poin ditanggapi"]
-  K --> B["Belum: uji pembaca U01 dan U02"]
-  U --> B
-  R --> B
+flowchart LR
+  V["12 angka dicek ke paper"]:::good --> K["3 kesalahan dikoreksi"]:::good --> B["Belum: uji pembaca U01, U02"]:::bad
+  P["Prompt P-V01 v0.2"]:::good --> U["Lulus 4 skenario uji"]:::good --> B
+  O["Review Olsen, Tim 10"]:::good --> R["7 poin ditanggapi"]:::good --> B
+  classDef base fill:#ffffff,stroke:#9aa5b1,color:#1f2933,font-size:17px
+  classDef bad fill:#fdf2f0,stroke:#d98c80,color:#8a2a1f,font-size:17px
+  classDef good fill:#eaf6f3,stroke:#5fa89b,color:#0b4f47,font-size:17px
 ```
 
 - Koreksi: "turun 12 persen" menjadi 12 poin persen
@@ -95,10 +94,11 @@ Buktinya ada di repositori. Di Case C-V01 dengan paper Freeman dan rekan tahun 2
 
 ```{mermaid}
 flowchart LR
-  A["Buka Learning Path tema 05"] --> B["Pilih paper dan 3 temuan"]
-  B --> C["Jalankan prompt P-V01"]
-  C --> D["Isi tabel verifikasi"]
-  D --> E["Kirim umpan balik ke Issue 50"]
+  A["Buka Learning Path"]:::base --> B["Pilih paper open access"]:::base --> C["Catat 3 temuan"]:::base
+  D["Jalankan prompt P-V01"]:::good --> E["Isi tabel verifikasi"]:::good --> F["Kirim umpan balik"]:::good
+  classDef base fill:#ffffff,stroke:#9aa5b1,color:#1f2933,font-size:17px
+  classDef bad fill:#fdf2f0,stroke:#d98c80,color:#8a2a1f,font-size:17px
+  classDef good fill:#eaf6f3,stroke:#5fa89b,color:#0b4f47,font-size:17px
 ```
 
 - Pilih paper open access, catat 3 angka dan lokasinya
