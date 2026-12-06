@@ -1,7 +1,7 @@
 ---
 title: "AI-Mediated Communication Design"
 week: 14
-status: "Draft"
+status: "Siap dinilai"
 self_score: "19"
 assessor_score: "—"
 description: "AI role, prompt, output, human revision, boundary, dan risk."
