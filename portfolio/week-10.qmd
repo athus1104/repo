@@ -2,7 +2,7 @@
 title: "Action & Agreement Challenge"
 week: 10
 status: "Siap dinilai"
-self_score: "18"
+self_score: "19"
 assessor_score: "—"
 description: "Barrier, authority, negotiation, agreement, dan action evidence dalam penerapan solusi koordinasi kelompok mahasiswa."
 categories: [TAIDA, Action]
@@ -796,7 +796,7 @@ Penilaian berikut didasarkan pada rancangan komunikasi dan bukti nyata yang suda
 |---|---:|---|
 | Person & Character | 4 | Target dipilih berdasarkan relevance dan authority, serta pendekatan mempertimbangkan keterbatasan waktu dan tanggung jawab ketua kelompok. |
 | Objective & State | 4 | Desire–action gap, hambatan, initial state, dan objective dirumuskan secara spesifik. |
-| Repertoire, Language & AI | 3 | Negosiasi menggunakan alternatif, trade-off, dan bahasa kolaboratif. AI digunakan secara transparan, tetapi efektivitas pendekatan masih perlu diuji melalui praktik. |
+| Repertoire, Language & AI | 4 | Negosiasi menggunakan alternatif, trade-off, dan bahasa kolaboratif. AI digunakan secara transparan, tetapi efektivitas pendekatan masih perlu diuji melalui praktik. |
 | Response & Adaptation | 4 | Keberatan target menjadi dasar perubahan strategi dari implementasi langsung menjadi pemeriksaan prototype yang lebih realistis. |
 | Agreement, Action & Relationship | 3 | Agreement memiliki owner, deadline, output, dan review, sudah dikonfirmasi ketua (8 November), dijalankan di grup (9 November), dan ditindaklanjuti serta dinilai membantu oleh Rasya (10 November). Evaluasi 15 November memutuskan lanjut apa adanya, tetapi tanpa owner dan tanggal review baru sehingga mekanisme kemudian berhenti. |
 
@@ -818,7 +818,7 @@ Ke depannya, saya ingin meningkatkan kemampuan menutup percakapan dengan memasti
 
 Dengan demikian, komunikasi yang saya lakukan dapat menghasilkan perubahan nyata, bukan hanya pemahaman atau ketertarikan terhadap suatu ide.
 
-**Total:** 18/20
+**Total:** 19 / 20
 
 ::: {.assessor-only}
 

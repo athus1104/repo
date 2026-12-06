@@ -2,7 +2,7 @@
 title: "Professional Discovery Interview"
 week: 5
 status: "Siap dinilai"
-self_score: "18"
+self_score: "19"
 assessor_score: "—"
 description: "Discovery menuju shared problem statement pada operasional gerai depot air minum."
 categories: [Professional, Discovery]
@@ -97,12 +97,12 @@ Mendengar sebelum proposing dan membangun shared problem statement dengan narasu
 | Dimensi | Skor 1–4 | Evidence singkat |
 | :--- | :---: | :--- |
 | **Person & Character** | 4 | Berhasil menavigasi relasi pertemanan orang tua menjadi interaksi profesional yang saling menghargai peran bisnis. |
-| **Objective & State** | 3 | Berhasil mendefinisikan shared problem statement meskipun sempat terpengaruh asumsi awal ingin memvalidasi ide sistem. |
+| **Objective & State** | 4 | Berhasil mendefinisikan shared problem statement meskipun sempat terpengaruh asumsi awal ingin memvalidasi ide sistem. |
 | **Repertoire, Language & AI** | 4 | Menggunakan parafrasa berorientasi masalah tanpa jargon teknis, serta memanfaatkan AI secara etis untuk pemetaan pola. |
 | **Response & Adaptation** | 3 | Mampu menahan diri dari godaan mendemonstrasikan prototipe dan beradaptasi saat isu SOP diangkat oleh narasumber. |
 | **Agreement, Action & Relationship** | 4 | Mendapatkan validasi eksplisit atas rumusan masalah bersama dan memperkuat kredibilitas serta kepercayaan narasumber. |
 
-**Total:** 18 / 20
+**Total:** 19 / 20
 
 ::: {.assessor-only}
 

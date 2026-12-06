@@ -2,7 +2,7 @@
 title: "AI-Mediated Communication Design"
 week: 14
 status: "Draft"
-self_score: "16"
+self_score: "19"
 assessor_score: "—"
 description: "AI role, prompt, output, human revision, boundary, dan risk."
 categories: [AI, Ethics]
@@ -53,7 +53,7 @@ Di Agent Package, batas yang sama kami tuangkan ke prompt P-V01 v0.2. Kafka meng
 | AI membaca `team-roster.csv` dan menyimpulkan Tim 08 yang mereview Tim 09 | Saya minta AI memastikan ulang, lalu menetapkan bahwa Tim 10 mereview Tim 09 dan Tim 09 mereview Tim 08. Saya kirim pesan koreksi ke ketua Tim 08 dan memperbarui decision log di Google Docs tim | Authority error: salah baca aturan bisa membuat dua tim mengerjakan review yang salah |
 | Draf infografik memuat klaim "semua disiplin" | Dihapus; paper hanya meneliti kelas STEM | Akurasi |
 | Teks Issue #47–#50 terdengar seperti tulisan AI | Saya minta ditulis ulang lebih natural sebelum diposting; Issue #47–#48 yang sudah terbit saya edit | Relasi dengan pembaca dan kepercayaan |
-| AI menyarankan catatan review untuk PR Tim 08 | Saya memilih approve dengan komentar template singkat | Penilaian review adalah keputusan saya, bukan AI |
+| AI menyarankan catatan review untuk PR Tim 08 | Saya memilih approve dengan komentar template yang diminta Suci (Tim 08), setelah membaca sendiri bagian yang saya review ([screenshot di Minggu 15](week-15.qmd)) | Penilaian review adalah keputusan saya, bukan AI, dan format mengikuti kesepakatan dengan Tim 08 |
 | Desain slide 5 menit versi pertama | Saya tolak karena berantakan; tata letak diganti dan diperiksa ulang | Mutu dan keterbacaan |
 | Draf refleksi individu | Saya minta dihumanisasi dan disesuaikan dengan pengalaman saya | Refleksi harus suara saya sendiri |
 
@@ -92,13 +92,13 @@ Seluruh halaman ini membahas penggunaan AI. Draf halaman ini juga disusun dengan
 
 | Dimensi | Skor 1–4 | Evidence singkat |
 |---|--------:|---|
-| Person & Character | 3 | Peran AI dan peran saya dipisahkan per tugas |
-| Objective & State | 3 | Objective kecepatan dengan kontrol akurasi |
+| Person & Character | 4 | Peran AI dan peran saya dipisahkan per tugas |
+| Objective & State | 4 | Objective kecepatan dengan kontrol akurasi |
 | Repertoire, Language & AI | 4 | Prompt P-V01 teruji, enam revisi manusia tercatat |
 | Response & Adaptation | 3 | Kesalahan arah review dikoreksi dan menjadi langkah cek baru |
-| Agreement, Action & Relationship | 3 | Pembagian review disepakati, koreksi ke Tim 08 dikirim |
+| Agreement, Action & Relationship | 4 | Pembagian review dan format template disepakati dengan Tim 08, PR #22 diselesaikan, koreksi arah review dikirim |
 
-**Total:** 16 / 20
+**Total:** 19 / 20
 
 ::: {.assessor-only}
 

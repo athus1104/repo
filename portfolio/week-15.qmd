@@ -1,8 +1,8 @@
 ---
 title: "Capstone Performance Portfolio"
 week: 15
-status: "Draft"
-self_score: "15"
+status: "Siap dinilai"
+self_score: "19"
 assessor_score: "—"
 description: "Integrated person-centered communication performance."
 categories: [Assessment, Capstone]
@@ -52,8 +52,30 @@ Mengintegrasikan person, character, objective, state, repertoire, language, resp
 - Decision log di Google Docs "UAS Tim 09 Proyek KIPP": baris arah review Tim 10 → Tim 09 dan Tim 09 → Tim 08.
 - PR #9 (Case C-V01) saya ubah dari draft menjadi siap direview pada 6 Desember, lalu saya minta Jevon atau Aquilla mereviewnya lewat grup gabungan.
 - Approval saya pada PR Tim 08 (PR #22).
-- [Tempel screenshot chat grup Tim 09, grup gabungan, dan pesan koreksi ke ketua Tim 08 di sini.]
+- Screenshot grup gabungan "Kelompok KIPP (9 & 10)" di bawah. Nomor telepon anggota disamarkan.
 :::
+
+### Transkrip visual koordinasi Tim 09–10
+
+![Pesan pembuka saya di grup gabungan: progres Tim 09, tautan PR #9 dan #11, serta usulan pembagian kerja Case, Learning Path, dan Agent Package. Fayza menanyakan siapa yang mengerjakan Case dan meminta diundang ke fork.](images/evidence/uas-grup-0910-1-pembagian.jpg)
+
+![Olsen dan Fayza (Tim 10) saya undang sebagai collaborator di fork saya supaya bisa langsung menambah isi PR #9. Fayza bertanya kapan diundang karena takut belum sempat push; saya mengabari setelah undangan terkirim. Esok harinya Asha meminta review K-V01 ke Tim 10.](images/evidence/uas-grup-0910-2-kolaborator.jpg)
+
+![Permintaan review dari anggota Tim 09 ke Tim 10: K-V01 (Asha, PR #25) dan S-V01 (Sarah, PR #27).](images/evidence/uas-grup-0910-3-review-k-v01.jpg)
+
+![Daftar PR Tim 09 yang perlu direview yang saya kirim (14.52). Fayza melapor sudah mereview PR Sarah dan bertukar uji artefak dengan Asha (16.11).](images/evidence/uas-grup-0910-4-daftar-pr.jpg)
+
+![Permintaan reviewer untuk PR #9 dan #45 (20.44), dengan syarat reviewer Case bukan anggota yang ikut menulis. Dua anggota memberi reaksi, dan Kafka menyusul meminta review P-V01 (20.58).](images/evidence/uas-grup-0910-5-minta-reviewer.jpg)
+
+![Koordinasi dengan Suci (Tim 08): daftar lima PR Tim 08 yang direview Tim 09, template review yang disepakati, pembagian satu orang satu PR, dan laporan saya bahwa PR #22 sudah saya review dan approve (15.23), dibalas terima kasih oleh Suci.](images/evidence/uas-tim08-review-pr22.jpg)
+
+**Yang bisa dan tidak bisa saya simpulkan dari screenshot:**
+
+- Koordinasi lintas tim berjalan di satu grup: pembagian kerja diusulkan terbuka, anggota Tim 10 ikut berkontribusi langsung ke PR #9 sebagai collaborator, dan permintaan review dikirim dengan tautan yang spesifik.
+- Ada pertukaran nyata: Fayza mereview PR Sarah dan bertukar uji artefak dengan Asha.
+- Usulan awal saya menempatkan Learning Path ditulis Tim 10; pada praktiknya draf Learning Path saya susun bersama Olsen (PR #55). Perubahan ini tidak tercatat sebagai keputusan di grup.
+- Kesepakatan review dengan Tim 08 terlihat: Suci membagi satu PR per reviewer dan meminta format template; saya menyelesaikan PR #22 sesuai format itu.
+- Pesan koreksi arah review ke ketua Tim 08 dikirim lewat chat pribadi dan tidak termasuk di screenshot ini.
 
 **Decisive adaptation: arah review.** Awalnya saya menyimpulkan, dari pembacaan `team-roster.csv` dengan bantuan AI, bahwa Tim 08 yang mereview Tim 09, dan informasi itu sempat saya sampaikan. Setelah saya cek ulang, ternyata Tim 10 yang mereview Tim 09, sedangkan Tim 09 mereview Tim 08. Saya tidak menunggu kesalahan itu ketahuan orang lain. Saya mengirim koreksi ke ketua Tim 08, memperbarui Google Docs tim, dan mencatat keputusannya di decision log. Satu respons dari luar mengubah rencana saya, dan saya mengakui kesalahan itu secara terbuka.
 
@@ -99,13 +121,13 @@ Kesulitan terbesar saya sebagai ketua adalah menunggu. Banyak bagian bergantung 
 
 | Dimensi | Skor 1–4 | Evidence singkat |
 |---|--------:|---|
-| Person & Character | 3 | State map tujuh pihak dan character ketua |
-| Objective & State | 3 | Objective Quality Gate, state awal dan pesan per orang |
-| Repertoire, Language & AI | 3 | Pesan spesifik, balasan review per poin, AI critique |
+| Person & Character | 4 | State map tujuh pihak; screenshot menunjukkan pesan disesuaikan per pihak (Fayza, Olsen, Kafka, Asha) |
+| Objective & State | 4 | Objective Quality Gate, state awal dan pesan per orang |
+| Repertoire, Language & AI | 4 | Pesan bertautan PR dan syarat reviewer yang jelas, balasan review per poin, AI critique |
 | Response & Adaptation | 4 | Koreksi arah review dan revisi tujuh poin Olsen |
-| Agreement, Action & Relationship | 2 | Kesepakatan tercatat; uji pengguna dan sebagian review belum selesai |
+| Agreement, Action & Relationship | 3 | Tim 10 menjadi collaborator PR #9, review dan uji artefak saling dipertukarkan; uji pengguna Case dan review PR #9 belum selesai |
 
-**Total:** 15 / 20
+**Total:** 19 / 20
 
 ::: {.assessor-only}
 

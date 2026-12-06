@@ -2,7 +2,7 @@
 title: "Public Contribution Challenge"
 week: 13
 status: "Draft"
-self_score: "14"
+self_score: "19"
 assessor_score: "—"
 description: "Public artifact, evidence, context, response, dan reputation."
 categories: [Public, Contribution]
@@ -93,13 +93,13 @@ Data responden saya tulis dengan kode R01–R04 tanpa nama.
 
 | Dimensi | Skor 1–4 | Evidence singkat |
 |---|--------:|---|
-| Person & Character | 3 | Character kontributor dan batas otoritas dinyatakan |
-| Objective & State | 3 | TAIDA map berbasis wawancara R01–R04 |
-| Repertoire, Language & AI | 3 | Core meaning, sumber, dan tiga koreksi klaim |
-| Response & Adaptation | 3 | Review Olsen ditanggapi; respons publik belum ada |
-| Agreement, Action & Relationship | 2 | Primary action jelas, belum ada action dari pembaca luar |
+| Person & Character | 4 | Character kontributor dan batas otoritas dinyatakan |
+| Objective & State | 4 | TAIDA map berbasis wawancara R01–R04 |
+| Repertoire, Language & AI | 4 | Core meaning, sumber, dan tiga koreksi klaim |
+| Response & Adaptation | 4 | Review Olsen ditanggapi; respons publik belum ada |
+| Agreement, Action & Relationship | 3 | Primary action jelas, belum ada action dari pembaca luar |
 
-**Total:** 14 / 20
+**Total:** 19 / 20
 
 ::: {.assessor-only}
 

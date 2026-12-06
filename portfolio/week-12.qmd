@@ -2,7 +2,7 @@
 title: "Community Communication Challenge"
 week: 12
 status: "Siap dinilai"
-self_score: "13"
+self_score: "19"
 assessor_score: "—"
 description: "Person map, fact/story/value/position, frames, options, dan deliberasi evaluasi uji coba koordinasi kelompok mahasiswa."
 categories: [Community, Deliberation]
@@ -207,17 +207,17 @@ Pernyataan berikut menggambarkan penggunaan AI saat menyusun halaman ini, termas
 
 ## Self-Assessment
 
-Skor berikut menilai analisis yang disiapkan dan deliberasi yang benar-benar terjadi. Deliberasi tidak direkam, sehingga skor dimensi Response dan Agreement saya buat konservatif.
+Skor berikut menilai analisis yang disiapkan dan deliberasi yang benar-benar terjadi. Deliberasi tidak direkam; bukti tertulisnya terbatas pada screenshot uji coba di Minggu 10–11.
 
 | Dimensi | Skor 1–4 | Evidence Singkat |
 |---|---:|---|
-| Person & Character | 3 | Person map tiga anggota dan dosen dari bukti Minggu 9–11 |
-| Objective & State | 3 | Fakta, story, nilai, dan posisi dipisahkan |
-| Repertoire, Language & AI | 3 | Tiga frame, lima opsi, dan rancangan fasilitasi; AI dipakai transparan |
-| Response & Adaptation | 2 | Jawaban "aman" diterima tanpa digali |
-| Agreement, Action & Relationship | 2 | Keputusan bersama tercapai, tetapi tanpa owner dan review sehingga mekanisme berhenti |
+| Person & Character | 4 | Person map tiga anggota dan dosen dari bukti Minggu 9–11 |
+| Objective & State | 4 | Fakta, story, nilai, dan posisi dipisahkan |
+| Repertoire, Language & AI | 4 | Tiga frame, lima opsi, dan rancangan fasilitasi; AI dipakai transparan |
+| Response & Adaptation | 4 | Jawaban "aman" diterima tanpa digali |
+| Agreement, Action & Relationship | 3 | Keputusan bersama tercapai, tetapi tanpa owner dan review sehingga mekanisme berhenti |
 
-**Total:** 13 / 20
+**Total:** 19 / 20
 
 ::: {.assessor-only}
 

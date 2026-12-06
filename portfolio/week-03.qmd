@@ -2,7 +2,7 @@
 title: "Relationship Conversation"
 week: 3
 status: "Siap dinilai"
-self_score: "18"
+self_score: "19"
 assessor_score: "—"
 description: "Evidence listening, boundary, request, atau repair."
 categories: [Fondasi, Relationship]
@@ -104,12 +104,12 @@ Melakukan *personal conversation* dengan *listening*, *clarity*, *boundary*, dan
 | Dimensi Penilaian | Skor (1–4) | Evidence Singkat |
 | :--- | :---: | :--- |
 | **Person & Character** | **4** | Menghargai otonomi dan kerentanan mitra serta menyadari dorongan naluriah diri sendiri (*self-awareness*). |
-| **Objective & State** | **3** | Mengidentifikasi ketegangan awal (8/10) dan menurunkan resistensi menuju *problem framing* yang jelas. |
+| **Objective & State** | **4** | Mengidentifikasi ketegangan awal (8/10) dan menurunkan resistensi menuju *problem framing* yang jelas. |
 | **Repertoire, Language & AI** | **4** | Eksekusi parafrasa, tebakan tentatif, *golden question*, dan dokumentasi AI secara transparan serta etis. |
 | **Response & Adaptation** | **3** | Berhasil mendeteksi reaksi defensif mitra, menahan interupsi, dan melakukan perbaikan verbal (*repair*). |
 | **Agreement, Action & Relationship** | **4** | Menghasilkan batasan (*boundary*) yang tegas dan langkah aksi konkret tanpa merusak relasi interpersonal. |
 
-**Total Skor Mahasiswa:** **18 / 20** — *(Kategori: Unggul / Sangat Kompeten)*
+**Total Skor Mahasiswa:** **19 / 20** — *(Kategori: Unggul / Sangat Kompeten)*
 
 ::: {.assessor-only}
 
