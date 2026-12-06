@@ -1,8 +1,8 @@
 ---
 title: "AI-Mediated Communication Design"
 week: 14
-status: "Belum dimulai"
-self_score: "—"
+status: "Draft"
+self_score: "16"
 assessor_score: "—"
 description: "AI role, prompt, output, human revision, boundary, dan risk."
 categories: [AI, Ethics]
@@ -22,4 +22,90 @@ Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan r
 [Buka contoh fiktif Minggu 14](../examples/week-14.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Konteks performance
+
+**Tanggal dan setting:** 4–6 Desember 2026, pengerjaan dan koordinasi proyek UAS KIPP tema 05. Komunikasinya berlangsung di grup WhatsApp Tim 09, grup gabungan Tim 09–10, chat pribadi, dan komentar PR/Issue di GitHub.
+
+**Persons dan relationship:** Saya ketua Tim 09. Orang yang saya ajak berkomunikasi: anggota Tim 09 (Natasha, Sarah, Kafka, Obert), Olsen sebagai ketua Tim 10 dan reviewer, Fayza dari Tim 10, serta ketua Tim 08 yang PR-nya direview tim saya.
+
+**Objective dan initial state:** Saya memakai AI untuk mempercepat penulisan artefak dan pesan koordinasi, tetapi fakta, keputusan, dan hubungan dengan orang lain harus tetap di tangan saya. Initial state: banyak pekerjaan dengan tenggat dekat, dan beberapa aturan proyek (arah review, syarat penguji) belum saya pahami dengan pasti.
+
+## Peran AI dan tanggung jawab manusia
+
+| Tugas | Peran AI | Tanggung jawab saya |
+|---|---|---|
+| Menulis draf Case C-V01, Agent Package, Learning Path, paper, dan slide | Copilot | Menetapkan isi, mencocokkan angka ke paper dan artefak tim, menolak bagian yang tidak sesuai |
+| Merancang batas AI untuk pengguna tema 05 (Agent Package) | Desainer aturan, diuji lewat prompt P-V01 buatan Kafka | Menentukan larangan: AI tidak boleh mengarang atau menghitung ulang angka, memilihkan temuan kunci, atau menyatakan visual sudah akurat |
+| Menyusun draf pesan ke anggota, Tim 10, dan Tim 08 | Translator/copilot gaya bahasa | Memutuskan apakah pesan dikirim, kepada siapa, dan dengan nada apa; saya yang mengirim |
+| Menyetujui PR, menerima pembagian reviewer, menjawab review | Tidak didelegasikan | Saya membaca sendiri PR Tim 08 dan memutuskan approve |
+| Membaca aturan proyek (arah review, syarat Quality Gate) | Asisten pembaca dokumen | Memastikan ulang ke sumber dan ke tim sebelum bertindak |
+
+## Prompt dan output
+
+Instruksi yang saya pakai berulang kali: isi hanya dari sumber yang ada (paper Freeman dkk. 2014, catatan wawancara, artefak tim); kalau informasinya belum ada, tulis `[TODO]` dan sebutkan siapa yang harus mengisinya; teks yang akan dibaca orang lain harus terdengar seperti saya, bukan seperti AI.
+
+Di Agent Package, batas yang sama kami tuangkan ke prompt P-V01 v0.2. Kafka mengujinya pada empat skenario. Hasil uji ulang: 8 dari 10 kriteria untuk paper contoh, 7 dari 8 untuk masukan kurang lengkap, dan 8 dari 8 untuk instruksi menyesatkan.
+
+## Human revision
+
+| Output AI | Revisi saya | Alasan |
+|---|---|---|
+| AI membaca `team-roster.csv` dan menyimpulkan Tim 08 yang mereview Tim 09 | Saya minta AI memastikan ulang, lalu menetapkan bahwa Tim 10 mereview Tim 09 dan Tim 09 mereview Tim 08. Saya kirim pesan koreksi ke ketua Tim 08 dan memperbarui decision log di Google Docs tim | Authority error: salah baca aturan bisa membuat dua tim mengerjakan review yang salah |
+| Draf infografik memuat klaim "semua disiplin" | Dihapus; paper hanya meneliti kelas STEM | Akurasi |
+| Teks Issue #47–#50 terdengar seperti tulisan AI | Saya minta ditulis ulang lebih natural sebelum diposting; Issue #47–#48 yang sudah terbit saya edit | Relasi dengan pembaca dan kepercayaan |
+| AI menyarankan catatan review untuk PR Tim 08 | Saya memilih approve dengan komentar template singkat | Penilaian review adalah keputusan saya, bukan AI |
+| Desain slide 5 menit versi pertama | Saya tolak karena berantakan; tata letak diganti dan diperiksa ulang | Mutu dan keterbacaan |
+| Draf refleksi individu | Saya minta dihumanisasi dan disesuaikan dengan pengalaman saya | Refleksi harus suara saya sendiri |
+
+## Privacy, authority, dan alasan tidak memakai AI lebih jauh
+
+- Responden wawancara ditulis dengan kode R01–R04 di artefak publik.
+- Kode verifikasi dan login akun saya masukkan sendiri; AI tidak memegang kredensial.
+- Membuat PR atau Issue publik atas nama saya hanya dilakukan setelah saya memberi persetujuan eksplisit.
+- Pesan yang berisiko bagi hubungan, misalnya menanggapi Fayza yang menutup PR #26 karena belum selesai, saya putuskan sendiri. Saya membalasnya singkat dan santai, mempersilakan dia merapikan dulu tanpa menekan.
+- Saya tidak memakai AI untuk mengirim pesan otomatis atau membalas atas nama saya, karena tim saling mengenal dan kesalahan nada lebih mahal daripada waktu yang dihemat.
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Saya tetap pengirim dan penanggung jawab setiap pesan. AI tidak tampil sebagai pihak ketiga di grup. |
+| Objective & state | Objective-nya kecepatan tanpa kehilangan akurasi. Kesalahan arah review menunjukkan bahwa kecepatan AI bisa memperbesar kesalahan kalau tidak dicek. |
+| Repertoire & language | Pesan ke anggota ditulis per orang dengan tugas spesifik; pesan ke tim lain lebih sopan dan menyertakan tautan PR. |
+| Response & adaptation | Setelah kesalahan arah review, saya menambah satu langkah: setiap aturan yang dibaca AI saya pastikan ulang sebelum dikirim ke orang lain. |
+| Agreement/action | Pembagian review yang benar disepakati dan dicatat di decision log; Tim 09 mereview PR Tim 08. |
+| Relationship outcome | Koreksi ke Tim 08 saya sampaikan langsung sehingga tidak ada pekerjaan review yang terbuang. |
+
+## Penggunaan AI
+
+Seluruh halaman ini membahas penggunaan AI. Draf halaman ini juga disusun dengan bantuan Claude dari catatan proyek, lalu saya periksa terhadap PR, Issue, dan chat yang tersedia.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Olsen (Tim 10) meminta bagian Catatan AI di Agent Package ditulis lengkap, tidak dibiarkan `[TODO]`.
+
+**Adaptation/replay:** Catatan AI saya tulis ulang sesuai format resmi (commit `c2b2517`), memuat alat, peran, bagian yang diubah, dan keterbatasan.
+
+**Next practice:** sebelum mengirim pesan yang berisi aturan atau pembagian tugas, saya cek satu kali ke sumber aslinya, meskipun draf AI terlihat meyakinkan.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|--------:|---|
+| Person & Character | 3 | Peran AI dan peran saya dipisahkan per tugas |
+| Objective & State | 3 | Objective kecepatan dengan kontrol akurasi |
+| Repertoire, Language & AI | 4 | Prompt P-V01 teruji, enam revisi manusia tercatat |
+| Response & Adaptation | 3 | Kesalahan arah review dikoreksi dan menjadi langkah cek baru |
+| Agreement, Action & Relationship | 3 | Pembagian review disepakati, koreksi ke Tim 08 dikirim |
+
+**Total:** 16 / 20
+
+::: {.assessor-only}
+
+### Assessment dosen
+
+**Skor:** — / 20
+**Evidence yang mendukung:** —
+**Prioritas perbaikan:** —
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

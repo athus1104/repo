@@ -1,7 +1,7 @@
 ---
 title: "Multi-Person Negotiation Challenge"
 week: 11
-status: "Perlu revisi"
+status: "Siap dinilai"
 self_score: "19"
 assessor_score: "—"
 description: "Stakeholder map, multi-state TAIDA, interests, options, trade-offs, negotiation, dan agreement dalam koordinasi kelompok mahasiswa."
@@ -556,7 +556,7 @@ Pemetaan stakeholder, analisis kepentingan, dan adaptasi solusi menjadi Prototyp
 :::
 
 ::: {.callout-important title="Status revisi"}
-Bagian sebelumnya berisi rancangan dan dialog latihan yang saya susun untuk menganalisis dan mengembangkan solusi. Diskusi nyata dengan kelompok berlangsung sejak awal November 2026 ketika kami mulai membahas tugas ini, dan saya catat terpisah di bawah ini apa adanya. Agreement dan action yang belum terkonfirmasi tetap saya tandai sebagai rencana, sehingga status halaman ini masih **Perlu revisi**.
+Bagian sebelumnya berisi rancangan dan dialog latihan yang saya susun untuk menganalisis dan mengembangkan solusi. Diskusi nyata dengan kelompok berlangsung sejak awal November 2026 ketika kami mulai membahas tugas ini, dan saya catat terpisah di bawah ini apa adanya. Agreement dan action yang belum terkonfirmasi tetap saya tandai sebagai rencana. Pembaruan 6 Desember 2026: evaluasi 15 November sudah terjadi dan hasilnya saya catat di bawah, sehingga halaman ini saya ajukan kembali untuk dinilai.
 :::
 
 ### Percakapan Nyata yang Sudah Terjadi
@@ -817,13 +817,28 @@ Karena Kafka belum menanggapi kompromi, saya menandainya dan menanyakan langsung
 
 **Kaitan dengan minggu ini:** Siklus negosiasi multi-pihak lengkap dalam satu malam: dissent muncul (Kafka, 21.35), opsi kompromi diajukan (21.41), kedua pihak lain menyetujui (Rasya 21.41, Kafka 21.46), lalu keputusan dicatat sebagai decision record (21.47). Kepentingan Kafka (cek progres tidak terlalu sering) terpenuhi setelah deadline internal, sementara kebutuhan kelompok untuk memantau progres menjelang deadline tetap terjaga.
 
+### Evaluasi Bersama (15 November 2026)
+
+Evaluasi uji coba berlangsung sesuai rencana pada 15 November 2026 dalam obrolan langsung, bukan di grup. Yang hadir: saya, Kafka (ketua), dan Rasya.
+
+- Saya menanyakan pengalaman masing-masing selama uji coba cek progres pukul 20.00 dan pesan pin.
+- Kafka dan Rasya sama-sama menyatakan mekanismenya aman. Tidak ada yang mengajukan keberatan atau usul perubahan baru.
+- **Keputusan:** lanjut apa adanya, yaitu cek progres pukul 20.00 dengan frekuensi sesuai decision record 12 November dan pin tetap dipakai.
+
+**Yang bisa dan tidak bisa saya simpulkan:**
+
+- Ketiga anggota grup menyetujui kelanjutan mekanisme. Siklus uji coba → evaluasi → keputusan selesai sesuai rencana yang diumumkan sejak 9 November.
+- Obrolan ini tidak direkam dan tidak ada notulen tertulis, jadi isinya saya tulis dari ingatan. Jawaban "aman" juga singkat dan tidak menyebut alasan.
+- Setelah evaluasi, cek progres dan pin tidak lagi berjalan sampai halaman ini diperbarui (6 Desember 2026). Kesepakatan lanjut tidak disertai owner baru atau tanggal review berikutnya, sehingga tidak ada yang memastikan mekanisme tetap berjalan.
+- Pada 6 Desember 2026 saya membacakan ringkasan evaluasi ini kepada Kafka dan Rasya secara langsung, dan keduanya membenarkannya. Konfirmasi ini juga lisan, sehingga belum ada bukti tertulis.
+
 ### Perubahan yang Saya Lakukan
 
 | Bagian yang dikritik | Perubahan | Status |
 |---|---|---|
-| Negosiasi multi-pihak hanya berupa skenario | Saya memfasilitasi diskusi nyata dengan ketua, penanggung jawab tugas, dan perwakilan anggota (atau teman sekelas sebagai pihak eksternal) | Berjalan: usulan dibuka ke grup (9 November 2026); Rasya ditanya langsung dan menyatakan setuju beserta alasannya (10 November 2026); Kafka mengusulkan frekuensi cek progres 2–3 hari sekali (12 November 2026); evaluasi bersama 15 November 2026 belum terjadi |
+| Negosiasi multi-pihak hanya berupa skenario | Saya memfasilitasi diskusi nyata dengan ketua, penanggung jawab tugas, dan perwakilan anggota (atau teman sekelas sebagai pihak eksternal) | Berjalan: usulan dibuka ke grup (9 November 2026); Rasya ditanya langsung dan menyatakan setuju beserta alasannya (10 November 2026); Kafka mengusulkan frekuensi cek progres 2–3 hari sekali (12 November 2026); evaluasi bersama 15 November 2026 dilakukan langsung bersama Kafka dan Rasya |
 | Dissent belum divalidasi oleh pihak yang menyampaikannya | Catatan dissent dikirim ke pihak terkait untuk dikonfirmasi apakah rumusannya sudah sesuai | Dissent pertama muncul 12 November 2026 (Kafka: cek progres 2–3 hari sekali); kompromi (harian sampai 13 November, lalu 2 hari sekali) disetujui Kafka sebagai pihak yang menyampaikan dissent (12 November 2026) |
-| Decision record belum disetujui stakeholder | Decision record dibagikan ke grup dan konfirmasi tiap pihak didokumentasikan | Sebagian: uji coba disetujui ketua (8 November 2026) dan Rasya (10 November 2026); decision record frekuensi cek progres disetujui ketiga anggota (12 November 2026); keputusan lanjut/ubah/stop menunggu evaluasi 15 November 2026 |
+| Decision record belum disetujui stakeholder | Decision record dibagikan ke grup dan konfirmasi tiap pihak didokumentasikan | Sebagian: uji coba disetujui ketua (8 November 2026) dan Rasya (10 November 2026); decision record frekuensi cek progres disetujui ketiga anggota (12 November 2026); evaluasi 15 November 2026 memutuskan lanjut apa adanya (lisan; dibenarkan kembali secara lisan oleh Kafka dan Rasya pada 6 Desember 2026) |
 
 ### Pesan untuk Memperoleh Konfirmasi Target
 
@@ -850,14 +865,15 @@ Untuk mengonfirmasi catatan percakapan setelah kelas, saya mengirim pesan beriku
 | Screenshot usulan kompromi frekuensi dan persetujuan Rasya | **Sudah dikumpulkan (12 November 2026)**: Rasya setuju (21.41) | `images/evidence/grup-2026-11-12-kompromi-frekuensi.jpg` |
 | Screenshot persetujuan Kafka dan decision record | **Sudah dikumpulkan (12 November 2026)**: disetujui ketiga anggota | `images/evidence/grup-2026-11-12-decision-record.jpg` |
 | Transkrip atau rekaman diskusi multi-pihak (dengan izin) | Belum dikumpulkan | `images/evidence/w11-transkrip-diskusi.png` (rencana nama file) |
-| Screenshot konfirmasi decision record dari tiap pihak | **Sebagian (12 November 2026)**: keputusan frekuensi disetujui ketiga anggota; decision record evaluasi 15 November belum ada | `images/evidence/w11-konfirmasi-keputusan.png` (rencana nama file) |
+| Screenshot konfirmasi decision record dari tiap pihak | **Sebagian (12 November 2026)**: keputusan frekuensi disetujui ketiga anggota; hasil evaluasi 15 November dicatat di bagian Evaluasi Bersama | `images/evidence/w11-konfirmasi-keputusan.png` (rencana nama file) |
 | Screenshot konfirmasi rumusan dissent dari perwakilan anggota | Belum dikumpulkan | `images/evidence/w11-konfirmasi-dissent.png` (rencana nama file) |
+| Konfirmasi Kafka dan Rasya atas hasil evaluasi 15 November | Dikonfirmasi lisan saat mengerjakan tugas bersama, 6 Desember 2026; belum ada bukti tertulis | — |
 
 Setelah bukti terkumpul, file disimpan di folder `portfolio/images/evidence/` dan ditampilkan di bagian ini. Respons asli target akan menggantikan respons role-play sebagai dasar penilaian agreement dan action.
 
 ## Self-Assessment
 
-Penilaian berikut didasarkan pada rancangan komunikasi dan bukti nyata yang sudah terkumpul (agreement dengan ketua 8 November, usulan yang dibuka ke grup 9 November, dan persetujuan Rasya 10 November). Evaluasi bersama dan decision record final belum terjadi.
+Penilaian berikut didasarkan pada rancangan komunikasi dan bukti nyata yang sudah terkumpul (agreement dengan ketua 8 November, usulan yang dibuka ke grup 9 November, dan persetujuan Rasya 10 November). Evaluasi bersama 15 November juga sudah terjadi dan memutuskan mekanisme dilanjutkan apa adanya, tetapi tidak direkam.
 
 | Dimensi | Skor 1–4 | Evidence Singkat |
 |---|---:|---|
@@ -865,7 +881,7 @@ Penilaian berikut didasarkan pada rancangan komunikasi dan bukti nyata yang suda
 | Objective & State | 4 | Objective setiap stakeholder dan perubahan state yang dituju dirumuskan secara spesifik. |
 | Repertoire, Language & AI | 4 | Negosiasi menggunakan active listening, reframing, common ground, options, trade-off, serta penggunaan AI yang transparan. |
 | Response & Adaptation | 4 | Konflik kepentingan mengenai kemudahan akses dan duplikasi informasi menghasilkan perubahan solusi dari V3 menjadi V4. |
-| Agreement, Action & Relationship | 3 | Uji coba sudah disetujui seluruh anggota grup (ketua 8 November, Rasya 10 November) dan mulai dijalankan. Decision record final dan hasil evaluasi 15 November belum ada. |
+| Agreement, Action & Relationship | 3 | Uji coba sudah disetujui seluruh anggota grup (ketua 8 November, Rasya 10 November) dan mulai dijalankan. Evaluasi 15 November memutuskan lanjut apa adanya, tetapi tanpa owner dan tanggal review baru sehingga mekanisme kemudian berhenti. |
 
 ### Refleksi Akhir
 

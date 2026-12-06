@@ -1,15 +1,15 @@
 ---
 title: "Community Communication Challenge"
 week: 12
-status: "Draft"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "13"
 assessor_score: "—"
 description: "Person map, fact/story/value/position, frames, options, dan deliberasi evaluasi uji coba koordinasi kelompok mahasiswa."
 categories: [Community, Deliberation]
 ---
 
-::: {.callout-important title="Status halaman: Draft"}
-Bagian analisis (person map, fact/story/value/position, frames, options, dan rancangan deliberasi) disusun pada 10 November 2026 dari bukti nyata Minggu 9–11. Deliberasi baru akan berlangsung pada **15 November 2026**, bersamaan dengan evaluasi uji coba. Bagian yang bergantung pada deliberasi tersebut saya tandai **Belum terjadi** dan akan saya isi apa adanya setelah sesi berlangsung.
+::: {.callout-important title="Status halaman"}
+Bagian analisis (person map, fact/story/value/position, frames, options, dan rancangan deliberasi) disusun pada 10 November 2026 dari bukti nyata Minggu 9–11. Deliberasi berlangsung pada **15 November 2026** dalam obrolan langsung. Hasilnya saya tambahkan pada 6 Desember 2026 dari ingatan karena obrolan itu tidak direkam.
 :::
 
 ## Kompetensi Target
@@ -142,22 +142,22 @@ Saya juga menyiapkan kemungkinan kombinasi, misalnya **B + D sebagai pilot dua m
 
 ## Sufficient Agreement
 
-::: {.callout-warning title="Belum terjadi"}
-Bagian ini diisi setelah deliberasi 15 November 2026. Kolom di bawah adalah format pencatatan, bukan hasil.
-:::
+Deliberasi berlangsung pada 15 November 2026 dalam obrolan langsung antara saya, Kafka, dan Rasya. Formatnya lebih singkat daripada rancangan di atas.
 
 | Elemen | Isi |
 |---|---|
-| Keputusan | — |
-| Siapa menyetujui | — |
-| Dissent (siapa, apa, dan apakah rumusannya sudah dikonfirmasi) | — |
-| Safeguard | — |
-| Tindakan (siapa, apa, kapan) | — |
-| Indikator dan tanggal review | — |
+| Keputusan | Opsi A: lanjut apa adanya. Cek progres pukul 20.00 dengan frekuensi sesuai decision record 12 November, pin tetap dipakai |
+| Siapa menyetujui | Kafka (ketua), Rasya, dan saya, secara lisan |
+| Dissent | Tidak ada. Kafka dan Rasya menyatakan mekanismenya aman |
+| Safeguard | Tidak dibahas secara eksplisit (lihat catatan di bawah) |
+| Tindakan (siapa, apa, kapan) | Tidak ditetapkan ulang; diasumsikan sama dengan agreement 8 November, yaitu saya sebagai pengingat |
+| Indikator dan tanggal review | Tidak ditetapkan |
+
+**Catatan jujur:** keputusan ini memenuhi syarat *sufficient agreement* karena semua pihak setuju dan tidak ada yang keberatan. Namun Tindakan dan Review tidak dirumuskan ulang. Akibatnya terlihat kemudian: sampai 6 Desember 2026, cek progres dan pin sudah tidak berjalan lagi.
 
 ### Draf Safeguard
 
-Safeguard berikut akan saya ajukan dalam deliberasi. Bagian yang diterima, diubah, atau ditolak kelompok akan saya catat.
+Safeguard berikut saya siapkan sebelum deliberasi. Karena semua anggota menyatakan mekanisme aman, kami tidak membahasnya satu per satu. Safeguard 3 dan 4 sudah berjalan sejak uji coba, sedangkan safeguard lain tidak pernah diputuskan secara eksplisit.
 
 1. Tidak ada sindiran atau teguran di grup bagi anggota yang tidak membalas cek progres. Balasan "skip" atau "aman" sudah cukup.
 2. Jalur japri ke saya atau ketua tetap tersedia untuk anggota yang bingung atau keberatan.
@@ -167,16 +167,12 @@ Safeguard berikut akan saya ajukan dalam deliberasi. Bagian yang diterima, diuba
 
 ## Deliberation Evidence
 
-::: {.callout-warning title="Belum terjadi"}
-Evidence akan berupa screenshot japri sebelum sesi, catatan atau screenshot jalannya diskusi, dan screenshot konfirmasi keputusan dari setiap anggota.
-:::
-
 | Artefak | Status | File |
 |---|---|---|
-| Screenshot japri dengan Rasya sebelum sesi | Belum dikumpulkan | `images/evidence/w12-japri-rasya.png` (rencana nama file) |
-| Catatan atau screenshot jalannya deliberasi | Belum dikumpulkan | `images/evidence/w12-deliberasi.png` (rencana nama file) |
-| Screenshot konfirmasi keputusan dari setiap anggota | Belum dikumpulkan | `images/evidence/w12-konfirmasi.png` (rencana nama file) |
-| Rekap data uji coba 9–15 November | Belum dikumpulkan | Ditulis di halaman ini |
+| Screenshot japri dengan Rasya sebelum sesi | Tidak ada bukti tertulis | — |
+| Catatan jalannya deliberasi | Ditulis dari ingatan pada 6 Desember 2026 (bagian Sufficient Agreement) | Halaman ini |
+| Konfirmasi Kafka dan Rasya atas hasil deliberasi | Dikonfirmasi lisan saat mengerjakan tugas bersama, 6 Desember 2026; belum ada bukti tertulis | — |
+| Bukti uji coba 9–12 November (cek progres, pendapat anggota, decision record) | Sudah ada | Screenshot di [Minggu 10](week-10.qmd) dan [Minggu 11](week-11.qmd) |
 
 ## Analisis Komunikasi
 
@@ -185,43 +181,43 @@ Evidence akan berupa screenshot japri sebelum sesi, catatan atau screenshot jala
 | Person & character | Tiga anggota dipetakan berdasarkan peran, kewenangan, dan cara berpartisipasi yang teramati dari screenshot Minggu 9–11; dosen dicatat sebagai pihak yang tidak hadir tetapi membatasi pilihan. |
 | Objective & state | Fakta, *story*, nilai, dan posisi dipisahkan. Belum ada perbedaan fakta; perbedaan ada pada penekanan. |
 | Repertoire & language | Tiga frame, lima opsi, round-robin, dan japri sebelum sesi telah disiapkan. Efektivitasnya belum teruji. |
-| Response & adaptation | *Belum terjadi.* Akan diisi dengan perubahan rencana yang dipicu oleh tanggapan anggota saat deliberasi. |
-| Agreement/action | *Belum terjadi.* |
-| Relationship outcome | *Belum terjadi.* |
+| Response & adaptation | Karena tidak ada keberatan, rencana deliberasi yang panjang (round-robin, tiga frame, lima opsi) tidak perlu dijalankan penuh. Kesalahan saya: jawaban "aman" saya terima tanpa bertanya lebih jauh, padahal aturan fasilitasi saya sendiri menyebut diam atau jawaban singkat tidak otomatis berarti setuju. |
+| Agreement/action | Opsi A disetujui ketiga anggota secara lisan. Tindakan, owner, dan tanggal review tidak dirumuskan ulang, sehingga mekanisme berhenti setelahnya. |
+| Relationship outcome | Tidak ada konflik. Kafka dan Rasya merasa mekanisme membantu, dan keputusan diambil bersama, bukan oleh saya sendiri. |
 
 ## Penggunaan AI
 
-::: {.callout-note title="Draf — periksa sebelum dinilai"}
-Pernyataan berikut menggambarkan penggunaan AI saat menyusun draf halaman ini. Perbarui bila ada penggunaan lain setelah deliberasi.
+::: {.callout-note title="Penggunaan AI"}
+Pernyataan berikut menggambarkan penggunaan AI saat menyusun halaman ini, termasuk pembaruan 6 Desember 2026.
 :::
 
 - **Alat dan peran AI:** Claude (Anthropic) membantu menyusun struktur halaman, merumuskan tiga frame dan lima opsi, serta menyusun kalimat pembuka deliberasi berdasarkan bukti yang sudah ada di portofolio Minggu 9–11.
 - **Prompt atau instruksi penting:** meminta draf portofolio Minggu 12 yang melanjutkan kasus grup kelompok dan memakai evaluasi 15 November sebagai sesi deliberasi.
-- **Output yang digunakan, diubah, atau ditolak:** *(isi setelah saya meninjau draf)*.
+- **Output yang digunakan, diubah, atau ditolak:** struktur halaman, frame, dan opsi saya gunakan. Hasil deliberasi tidak dikarang AI; isinya berasal dari keterangan saya, dan bagian yang tidak saya ingat (misalnya urutan bicara) sengaja tidak ditulis.
 - **Accuracy, privacy, dan authority:** semua fakta pada tabel fact/story/value/position diambil dari screenshot yang sudah ada. AI tidak diberi akses ke grup kelompok. Kata-kata anggota hanya dikutip dari screenshot yang sudah ada. Kafka mengetahui bahwa percakapan kami dipakai untuk portofolio (tertulis di chat 10 November 2026). Rasya sudah saya beri tahu secara langsung saat bertemu, sehingga tidak ada bukti tertulisnya. Keputusan kelompok tetap diambil oleh anggota, bukan oleh AI.
-- **Yang tetap saya pelajari sebagai manusia:** *(isi setelah deliberasi)*.
+- **Yang tetap saya pelajari sebagai manusia:** rancangan deliberasi yang rapi dari AI tidak menggantikan kebiasaan menutup kesepakatan dengan owner dan tanggal review.
 
 ## Feedback dan Tindak Lanjut
 
-**Feedback yang diterima:** *Belum ada.*
+**Feedback yang diterima:** Kafka dan Rasya menyatakan mekanisme cek progres dan pin aman serta layak dilanjutkan.
 
-**Adaptation/replay:** *Belum terjadi.*
+**Adaptation/replay:** Kalau mengulang sesi ini, sebelum menutup saya akan bertanya, "Oke lanjut. Siapa yang ngingetin, sampai kapan, dan kapan kita cek lagi?" Pertanyaan itu yang hilang pada 15 November.
 
-**Next practice:** *Ditentukan setelah deliberasi.*
+**Next practice:** setiap kesepakatan yang saya fasilitasi harus diakhiri dengan owner, tanggal review, dan satu pesan ringkasan tertulis di grup.
 
 ## Self-Assessment
 
-Skor belum saya isi karena evidence deliberasi belum ada. Menilai diri sebelum sesi berlangsung berarti menilai rencana, bukan performance.
+Skor berikut menilai analisis yang disiapkan dan deliberasi yang benar-benar terjadi. Deliberasi tidak direkam, sehingga skor dimensi Response dan Agreement saya buat konservatif.
 
 | Dimensi | Skor 1–4 | Evidence Singkat |
 |---|---:|---|
-| Person & Character | — | — |
-| Objective & State | — | — |
-| Repertoire, Language & AI | — | — |
-| Response & Adaptation | — | — |
-| Agreement, Action & Relationship | — | — |
+| Person & Character | 3 | Person map tiga anggota dan dosen dari bukti Minggu 9–11 |
+| Objective & State | 3 | Fakta, story, nilai, dan posisi dipisahkan |
+| Repertoire, Language & AI | 3 | Tiga frame, lima opsi, dan rancangan fasilitasi; AI dipakai transparan |
+| Response & Adaptation | 2 | Jawaban "aman" diterima tanpa digali |
+| Agreement, Action & Relationship | 2 | Keputusan bersama tercapai, tetapi tanpa owner dan review sehingga mekanisme berhenti |
 
-**Total:** — / 20
+**Total:** 13 / 20
 
 ::: {.assessor-only}
 

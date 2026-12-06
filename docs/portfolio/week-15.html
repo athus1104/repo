@@ -272,10 +272,13 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#kompetensi-target" id="toc-kompetensi-target" class="nav-link active" data-scroll-target="#kompetensi-target">Kompetensi target</a></li>
   <li><a href="#evidence-wajib" id="toc-evidence-wajib" class="nav-link" data-scroll-target="#evidence-wajib">Evidence wajib</a></li>
   <li><a href="#konteks-performance" id="toc-konteks-performance" class="nav-link" data-scroll-target="#konteks-performance">Konteks performance</a></li>
-  <li><a href="#evidence" id="toc-evidence" class="nav-link" data-scroll-target="#evidence">Evidence</a></li>
+  <li><a href="#person-character-dan-state-map" id="toc-person-character-dan-state-map" class="nav-link" data-scroll-target="#person-character-dan-state-map">Person, character, dan state map</a></li>
+  <li><a href="#evidence-dan-decisive-adaptation" id="toc-evidence-dan-decisive-adaptation" class="nav-link" data-scroll-target="#evidence-dan-decisive-adaptation">Evidence dan decisive adaptation</a></li>
+  <li><a href="#outcome" id="toc-outcome" class="nav-link" data-scroll-target="#outcome">Outcome</a></li>
+  <li><a href="#observer-feedback-dan-replay" id="toc-observer-feedback-dan-replay" class="nav-link" data-scroll-target="#observer-feedback-dan-replay">Observer feedback dan replay</a></li>
+  <li><a href="#ai-critique" id="toc-ai-critique" class="nav-link" data-scroll-target="#ai-critique">AI critique</a></li>
+  <li><a href="#refleksi" id="toc-refleksi" class="nav-link" data-scroll-target="#refleksi">Refleksi</a></li>
   <li><a href="#analisis-komunikasi" id="toc-analisis-komunikasi" class="nav-link" data-scroll-target="#analisis-komunikasi">Analisis komunikasi</a></li>
-  <li><a href="#penggunaan-ai" id="toc-penggunaan-ai" class="nav-link" data-scroll-target="#penggunaan-ai">Penggunaan AI</a></li>
-  <li><a href="#feedback-dan-tindak-lanjutx" id="toc-feedback-dan-tindak-lanjutx" class="nav-link" data-scroll-target="#feedback-dan-tindak-lanjutx">Feedback dan tindak lanjutx`</a></li>
   <li><a href="#self-assessment" id="toc-self-assessment" class="nav-link" data-scroll-target="#self-assessment">Self-assessment</a>
   <ul class="collapse">
   <li><a href="#assessment-dosen" id="toc-assessment-dosen" class="nav-link" data-scroll-target="#assessment-dosen">Assessment dosen</a></li>
@@ -341,19 +344,120 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="konteks-performance" class="level2">
 <h2 class="anchored" data-anchor-id="konteks-performance">Konteks performance</h2>
-<p><strong>Tanggal dan setting:</strong> Ganti dengan tanggal, tempat, dan bentuk kegiatan.</p>
-<p><strong>Persons dan relationship:</strong> Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.</p>
-<p><strong>Objective dan initial state:</strong> Nyatakan perubahan yang ingin dicapai serta evidence state awal.</p>
+<p><strong>Tanggal dan setting:</strong> 1–6 Desember 2026, koordinasi proyek UAS KIPP tema 05 antara Tim 09 dan Tim 10. Komunikasi berlangsung di grup WhatsApp Tim 09, grup gabungan Tim 09–10, chat pribadi, Google Docs tim, serta komentar PR dan Issue di GitHub.</p>
+<p><strong>Persons dan relationship:</strong> Saya ketua Tim 09. Olsen adalah ketua Tim 10 dan rekan penyusun Learning Path. Anggota Tim 09: Natasha (K-V01), Sarah (S-V01 dan koordinator uji pengguna), Kafka (P-V01), dan Obert (verifikasi angka C-V01). Dari Tim 10 juga ada Fayza, Jevon, dan Aquilla. Ketua dan anggota Tim 08 terlibat karena tim saya mereview PR mereka.</p>
+<p><strong>Objective dan initial state:</strong> Saya ingin kedua tim menghasilkan artefak tema 05 yang lolos Quality Gate (minimal satu review lintas tim yang ditindaklanjuti dan dua penguji di luar Tim 09–10) tanpa merusak hubungan antaranggota. Kondisi awalnya: arah review antartim belum jelas, anggota menunggu instruksi, dan tenggat tinggal beberapa hari.</p>
 </section>
-<section id="evidence" class="level2">
-<h2 class="anchored" data-anchor-id="evidence">Evidence</h2>
+<section id="person-character-dan-state-map" class="level2">
+<h2 class="anchored" data-anchor-id="person-character-dan-state-map">Person, character, dan state map</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Person</th>
+<th>Character dalam proyek</th>
+<th>State awal</th>
+<th>Kebutuhan</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Olsen (Tim 10)</td>
+<td>Ketua mitra, reviewer Agent Package</td>
+<td>Aktif, memberi review tertulis</td>
+<td>Revisi yang jelas per poin</td>
+</tr>
+<tr class="even">
+<td>Jevon/Aquilla (Tim 10)</td>
+<td>Calon reviewer Case C-V01</td>
+<td>Belum terlibat dalam review</td>
+<td>Permintaan yang spesifik dan tautan PR</td>
+</tr>
+<tr class="odd">
+<td>Fayza (Tim 10)</td>
+<td>Pemilik PR #26, reviewer S-V01</td>
+<td>Menutup PR #26 karena belum selesai</td>
+<td>Ruang untuk merapikan tanpa ditekan</td>
+</tr>
+<tr class="even">
+<td>Ketua Tim 08</td>
+<td>Tim yang direview Tim 09</td>
+<td>Sempat menerima informasi arah review yang keliru dari saya</td>
+<td>Koreksi yang cepat dan jelas</td>
+</tr>
+<tr class="odd">
+<td>Sarah</td>
+<td>Pemilik S-V01, koordinator uji</td>
+<td>Bertanya langkah berikutnya setelah PR direview</td>
+<td>Instruksi berurutan</td>
+</tr>
+<tr class="even">
+<td>Obert</td>
+<td>Verifikator angka</td>
+<td>Bertanya revisi mana yang dimaksud</td>
+<td>Daftar revisi yang spesifik</td>
+</tr>
+<tr class="odd">
+<td>Kafka, Natasha</td>
+<td>Pemilik P-V01 dan K-V01</td>
+<td>Menunggu arahan</td>
+<td>Tugas per orang dan tenggat</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Performance plan:</strong> memastikan aturan proyek dulu, membagi tugas per orang lewat pesan yang spesifik, membuka Issue sebagai jejak publik, lalu menanggapi setiap review secara tertulis per poin.</p>
+</section>
+<section id="evidence-dan-decisive-adaptation" class="level2">
+<h2 class="anchored" data-anchor-id="evidence-dan-decisive-adaptation">Evidence dan decisive adaptation</h2>
 <div class="evidence-block">
-<p>Tambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.</p>
+<ul>
+<li>Review Olsen dan balasan saya per poin: komentar di <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/11">PR #11</a>, revisi di commit <code>c2b2517</code>.</li>
+<li>Issue koordinasi tema 05: #47–#50 di repositori kelas; <a href="https://github.com/azral1962/kipp-triune-academic-commons/issues/50">Issue #50</a> ditautkan dari PR #9 dengan <code>Closes #50</code>.</li>
+<li>Decision log di Google Docs “UAS Tim 09 Proyek KIPP”: baris arah review Tim 10 → Tim 09 dan Tim 09 → Tim 08.</li>
+<li>PR #9 (Case C-V01) saya ubah dari draft menjadi siap direview pada 6 Desember, lalu saya minta Jevon atau Aquilla mereviewnya lewat grup gabungan.</li>
+<li>Approval saya pada PR Tim 08 (PR #22).</li>
+<li>[Tempel screenshot chat grup Tim 09, grup gabungan, dan pesan koreksi ke ketua Tim 08 di sini.]</li>
+</ul>
 </div>
+<p><strong>Decisive adaptation: arah review.</strong> Awalnya saya menyimpulkan, dari pembacaan <code>team-roster.csv</code> dengan bantuan AI, bahwa Tim 08 yang mereview Tim 09, dan informasi itu sempat saya sampaikan. Setelah saya cek ulang, ternyata Tim 10 yang mereview Tim 09, sedangkan Tim 09 mereview Tim 08. Saya tidak menunggu kesalahan itu ketahuan orang lain. Saya mengirim koreksi ke ketua Tim 08, memperbarui Google Docs tim, dan mencatat keputusannya di decision log. Satu respons dari luar mengubah rencana saya, dan saya mengakui kesalahan itu secara terbuka.</p>
+<p><strong>Adaptation kedua: review Olsen.</strong> Olsen memberi tujuh poin. Saya tidak membela draf. Lima poin saya perbaiki, satu sebagian (uji T4 masih menunggu uji pengguna), dan satu saya jelaskan dengan menunjuk aturan reviewer di <code>team-roster.csv</code>. Balasan saya tulis per poin dan menyebut commit revisinya.</p>
+</section>
+<section id="outcome" class="level2">
+<h2 class="anchored" data-anchor-id="outcome">Outcome</h2>
+<p><strong>Agreement/action:</strong></p>
+<ul>
+<li>Arah review disepakati dan tercatat: Tim 10 → Tim 09, Tim 09 → Tim 08.</li>
+<li>Reviewer Case C-V01 harus anggota Tim 10 yang tidak ikut menulis (Jevon atau Aquilla); permintaannya sudah saya kirim.</li>
+<li>Tugas per orang tercatat: Sarah menanggapi review Fayza di PR #27 dan menjalankan uji U01/U02; Sarah dan Kafka memberi estimasi waktu untuk Learning Path; semua anggota membuat paper dan slide masing-masing.</li>
+<li>Saya menyelesaikan bagian saya: Case C-V01, Agent Package, draf Learning Path (PR #55), review PR Tim 08, serta paper, slide, dan showcase di portal.</li>
+</ul>
+<p><strong>Specific disagreement atau hal yang belum selesai:</strong> uji pengguna di luar Tim 09–10 belum ada, dan review untuk PR #9, #45, dan #55 belum masuk saat halaman ini ditulis. Bagian K-V02 dan P-V02 dari Tim 10 juga belum tersedia. Hal ini saya catat sebagai pekerjaan yang masih terbuka, bukan saya anggap selesai.</p>
+<p><strong>Relationship outcome:</strong> ketika Fayza menutup PR #26 karena belum siap, saya membalasnya singkat dan memberinya waktu untuk merapikan. Koreksi arah review saya sampaikan langsung ke Tim 08 sehingga mereka tidak mengerjakan review yang salah. Hubungan dengan Tim 10 berjalan lewat review tertulis yang saling ditanggapi.</p>
+</section>
+<section id="observer-feedback-dan-replay" class="level2">
+<h2 class="anchored" data-anchor-id="observer-feedback-dan-replay">Observer feedback dan replay</h2>
+<p>Observer utama saya adalah Olsen sebagai reviewer. Masukannya yang paling berguna: Agent Package belum menjelaskan bagian keluaran, prasyarat K-V02/P-V02, dan cara pengguna memberi umpan balik. Pada revisi saya menambahkan tabel Keluaran, prasyarat, bagian Lanjutan ke presentasi, dan bagian Umpan balik yang menunjuk ke Issue #50.</p>
+</section>
+<section id="ai-critique" class="level2">
+<h2 class="anchored" data-anchor-id="ai-critique">AI critique</h2>
+<p>AI mempercepat penulisan draf dan pesan koordinasi, tetapi juga menghasilkan kesalahan terbesar dalam proyek ini, yaitu salah membaca arah review. Saya belajar bahwa draf AI yang ditulis dengan yakin tetap harus dicek ke sumber aslinya, terutama kalau isinya menyangkut tugas orang lain. Keputusan approve, pembagian reviewer, dan nada pesan ke tim lain tetap saya pegang sendiri. Rinciannya ada di <a href="../portfolio/week-14.html">Minggu 14</a>.</p>
+</section>
+<section id="refleksi" class="level2">
+<h2 class="anchored" data-anchor-id="refleksi">Refleksi</h2>
+<p>Kesulitan terbesar saya sebagai ketua adalah menunggu. Banyak bagian bergantung pada pekerjaan orang lain, dan pekerjaan jadi lambat kalau saya hanya menunggu. Yang membantu adalah membuat permintaan yang spesifik: siapa, apa, sampai kapan, dan tautan mana. Saya juga belajar memeriksa aturan sebelum bertindak, karena satu salah baca bisa membuat dua tim bekerja ke arah yang salah. Yang ingin saya latih berikutnya adalah menindaklanjuti lebih awal, sebelum tenggat tinggal satu hari.</p>
 </section>
 <section id="analisis-komunikasi" class="level2">
 <h2 class="anchored" data-anchor-id="analisis-komunikasi">Analisis komunikasi</h2>
 <table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
 <thead>
 <tr class="header">
 <th>Elemen</th>
@@ -363,51 +467,39 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>Person &amp; character</td>
-<td>Ganti dengan analisis Anda.</td>
+<td>Setiap orang dipetakan dengan peran dan state; character saya ketua yang mengoordinasi, bukan pemilik semua artefak.</td>
 </tr>
 <tr class="even">
 <td>Objective &amp; state</td>
-<td>Ganti dengan analisis Anda.</td>
+<td>Objective Quality Gate jelas; state tiap anggota berbeda sehingga pesan dibuat per orang.</td>
 </tr>
 <tr class="odd">
 <td>Repertoire &amp; language</td>
-<td>Ganti dengan analisis Anda.</td>
+<td>Pesan grup berisi daftar tugas bernomor; pesan ke tim lain sopan dan menyertakan tautan; balasan review ditulis per poin.</td>
 </tr>
 <tr class="even">
 <td>Response &amp; adaptation</td>
-<td>Ganti dengan analisis Anda.</td>
+<td>Koreksi arah review dan revisi Agent Package adalah adaptasi yang dipicu respons orang lain.</td>
 </tr>
 <tr class="odd">
 <td>Agreement/action</td>
-<td>Ganti dengan analisis Anda.</td>
+<td>Pembagian review dan tugas tercatat; sebagian action masih menunggu (uji pengguna, review PR #9).</td>
 </tr>
 <tr class="even">
 <td>Relationship outcome</td>
-<td>Ganti dengan analisis Anda.</td>
+<td>Koreksi disampaikan terbuka, rekan yang belum siap diberi ruang, dan review dibalas dengan hormat.</td>
 </tr>
 </tbody>
 </table>
 </section>
-<section id="penggunaan-ai" class="level2">
-<h2 class="anchored" data-anchor-id="penggunaan-ai">Penggunaan AI</h2>
-<p>Nyatakan <code>Tidak menggunakan AI</code> atau jelaskan:</p>
-<ul>
-<li>alat dan peran AI;</li>
-<li>prompt atau instruksi penting;</li>
-<li>bagian output yang digunakan, diubah, atau ditolak;</li>
-<li>pemeriksaan accuracy, privacy, dan authority;</li>
-<li>apa yang tetap Anda pelajari sebagai manusia.</li>
-</ul>
-</section>
-<section id="feedback-dan-tindak-lanjutx" class="level2">
-<h2 class="anchored" data-anchor-id="feedback-dan-tindak-lanjutx">Feedback dan tindak lanjutx`</h2>
-<p><strong>Feedback yang diterima:</strong> Ganti dengan kutipan atau ringkasan berbasis evidence.</p>
-<p><strong>Adaptation/replay:</strong> Jelaskan apa yang Anda ubah dan response setelah perubahan.</p>
-<p><strong>Next practice:</strong> Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.</p>
-</section>
 <section id="self-assessment" class="level2">
 <h2 class="anchored" data-anchor-id="self-assessment">Self-assessment</h2>
 <table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 60%">
+<col style="width: 20%">
+</colgroup>
 <thead>
 <tr class="header">
 <th>Dimensi</th>
@@ -418,32 +510,32 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>Person &amp; Character</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td style="text-align: right;">3</td>
+<td>State map tujuh pihak dan character ketua</td>
 </tr>
 <tr class="even">
 <td>Objective &amp; State</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td style="text-align: right;">3</td>
+<td>Objective Quality Gate, state awal dan pesan per orang</td>
 </tr>
 <tr class="odd">
 <td>Repertoire, Language &amp; AI</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td style="text-align: right;">3</td>
+<td>Pesan spesifik, balasan review per poin, AI critique</td>
 </tr>
 <tr class="even">
 <td>Response &amp; Adaptation</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td style="text-align: right;">4</td>
+<td>Koreksi arah review dan revisi tujuh poin Olsen</td>
 </tr>
 <tr class="odd">
 <td>Agreement, Action &amp; Relationship</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td style="text-align: right;">2</td>
+<td>Kesepakatan tercatat; uji pengguna dan sebagian review belum selesai</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Total:</strong> — / 20</p>
+<p><strong>Total:</strong> 15 / 20</p>
 <section id="assessment-dosen" class="level3 assessor-only">
 <h3 class="anchored" data-anchor-id="assessment-dosen">Assessment dosen</h3>
 <p><strong>Skor:</strong> — / 20 <strong>Evidence yang mendukung:</strong> — <strong>Prioritas perbaikan:</strong> — <strong>Keputusan:</strong> Belum dinilai / Perlu revisi / Tercapai</p>
@@ -526,7 +618,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/athus1104\.github\.io\/repo\/");
+        var filterRegex = new RegExp('/' + window.location.host + '/');
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }

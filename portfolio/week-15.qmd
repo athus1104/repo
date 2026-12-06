@@ -1,8 +1,8 @@
 ---
 title: "Capstone Performance Portfolio"
 week: 15
-status: "Belum dimulai"
-self_score: "—"
+status: "Draft"
+self_score: "15"
 assessor_score: "—"
 description: "Integrated person-centered communication performance."
 categories: [Assessment, Capstone]
@@ -22,4 +22,97 @@ Mengintegrasikan person, character, objective, state, repertoire, language, resp
 [Buka contoh fiktif Minggu 15](../examples/week-15.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Konteks performance
+
+**Tanggal dan setting:** 1–6 Desember 2026, koordinasi proyek UAS KIPP tema 05 antara Tim 09 dan Tim 10. Komunikasi berlangsung di grup WhatsApp Tim 09, grup gabungan Tim 09–10, chat pribadi, Google Docs tim, serta komentar PR dan Issue di GitHub.
+
+**Persons dan relationship:** Saya ketua Tim 09. Olsen adalah ketua Tim 10 dan rekan penyusun Learning Path. Anggota Tim 09: Natasha (K-V01), Sarah (S-V01 dan koordinator uji pengguna), Kafka (P-V01), dan Obert (verifikasi angka C-V01). Dari Tim 10 juga ada Fayza, Jevon, dan Aquilla. Ketua dan anggota Tim 08 terlibat karena tim saya mereview PR mereka.
+
+**Objective dan initial state:** Saya ingin kedua tim menghasilkan artefak tema 05 yang lolos Quality Gate (minimal satu review lintas tim yang ditindaklanjuti dan dua penguji di luar Tim 09–10) tanpa merusak hubungan antaranggota. Kondisi awalnya: arah review antartim belum jelas, anggota menunggu instruksi, dan tenggat tinggal beberapa hari.
+
+## Person, character, dan state map
+
+| Person | Character dalam proyek | State awal | Kebutuhan |
+|---|---|---|---|
+| Olsen (Tim 10) | Ketua mitra, reviewer Agent Package | Aktif, memberi review tertulis | Revisi yang jelas per poin |
+| Jevon/Aquilla (Tim 10) | Calon reviewer Case C-V01 | Belum terlibat dalam review | Permintaan yang spesifik dan tautan PR |
+| Fayza (Tim 10) | Pemilik PR #26, reviewer S-V01 | Menutup PR #26 karena belum selesai | Ruang untuk merapikan tanpa ditekan |
+| Ketua Tim 08 | Tim yang direview Tim 09 | Sempat menerima informasi arah review yang keliru dari saya | Koreksi yang cepat dan jelas |
+| Sarah | Pemilik S-V01, koordinator uji | Bertanya langkah berikutnya setelah PR direview | Instruksi berurutan |
+| Obert | Verifikator angka | Bertanya revisi mana yang dimaksud | Daftar revisi yang spesifik |
+| Kafka, Natasha | Pemilik P-V01 dan K-V01 | Menunggu arahan | Tugas per orang dan tenggat |
+
+**Performance plan:** memastikan aturan proyek dulu, membagi tugas per orang lewat pesan yang spesifik, membuka Issue sebagai jejak publik, lalu menanggapi setiap review secara tertulis per poin.
+
+## Evidence dan decisive adaptation
+
+::: {.evidence-block}
+- Review Olsen dan balasan saya per poin: komentar di [PR #11](https://github.com/azral1962/kipp-triune-academic-commons/pull/11), revisi di commit `c2b2517`.
+- Issue koordinasi tema 05: #47–#50 di repositori kelas; [Issue #50](https://github.com/azral1962/kipp-triune-academic-commons/issues/50) ditautkan dari PR #9 dengan `Closes #50`.
+- Decision log di Google Docs "UAS Tim 09 Proyek KIPP": baris arah review Tim 10 → Tim 09 dan Tim 09 → Tim 08.
+- PR #9 (Case C-V01) saya ubah dari draft menjadi siap direview pada 6 Desember, lalu saya minta Jevon atau Aquilla mereviewnya lewat grup gabungan.
+- Approval saya pada PR Tim 08 (PR #22).
+- [Tempel screenshot chat grup Tim 09, grup gabungan, dan pesan koreksi ke ketua Tim 08 di sini.]
+:::
+
+**Decisive adaptation: arah review.** Awalnya saya menyimpulkan, dari pembacaan `team-roster.csv` dengan bantuan AI, bahwa Tim 08 yang mereview Tim 09, dan informasi itu sempat saya sampaikan. Setelah saya cek ulang, ternyata Tim 10 yang mereview Tim 09, sedangkan Tim 09 mereview Tim 08. Saya tidak menunggu kesalahan itu ketahuan orang lain. Saya mengirim koreksi ke ketua Tim 08, memperbarui Google Docs tim, dan mencatat keputusannya di decision log. Satu respons dari luar mengubah rencana saya, dan saya mengakui kesalahan itu secara terbuka.
+
+**Adaptation kedua: review Olsen.** Olsen memberi tujuh poin. Saya tidak membela draf. Lima poin saya perbaiki, satu sebagian (uji T4 masih menunggu uji pengguna), dan satu saya jelaskan dengan menunjuk aturan reviewer di `team-roster.csv`. Balasan saya tulis per poin dan menyebut commit revisinya.
+
+## Outcome
+
+**Agreement/action:**
+
+- Arah review disepakati dan tercatat: Tim 10 → Tim 09, Tim 09 → Tim 08.
+- Reviewer Case C-V01 harus anggota Tim 10 yang tidak ikut menulis (Jevon atau Aquilla); permintaannya sudah saya kirim.
+- Tugas per orang tercatat: Sarah menanggapi review Fayza di PR #27 dan menjalankan uji U01/U02; Sarah dan Kafka memberi estimasi waktu untuk Learning Path; semua anggota membuat paper dan slide masing-masing.
+- Saya menyelesaikan bagian saya: Case C-V01, Agent Package, draf Learning Path (PR #55), review PR Tim 08, serta paper, slide, dan showcase di portal.
+
+**Specific disagreement atau hal yang belum selesai:** uji pengguna di luar Tim 09–10 belum ada, dan review untuk PR #9, #45, dan #55 belum masuk saat halaman ini ditulis. Bagian K-V02 dan P-V02 dari Tim 10 juga belum tersedia. Hal ini saya catat sebagai pekerjaan yang masih terbuka, bukan saya anggap selesai.
+
+**Relationship outcome:** ketika Fayza menutup PR #26 karena belum siap, saya membalasnya singkat dan memberinya waktu untuk merapikan. Koreksi arah review saya sampaikan langsung ke Tim 08 sehingga mereka tidak mengerjakan review yang salah. Hubungan dengan Tim 10 berjalan lewat review tertulis yang saling ditanggapi.
+
+## Observer feedback dan replay
+
+Observer utama saya adalah Olsen sebagai reviewer. Masukannya yang paling berguna: Agent Package belum menjelaskan bagian keluaran, prasyarat K-V02/P-V02, dan cara pengguna memberi umpan balik. Pada revisi saya menambahkan tabel Keluaran, prasyarat, bagian Lanjutan ke presentasi, dan bagian Umpan balik yang menunjuk ke Issue #50.
+
+## AI critique
+
+AI mempercepat penulisan draf dan pesan koordinasi, tetapi juga menghasilkan kesalahan terbesar dalam proyek ini, yaitu salah membaca arah review. Saya belajar bahwa draf AI yang ditulis dengan yakin tetap harus dicek ke sumber aslinya, terutama kalau isinya menyangkut tugas orang lain. Keputusan approve, pembagian reviewer, dan nada pesan ke tim lain tetap saya pegang sendiri. Rinciannya ada di [Minggu 14](week-14.qmd).
+
+## Refleksi
+
+Kesulitan terbesar saya sebagai ketua adalah menunggu. Banyak bagian bergantung pada pekerjaan orang lain, dan pekerjaan jadi lambat kalau saya hanya menunggu. Yang membantu adalah membuat permintaan yang spesifik: siapa, apa, sampai kapan, dan tautan mana. Saya juga belajar memeriksa aturan sebelum bertindak, karena satu salah baca bisa membuat dua tim bekerja ke arah yang salah. Yang ingin saya latih berikutnya adalah menindaklanjuti lebih awal, sebelum tenggat tinggal satu hari.
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Setiap orang dipetakan dengan peran dan state; character saya ketua yang mengoordinasi, bukan pemilik semua artefak. |
+| Objective & state | Objective Quality Gate jelas; state tiap anggota berbeda sehingga pesan dibuat per orang. |
+| Repertoire & language | Pesan grup berisi daftar tugas bernomor; pesan ke tim lain sopan dan menyertakan tautan; balasan review ditulis per poin. |
+| Response & adaptation | Koreksi arah review dan revisi Agent Package adalah adaptasi yang dipicu respons orang lain. |
+| Agreement/action | Pembagian review dan tugas tercatat; sebagian action masih menunggu (uji pengguna, review PR #9). |
+| Relationship outcome | Koreksi disampaikan terbuka, rekan yang belum siap diberi ruang, dan review dibalas dengan hormat. |
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|--------:|---|
+| Person & Character | 3 | State map tujuh pihak dan character ketua |
+| Objective & State | 3 | Objective Quality Gate, state awal dan pesan per orang |
+| Repertoire, Language & AI | 3 | Pesan spesifik, balasan review per poin, AI critique |
+| Response & Adaptation | 4 | Koreksi arah review dan revisi tujuh poin Olsen |
+| Agreement, Action & Relationship | 2 | Kesepakatan tercatat; uji pengguna dan sebagian review belum selesai |
+
+**Total:** 15 / 20
+
+::: {.assessor-only}
+
+### Assessment dosen
+
+**Skor:** — / 20
+**Evidence yang mendukung:** —
+**Prioritas perbaikan:** —
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::
