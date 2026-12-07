@@ -32,7 +32,7 @@ Saat peragaan, saya membuka Tabel verifikasi angka di Case C-V01 dan menunjukkan
 | Review Olsen (Tim 10) pada PR #11 | 7 poin masukan | 5 diperbaiki, 1 sebagian, 1 dijelaskan |
 | Review Jevon (Tim 10) pada PR #9 | 4 temuan konsistensi | 3 diperbaiki, 1 dipertahankan sampai uji dilakukan; PR disetujui |
 | Uji pembaca U01/U02 | 5/5 dan 5/5; U02 sempat mengira +0,47 SD dan "sekitar 6%" bermakna sama | Infografik tidak diubah; saran klasifikasi angka dicatat untuk revisi P-V01 |
-| Pengecekan ulang v1.0 | 1 kalimat antardisiplin bertentangan dengan paper | Dicatat di Tabel jejak; dikoreksi menjadi v1.1 |
+| Pengecekan ulang v1.0 | 1 kalimat antardisiplin bertentangan dengan paper | Dicatat di Tabel jejak no. 5 dan dikoreksi di infografik v1.1 |
 
 ## Dampak dan keterbatasan
 
