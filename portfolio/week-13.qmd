@@ -75,7 +75,7 @@ Data responden saya tulis dengan kode R01–R04 tanpa nama.
 
 ## Penggunaan AI
 
-- **Alat dan peran:** Claude sebagai copilot penulisan draf paper, slide, Case, dan isi Issue.
+- **Alat dan peran:** AI generatif sebagai copilot penulisan draf paper, slide, Case, dan isi Issue.
 - **Instruksi penting:** setiap angka harus berasal dari paper atau dari artefak tim; bagian yang belum ada ditandai `[TODO]`, bukan diisi tebakan.
 - **Yang diubah atau ditolak:** teks Issue yang terdengar seperti buatan AI saya minta ditulis ulang supaya lebih natural sebelum diposting; desain slide pertama saya tolak karena berantakan dan diganti.
 - **Pemeriksaan:** angka dicocokkan ke paper dan Tabel verifikasi; nama responden tidak dimasukkan.

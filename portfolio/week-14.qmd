@@ -78,7 +78,7 @@ Di Agent Package, batas yang sama kami tuangkan ke prompt P-V01 v0.2. Kafka meng
 
 ## Penggunaan AI
 
-Seluruh halaman ini membahas penggunaan AI. Draf halaman ini juga disusun dengan bantuan Claude dari catatan proyek, lalu saya periksa terhadap PR, Issue, dan chat yang tersedia.
+Seluruh halaman ini membahas penggunaan AI. Draf halaman ini juga disusun dengan bantuan AI generatif dari catatan proyek, lalu saya periksa terhadap PR, Issue, dan chat yang tersedia.
 
 ## Feedback dan tindak lanjut
 

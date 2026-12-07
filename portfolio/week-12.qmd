@@ -191,7 +191,7 @@ Safeguard berikut saya siapkan sebelum deliberasi. Karena semua anggota menyatak
 Pernyataan berikut menggambarkan penggunaan AI saat menyusun halaman ini, termasuk pembaruan 6 Desember 2026.
 :::
 
-- **Alat dan peran AI:** Claude (Anthropic) membantu menyusun struktur halaman, merumuskan tiga frame dan lima opsi, serta menyusun kalimat pembuka deliberasi berdasarkan bukti yang sudah ada di portofolio Minggu 9–11.
+- **Alat dan peran AI:** AI generatif membantu menyusun struktur halaman, merumuskan tiga frame dan lima opsi, serta menyusun kalimat pembuka deliberasi berdasarkan bukti yang sudah ada di portofolio Minggu 9–11.
 - **Prompt atau instruksi penting:** meminta draf portofolio Minggu 12 yang melanjutkan kasus grup kelompok dan memakai evaluasi 15 November sebagai sesi deliberasi.
 - **Output yang digunakan, diubah, atau ditolak:** struktur halaman, frame, dan opsi saya gunakan. Hasil deliberasi tidak dikarang AI; isinya berasal dari keterangan saya, dan bagian yang tidak saya ingat (misalnya urutan bicara) sengaja tidak ditulis.
 - **Accuracy, privacy, dan authority:** semua fakta pada tabel fact/story/value/position diambil dari screenshot yang sudah ada. AI tidak diberi akses ke grup kelompok. Kata-kata anggota hanya dikutip dari screenshot yang sudah ada. Kafka mengetahui bahwa percakapan kami dipakai untuk portofolio (tertulis di chat 10 November 2026). Rasya sudah saya beri tahu secara langsung saat bertemu, sehingga tidak ada bukti tertulisnya. Keputusan kelompok tetap diambil oleh anggota, bukan oleh AI.

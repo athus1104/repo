@@ -46,7 +46,7 @@ Slide 2 menyentuh **Target** dan **Attention** dengan data wawancara. Slide 3 me
 
 - **II (kecerdasan individu):** saya menulis Case C-V01 dan Agent Package, memeriksa angka, dan memilih temuan yang masuk ke visual.
 - **CI (kecerdasan kolektif):** wawancara R01–R04, verifikasi angka oleh Obert, prompt dari Kafka, dan review Olsen dari Tim 10.
-- **AI:** Claude menyusun draf dan mengusulkan bentuk visual. Setiap angka keluarannya kami cocokkan ke paper sebelum dipakai.
+- **AI:** AI generatif menyusun draf dan mengusulkan bentuk visual. Setiap angka keluarannya kami cocokkan ke paper sebelum dipakai.
 
 ## Pertanyaan, saran, dan tindak lanjut
 
