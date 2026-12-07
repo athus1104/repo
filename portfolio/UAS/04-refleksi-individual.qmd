@@ -1,5 +1,6 @@
 ---
 title: "Refleksi Individual"
+status: "Siap dinilai"
 ---
 
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/04-refleksi-individual.qmd)
