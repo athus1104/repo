@@ -74,20 +74,20 @@ Paket tema 05 terdiri dari tiga karya yang saya kerjakan bersama tim. Learning P
 
 ```{mermaid}
 flowchart LR
-  V["12 angka dicek ke paper"]:::good --> K["3 kesalahan dikoreksi"]:::good --> B["Belum: uji pembaca U01, U02"]:::bad
-  P["Prompt P-V01 v0.2"]:::good --> U["Lulus 4 skenario uji"]:::good --> B
-  O["Review Olsen, Tim 10"]:::good --> R["7 poin ditanggapi"]:::good --> B
+  V["12 angka dicek ke paper"]:::good --> K["3 kesalahan dikoreksi"]:::good --> B["Sisa: 1 kalimat v1.0 dikoreksi"]:::bad
+  P["U01, U02 baca infografik"]:::good --> U["Uji pembaca 5/5"]:::good --> B
+  O["T4: buat infografik sendiri"]:::good --> R["Lulus, 50–55 menit"]:::good --> B
   classDef base fill:#ffffff,stroke:#9aa5b1,color:#1f2933,font-size:17px
   classDef bad fill:#fdf2f0,stroke:#d98c80,color:#8a2a1f,font-size:17px
   classDef good fill:#eaf6f3,stroke:#5fa89b,color:#0b4f47,font-size:17px
 ```
 
-- Koreksi: "turun 12 persen" menjadi 12 poin persen
-- "Hingga 6%" menjadi "sekitar 6%, perkiraan penulis"
-- Belum diuji pembaca di luar tim
+- 2 penguji di luar tim menjawab 5 dari 5 benar
+- Paling membingungkan: +0,47 SD vs "sekitar 6%"
+- Penguji dari prodi yang sama, presentasi belum diuji
 
 ::: {.notes}
-Buktinya ada di repositori. Di Case C-V01 dengan paper Freeman dan rekan tahun 2014, Obert mencocokkan 12 angka ke paper. Proses ini menemukan tiga kesalahan nyata: klaim yang lebih luas dari isi paper, tulisan "turun 12 persen" yang seharusnya 12 poin persen, dan "hingga 6 persen" yang seharusnya "sekitar 6 persen, perkiraan penulis". Prompt P-V01 versi 0.2 diuji pada empat skenario, termasuk masukan kurang lengkap dan instruksi menyesatkan. Spesifikasi Agent Package sudah direview Olsen dari Tim 10, dan ketujuh poinnya sudah ditanggapi. Saya juga harus jujur soal batasannya: uji pembaca oleh dua pengguna di luar Tim 09 dan 10 belum selesai, jadi kegunaannya bagi pengguna lain belum terbukti. Bagian presentasi dari Tim 10 juga masih dikerjakan. Kedua hal ini sudah kami catat sebagai pekerjaan berikutnya, dan hasilnya akan kami tambahkan ke Case.
+Buktinya ada di repositori. Di Case C-V01 dengan paper Freeman dan rekan tahun 2014, Obert mencocokkan 12 angka ke paper. Proses ini menemukan tiga kesalahan nyata: klaim yang lebih luas dari isi paper, tulisan "turun 12 persen" yang seharusnya 12 poin persen, dan "hingga 6 persen" yang seharusnya "sekitar 6 persen, perkiraan penulis". Setelah itu, dua pembaca di luar Tim 09 dan 10 membaca infografik ini dan menjawab benar kelima pertanyaan uji pembaca. Mereka juga menjalankan Agent Package sendiri dan menyelesaikan satu infografik dalam 50 sampai 55 menit, dengan angka yang cocok dengan paper. Bagian yang paling membingungkan adalah membedakan effect size +0,47 SD dari perkiraan sekitar 6 persen, jadi saran itu kami catat untuk revisi prompt. Case dan Agent Package juga sudah direview dua anggota Tim 10. Batasannya: kedua penguji berasal dari prodi yang sama, dan bagian presentasi belum diuji pengguna. Pengecekan ulang juga menemukan satu kalimat di infografik versi akhir yang bertentangan dengan paper, dan sedang dikoreksi. Pelajarannya, setiap kalimat perlu dicek lagi setiap kali desain diubah.
 :::
 
 ## Coba dalam sekitar 25 menit

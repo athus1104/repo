@@ -36,7 +36,7 @@ Proses ini menemukan tiga kesalahan nyata. Draf awal buatan AI memuat klaim yang
 
 **Learning Path tema 05** mengurutkan tujuh artefak tema (K, S, dan P dari Tim 09 dan Tim 10, ditambah C-V01) ke dalam siklus PUDAL, dari memilih temuan sampai uji pembaca, beserta tugas integratif dan kriteria lulusnya.
 
-**Batasan.** Ketiga karya masih draf. Uji pembaca oleh dua pengguna di luar Tim 09 dan 10, bagian presentasi Tim 10, dan uji seluruh Learning Path belum selesai. Agent Package sudah direview Olsen (Tim 10) dan ketujuh poinnya sudah ditanggapi. Hasil uji prompt juga belum tentu sama di model AI lain.
+**Batasan.** Ketiga karya masih draf. Dua pengguna di luar Tim 09 dan 10 lulus uji pembaca (5/5) dan menyelesaikan infografik dengan Agent Package dalam 50–55 menit, tetapi keduanya berasal dari prodi dan angkatan yang sama. Bagian presentasi belum diuji pengguna, dan satu kalimat di infografik v1.0 masih perlu dikoreksi. Case C-V01 sudah disetujui Jevon (Tim 10), dan Agent Package sudah direview Olsen (Tim 10). Hasil uji prompt juga belum tentu sama di model AI lain.
 
 ## Mulai mencoba dalam sekitar 25 menit
 
