@@ -1,11 +1,11 @@
 ---
 title: "Portfolio UAS — KIPP Triune Academic Commons"
-status: "Draft"
+status: "Siap dinilai"
 ---
 
 Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di repositori Triune. Bagian di bawah adalah pengelompokan bukti portfolio, bukan target karya tambahan.
 
-**Tim, anggota/NIM, tema, repo resmi, periode dan status:** Tim 09 (pasangan Tim 10), tema 05 *AI for Visualization & Presentation*. Penulis portfolio: Azka Atha'Us Salam (18225011), ketua Tim 09 (L/C). Anggota Tim 09: Obert Chandra (18225039, C), Natasha Aurellia (18225101, K), Sarah Christine R. Tambunan (18225065, S), Muhammad Kafka Ghaisan Yusuf (18225107, P). Repo resmi: [azral1962/kipp-triune-academic-commons](https://github.com/azral1962/kipp-triune-academic-commons). Periode: November–Desember 2026. Status: draft. Review lintas tim dan uji pengguna sudah tercatat; menunggu reviewer Tim 10 untuk Learning Path dan sesi showcase.
+**Tim, anggota/NIM, tema, repo resmi, periode dan status:** Tim 09 (pasangan Tim 10), tema 05 *AI for Visualization & Presentation*. Penulis portfolio: Azka Atha'Us Salam (18225011), ketua Tim 09 (L/C). Anggota Tim 09: Obert Chandra (18225039, C), Natasha Aurellia (18225101, K), Sarah Christine R. Tambunan (18225065, S), Muhammad Kafka Ghaisan Yusuf (18225107, P). Repo resmi: [azral1962/kipp-triune-academic-commons](https://github.com/azral1962/kipp-triune-academic-commons). Periode: November–Desember 2026. Status: siap dinilai. Review lintas tim, uji pengguna, dan sesi showcase (7 Desember 2026) sudah tercatat; Learning Path masih menunggu reviewer Tim 10.
 
 - [Penugasan dan Kontribusi](01-penugasan-kontribusi.qmd)
 - [Review, Uji Pengguna, dan Revisi](02-review-dan-uji.qmd)
@@ -23,6 +23,6 @@ Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di re
 - [x] Review tim lain, uji pengguna, perubahan dan validasi tercatat; status PR akurat.
 - [ ] Bukti showcase dan refleksi seluruh anggota tersedia.
 - [x] Assessor dapat membuka tautan; data sensitif tidak dipublikasikan.
-- [ ] Ubah metadata status menjadi **Siap dinilai** dan kirim indeks melalui kanal kelas.
+- [x] Ubah metadata status menjadi **Siap dinilai** dan kirim indeks melalui kanal kelas.
 
 [Panduan UAS](../../lk/lk-UAS/index.qmd) · [Penilaian](../../assessment/uas.qmd)

@@ -52,4 +52,4 @@ Slide 2 menyentuh **Target** dan **Attention** dengan data wawancara. Slide 3 me
 
 | Penanya (tim) | Pertanyaan atau saran | Jawaban | Tindak lanjut |
 |---|---|---|---|
-| [Isi setelah sesi showcase] | | | |
+| Dosen (sesi kelas 7 Des 2026) | Tidak ada pertanyaan dari penonton. Dosen meminta setiap tim menuntaskan kontribusi di portal Academic Commons dan menyusun pesan TAIDA (paper dan slide deck) yang memuat masalah yang penting, masalah akademik, dan masalah kontribusi | – | Kontribusi Tim 09 di PR #9, #11, dan #55 dituntaskan; paper TAIDA dipadatkan menjadi 2 halaman dan slide menjadi 5 slide, keduanya dengan bagian tiga masalah (commit 1f72d09) |
