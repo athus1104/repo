@@ -21,7 +21,7 @@ Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di re
 
 - [x] ID penugasan, Issue, PR dan kontribusi setiap anggota dapat ditelusuri.
 - [x] Review tim lain, uji pengguna, perubahan dan validasi tercatat; status PR akurat.
-- [ ] Bukti showcase dan refleksi seluruh anggota tersedia.
+- [x] Bukti showcase dan refleksi seluruh anggota tersedia.
 - [x] Assessor dapat membuka tautan; data sensitif tidak dipublikasikan.
 - [x] Ubah metadata status menjadi **Siap dinilai** dan kirim indeks melalui kanal kelas.
 
