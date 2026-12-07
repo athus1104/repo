@@ -1,8 +1,5 @@
 ---
-title: "Setiap Angka Bisa Dicek"
-subtitle: "Case C-V01, Visualization Agent, dan Learning Path tema 05"
-author: "Azka Atha'Us Salam (18225011), Tim 09"
-date: "2026-12-06"
+pagetitle: "Setiap Angka Bisa Dicek — Slide 5 menit"
 lang: id
 format:
   revealjs:
@@ -13,26 +10,45 @@ execute:
   eval: true
 ---
 
-## Angka dari AI belum tentu ada di paper
+## Target: setiap angka bisa dicek ke paper
 
 ```{mermaid}
 flowchart LR
-  A["Ringkasan AI"]:::bad --> B["Angka disalin ke visual"]:::bad --> C["Asal angka tidak tercatat"]:::bad
-  D["Catat temuan dan lokasinya"]:::good --> E["Visual hanya dari temuan"]:::good --> F["Rekan cek tiap angka"]:::good
+  A["Satu paper"]:::base --> B["Infografik 1 halaman"]:::good --> C["Presentasi 5 menit"]:::good
+  D["Catat lokasi tiap angka"]:::good --> E["Rekan cek ke paper"]:::good --> F["Pembaca paham pesannya"]:::good
   classDef base fill:#ffffff,stroke:#9aa5b1,color:#1f2933,font-size:17px
   classDef bad fill:#fdf2f0,stroke:#d98c80,color:#8a2a1f,font-size:17px
   classDef good fill:#eaf6f3,stroke:#5fa89b,color:#0b4f47,font-size:17px
 ```
 
-- 3 dari 4 responden pernah dapat angka AI berbeda
-- Satu responden salah salin satuan dari tabel
-- Target: mahasiswa S1 yang membuat infografik dan presentasi
+- Semua angka cocok dengan paper; pembaca di luar tim menjawab benar ≥ 4 dari 5 pertanyaan
+- Azka Atha'Us Salam (18225011), Tim 09 · Case C-V01, Agent Package, Learning Path tema 05
 
 ::: {.notes}
-Bayangkan dosen menanyakan angka di infografik Anda berasal dari tabel mana, dan Anda tidak bisa menjawab. Dalam wawancara Tim 09 dengan empat mahasiswa, tiga orang pernah mendapat angka dari AI yang berbeda dari sumbernya. Satu orang pernah salah menyalin satuan dari tabel paper ke visual. Akar masalahnya ada di alur kerja: tidak ada langkah yang mencatat asal setiap angka, jadi kesalahan sulit dilacak, apalagi kalau AI ikut meringkas paper yang panjang dan padat angka. Karena itu target kami sederhana: mahasiswa S1 yang sudah bisa membaca abstrak dan grafik dapat membuat infografik dan presentasi lima menit dari satu paper, dan setiap angkanya bisa dicek ke lokasi di paper oleh rekan. Ukuran keberhasilannya juga jelas: semua angka cocok dengan paper, dan pembaca di luar tim bisa menangkap pesan utamanya. Dalam lima menit ini saya akan menunjukkan alurnya, buktinya, dan cara Anda mencobanya sendiri.
+Selamat pagi. Saya Azka dari Tim 09, tema 05 AI for Visualization and Presentation. Target karya kami sederhana: mahasiswa bisa mengubah satu paper menjadi infografik satu halaman dan presentasi lima menit, dan setiap angkanya bisa ditunjukkan sumbernya oleh rekan. Ukuran keberhasilannya juga jelas: semua angka cocok dengan paper, dan pembaca di luar tim menjawab benar minimal empat dari lima pertanyaan uji pembaca. Karya yang saya bawa ada tiga: Case C-V01, Agent Package Visualization Agent, dan Learning Path tema 05.
 :::
 
-## Dua jalur dari paper ke visual
+## Audience: tiga masalah yang dihadapi pembaca kami
+
+```{mermaid}
+flowchart LR
+  P["Penting: angka AI berbeda dari sumber"]:::bad
+  A["Akademik: visual mengubah makna temuan"]:::bad
+  K["Kontribusi: belum ada alur terbuka"]:::base
+  classDef base fill:#ffffff,stroke:#9aa5b1,color:#1f2933,font-size:17px
+  classDef bad fill:#fdf2f0,stroke:#d98c80,color:#8a2a1f,font-size:17px
+  classDef good fill:#eaf6f3,stroke:#5fa89b,color:#0b4f47,font-size:17px
+```
+
+- 3 dari 4 responden pernah dapat angka AI yang berbeda dari sumbernya
+- "Semua disiplin", persen vs poin persen, perkiraan disajikan sebagai hasil ukur
+- Belum ada alur yang menggabungkan prinsip visual, AI yang dibatasi, dan verifikasi manusia
+
+::: {.notes}
+Audiens kami adalah mahasiswa S1 yang sering membuat poster, infografik tugas, atau slide dari paper. Mereka menghadapi tiga masalah. Pertama, masalah yang penting: dalam wawancara kami, tiga dari empat mahasiswa pernah mendapat angka dari AI yang berbeda dari sumbernya, dan angka yang salah di satu visual ikut tersebar ke semua pembacanya. Kedua, masalah akademik: menerjemahkan temuan ke visual bisa mengubah maknanya, misalnya klaim "semua disiplin" yang tidak ada di paper, persen yang tertukar dengan poin persen, atau perkiraan penulis yang disajikan sebagai hasil ukur. Ini melanggar keterlacakan sumber. Ketiga, masalah kontribusi: belum ada alur terbuka di commons yang menggabungkan prinsip visual, prompt AI yang dibatasi, dan verifikasi manusia. Celah inilah yang kami isi.
+:::
+
+## Intent: masalahnya di alur kerja, bukan di desain
 
 ```{mermaid}
 flowchart LR
@@ -43,54 +59,35 @@ flowchart LR
   classDef good fill:#eaf6f3,stroke:#5fa89b,color:#0b4f47,font-size:17px
 ```
 
-- Jalur biasa tidak mencatat asal angka
-- Responden minta langkah runtut dan checklist
-- Label hasil ukur vs estimasi penulis
+- Catat dulu temuan beserta lokasinya di paper
+- AI hanya mengusulkan bentuk visual
+- Cocokkan setiap angka sebelum visual dibagikan
 
 ::: {.notes}
-Ada dua jalur dari paper ke visual. Jalur kiri yang biasa kita pakai: minta AI meringkas, pilih angka yang menarik, lalu langsung desain. Jalur ini cepat, tetapi kesalahan baru ketahuan setelah visual dipakai, kalau ketahuan. Jalur kanan adalah jalur Triune. Kita mencatat temuan dan lokasinya lebih dulu dalam Visual Knowledge Specification, membiarkan AI mengusulkan bentuk visual tetapi manusia yang memilih, lalu mengisi tabel verifikasi sebelum visual dipakai. Jalur ini juga menjawab permintaan responden: keempatnya meminta panduan yang runtut atau checklist, dan satu responden meminta label yang membedakan hasil ukur langsung dari estimasi penulis, karena keduanya sering tercampur saat diringkas. R04 menambahkan kesulitan lain, yaitu memilih informasi mana yang masuk ke satu halaman, dan VKS membantu memutuskannya sebelum desain dimulai.
+Pesan yang ingin saya sampaikan: masalahnya ada di alur kerja, bukan di desain. Jalur atas yang biasa kita pakai: minta AI meringkas, pilih angka yang menarik, lalu langsung desain. Cepat, tetapi kesalahan baru ketahuan setelah visual dipakai, kalau ketahuan. Jalur bawah adalah jalur yang kami usulkan. Catat dulu temuan dan lokasinya, biarkan AI hanya mengusulkan bentuk visual sementara manusia yang memilih, lalu isi tabel verifikasi sebelum visual dibagikan.
 :::
 
-## Cara kerja paket tema 05
+## Design: kontribusi kami, tiga karya yang sudah diuji
 
 ```{mermaid}
 flowchart LR
-  LP["Learning Path: urutan belajar"]:::base --> K["K-V01 dan S-V01: prinsip"]:::good --> AI["AI usulkan visual (P-V01)"]:::good
-  AG["Agent Package: batas AI"]:::base --> M["Mahasiswa memilih"]:::good --> R["Rekan cek angka"]:::good
+  V["Case C-V01: 12 angka dicek"]:::good --> K["Kesalahan nyata dikoreksi"]:::good --> B["Batasan: penguji 1 prodi"]:::bad
+  P["Agent Package: batas AI"]:::good --> U["T4: 2 penguji lulus"]:::good --> B
+  O["Learning Path: urutan PUDAL"]:::good --> R["Uji pembaca 5/5"]:::good --> B
   classDef base fill:#ffffff,stroke:#9aa5b1,color:#1f2933,font-size:17px
   classDef bad fill:#fdf2f0,stroke:#d98c80,color:#8a2a1f,font-size:17px
   classDef good fill:#eaf6f3,stroke:#5fa89b,color:#0b4f47,font-size:17px
 ```
 
-- Learning Path mengurutkan 8 langkah dalam siklus PUDAL
-- Agent Package membatasi apa yang boleh dilakukan AI
-- Case C-V01 jadi contoh lengkap
+- "Turun 12 persen" menjadi 12 poin persen; "hingga 6%" menjadi perkiraan penulis
+- 2 pengguna di luar tim buat infografik sendiri dalam 50–55 menit
+- Direview Jevon dan Olsen (Tim 10); presentasi belum diuji pengguna
 
 ::: {.notes}
-Paket tema 05 terdiri dari tiga karya yang saya kerjakan bersama tim. Learning Path mengurutkan artefak tema dalam siklus PUDAL: mahasiswa mempelajari prinsip visual jujur di K-V01 dan S-V01, lalu mengirim temuan beserta lokasinya ke AI memakai prompt P-V01. AI hanya boleh memberi dua alternatif visual dan tidak boleh menambah atau menghitung ulang angka. Batas ini ditulis di spesifikasi Agent Package, termasuk larangan memilihkan temuan dan menyatakan visual sudah akurat. Keputusan akhir tetap pada manusia: mahasiswa memilih visual, lalu meminta rekan mengecek Tabel verifikasi. Case C-V01 menunjukkan seluruh alur ini pada satu paper nyata, sehingga pengguna punya contoh yang bisa diikuti langkah demi langkah. Pengguna yang hanya butuh infografik bisa berhenti di tengah, sedangkan yang perlu presentasi lanjut ke artefak Tim 10.
+Desainnya terdiri dari tiga karya dengan satu prinsip. Case C-V01 menjalankan alur ini pada paper Freeman dan rekan tahun 2014. Obert mencocokkan 12 angka ke paper dan menemukan kesalahan nyata, misalnya "turun 12 persen" yang seharusnya 12 poin persen, dan "hingga 6 persen" yang seharusnya perkiraan penulis. Agent Package membatasi AI: boleh mengusulkan dua alternatif visual, tetapi tidak boleh menambah atau menghitung ulang angka. Learning Path mengurutkan semua artefak tema dalam siklus PUDAL. Dua pengguna di luar Tim 09 dan 10 menjawab benar lima dari lima pertanyaan uji pembaca, dan bisa membuat infografik sendiri dengan Agent Package dalam 50 sampai 55 menit. Batasannya: kedua penguji dari prodi yang sama, dan bagian presentasi belum diuji pengguna.
 :::
 
-## Bukti dan batasannya
-
-```{mermaid}
-flowchart LR
-  V["12 angka dicek ke paper"]:::good --> K["3 kesalahan dikoreksi"]:::good --> B["1 kalimat dikoreksi: v1.1"]:::bad
-  P["U01, U02 baca infografik"]:::good --> U["Uji pembaca 5/5"]:::good --> B
-  O["T4: buat infografik sendiri"]:::good --> R["Lulus, 50–55 menit"]:::good --> B
-  classDef base fill:#ffffff,stroke:#9aa5b1,color:#1f2933,font-size:17px
-  classDef bad fill:#fdf2f0,stroke:#d98c80,color:#8a2a1f,font-size:17px
-  classDef good fill:#eaf6f3,stroke:#5fa89b,color:#0b4f47,font-size:17px
-```
-
-- 2 penguji di luar tim menjawab 5 dari 5 benar
-- Paling membingungkan: +0,47 SD vs "sekitar 6%"
-- Penguji dari prodi yang sama, presentasi belum diuji
-
-::: {.notes}
-Buktinya ada di repositori. Di Case C-V01 dengan paper Freeman dan rekan tahun 2014, Obert mencocokkan 12 angka ke paper. Proses ini menemukan tiga kesalahan nyata: klaim yang lebih luas dari isi paper, tulisan "turun 12 persen" yang seharusnya 12 poin persen, dan "hingga 6 persen" yang seharusnya "sekitar 6 persen, perkiraan penulis". Setelah itu, dua pembaca di luar Tim 09 dan 10 membaca infografik ini dan menjawab benar kelima pertanyaan uji pembaca. Mereka juga menjalankan Agent Package sendiri dan menyelesaikan satu infografik dalam 50 sampai 55 menit, dengan angka yang cocok dengan paper. Bagian yang paling membingungkan adalah membedakan effect size +0,47 SD dari perkiraan sekitar 6 persen, jadi saran itu kami catat untuk revisi prompt. Case dan Agent Package juga sudah direview dua anggota Tim 10. Batasannya: kedua penguji berasal dari prodi yang sama, dan bagian presentasi belum diuji pengguna. Pengecekan ulang juga menemukan satu kalimat di infografik versi akhir yang bertentangan dengan paper, dan sudah kami koreksi di versi 1.1. Pelajarannya, setiap kalimat perlu dicek lagi setiap kali desain diubah.
-:::
-
-## Coba dalam sekitar 25 menit
+## Action: coba dalam sekitar 25 menit
 
 ```{mermaid}
 flowchart LR
@@ -106,5 +103,5 @@ flowchart LR
 - Umpan balik: Issue #50 di repositori kelas
 
 ::: {.notes}
-Sekarang giliran Anda. Buka Learning Path tema 05 di repositori kelas. Pilih satu paper open access dan tulis tiga angka beserta lokasinya, sekitar lima menit. Tandai jenis setiap angka, lalu jalankan prompt P-V01 untuk mendapatkan dua alternatif visual per temuan, sekitar sepuluh menit. Kalau AI menambah angka yang tidak ada di paper, tolak usulan itu. Setelah itu isi tabel verifikasi untuk ketiga angka, sekitar lima menit. Terakhir, minta satu rekan menyebutkan pesan utama visual Anda. Kalau jawabannya berbeda dari kalimat pesan yang Anda tulis di awal, perbaiki visualnya dulu. Kalau Anda menemukan langkah yang membingungkan atau kesalahan di artefak kami, tulis di Issue nomor 50. Masukan Anda akan kami pakai untuk revisi berikutnya, karena commons ini hanya berguna kalau penggunanya ikut memperbaiki. Terima kasih.
+Sekarang giliran Anda. Buka Learning Path tema 05 di repositori kelas. Pilih satu paper open access dan tulis tiga angka beserta lokasinya. Jalankan prompt P-V01 untuk mendapatkan dua alternatif visual per temuan, dan tolak usulan yang menambah angka baru. Isi tabel verifikasi, lalu minta satu rekan menyebutkan pesan utama visual Anda. Kalau ada langkah yang membingungkan atau kesalahan di artefak kami, tulis di Issue nomor 50. Terima kasih.
 :::
