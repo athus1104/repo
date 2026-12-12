@@ -92,8 +92,6 @@ Pada 12 Desember 2026 saya menambahkan bagian **Cara membaca angka di infografik
 
 Perubahan ini juga dicatat sebagai no. 6 di Tabel jejak perbaikan C-V01. **Yang belum:** gambar infografik v1.1 belum diubah, jadi infografik yang dibagikan tanpa halaman case masih memuat istilah yang sama. Saran P02 untuk memperbesar tulisan informasi penting saya catat untuk v1.2.
 
-### Respons publik di Issue #50
-
 ### Respons pembaca dari prodi lain (12 Desember 2026)
 
 Saya meminta dua mahasiswa di luar STEI, yang tidak ikut Tim 09 maupun 10, membaca [infografik v1.1](https://github.com/azral1962/kipp-triune-academic-commons/blob/main/visuals/05-visualization-presentation/infografik-freeman-v1.1.png) lalu menjawab dua pertanyaan: apa pesan utamanya, dan bagian mana yang membingungkan. Mereka menjawab tertulis lewat pesan WhatsApp. Nama dan foto profil di screenshot saya samarkan, dan saya menyebut mereka dengan kode.
