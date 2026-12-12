@@ -8,6 +8,54 @@ description: "Barrier, authority, negotiation, agreement, dan action evidence da
 categories: [TAIDA, Action]
 ---
 
+::: {.callout-important title="Perbaikan 12 Desember 2026: baca ringkasan ini dulu"}
+Versi awal halaman ini (5 November 2026) berisi rancangan dan dialog role-play. Setelah feedback tiket 1056, agreement dan action saya jalankan secara nyata pada 8–15 November 2026 dan saya dokumentasikan dengan screenshot di bagian [Revisi atas Feedback](#revisi-atas-feedback). Bukti itu sudah ada di repo sejak 12 November 2026 (commit `614a167`). Ringkasan di bawah hanya menata ulang bukti yang sudah ada supaya mudah diperiksa; tidak ada bukti baru yang ditambahkan. Bagian rancangan sesudahnya tetap saya simpan sebagai persiapan dan tidak saya anggap bukti pelaksanaan.
+:::
+
+## Ringkasan Agreement dan Action Nyata (8–15 November 2026) {#ringkasan-nyata}
+
+### Rantai kejadian
+
+| Tanggal | Yang terjadi | Bukti |
+|---|---|---|
+| 8 Nov, 23.32 | Saya menanyakan kondisi koordinasi yang diharapkan ketua. Kafka menjawab: anggota sering sungkan bertanya, ia ingin anggota saling mengingatkan progres sebelum deadline. | [Balasan ketua](#bukti-desired-state) |
+| 8 Nov, 23.39–23.40 | Berdasarkan jawaban itu, usulan saya ubah dari pin saja menjadi cek progres harian, jalur japri, dan pin. Kafka: "okee bree coba aja dlu seminggu". | [Agreement 8 November](#bukti-agreement-8nov) |
+| 9 Nov, 15.19–15.40 | Usulan diumumkan ke grup, isi pin diperiksa Kafka lewat japri, pin disematkan, lalu tautan Google Docs ditambahkan. Versi bertautan sempat saya sematkan sebelum diperiksa ulang ketua. | [Pengumuman](#bukti-pengumuman), [cek pin](#bukti-cek-pin), [tautan Docs](#bukti-pin-docs) |
+| 9 Nov, 20.03–20.08 | Cek progres pertama. Ketiga anggota melapor dalam lima menit. | [Cek progres 9 November](#bukti-cek-progres-1) |
+| 10 Nov, 14.24–14.25 | Saya menindaklanjuti kebutuhan info Rasya. Rasya menilai jam 20.00 pas dan pin membantu. | [Tindak lanjut ke Rasya](#bukti-rasya) |
+| 11 Nov | Pengingat terlewat. Owner-nya saya sendiri. | Diakui di grup pada 12 November |
+| 12 Nov, 21.15–21.24 | Cek progres terlambat sekitar satu jam; saya mengakui kelalaian 11 November di grup. | [Cek progres 12 November](#bukti-cek-progres-12) |
+| 12 Nov, 21.34–21.35 | Kafka mengusulkan cek progres cukup 2–3 hari sekali. Ini perbedaan pendapat pertama selama uji coba. | [Pendapat anggota](#bukti-pendapat) |
+| 12 Nov, 21.41–21.47 | Saya mengajukan kompromi; Rasya ("s7") dan Kafka ("iya astuss") setuju; decision record saya tulis di grup. | [Kompromi](#bukti-kompromi), [decision record](#bukti-decision-record) |
+| 15 Nov | Evaluasi bersama secara langsung: lanjut apa adanya. Tidak direkam. | [Evaluasi bersama](#bukti-evaluasi) |
+| Setelah 15 Nov | Mekanisme berhenti karena kesepakatan lanjut tidak disertai owner dan tanggal review baru. | [Evaluasi bersama](#bukti-evaluasi) |
+
+### Agreement yang benar-benar disepakati
+
+| Elemen | Isi | Sumber |
+|---|---|---|
+| What | Uji coba cek progres pukul 20.00 di grup, jalur japri bila bingung, dan satu pesan pin berisi pembagian tugas, deadline dosen, dan deadline internal | Agreement 8 November; pengumuman 9 November |
+| Owner | Saya: menyusun pin dan mengirim pengingat cek progres | Agreement 8 November |
+| Reviewer | Kafka: memeriksa kebenaran isi pin | Agreement 8 November; cek pin 9 November |
+| Periode | 8–15 November 2026 (di grup praktis 9–15 November) | Agreement 8 November |
+| Frekuensi | Setiap hari sampai 13 November, mulai 14 November setiap 2 hari | Decision record 12 November |
+| Disetujui oleh | Kafka (8 dan 12 November), Rasya (12 November) | Screenshot 8 dan 12 November |
+| Review | Evaluasi bersama 15 November, dilaksanakan | Evaluasi bersama |
+| Indikator keberhasilan | Tidak dirumuskan secara tertulis. Ini kekurangan agreement saya. | — |
+
+### Response dan adaptation yang nyata
+
+1. **Jawaban ketua mengubah usulan.** Saya semula hanya mengusulkan pin. Setelah Kafka menyebut anggota yang sungkan bertanya, saya menambahkan cek progres harian dan jalur japri (8 November).
+2. **Perbedaan pendapat menjadi keputusan baru.** Usul Kafka soal frekuensi saya tanggapi dengan kompromi, saya tanyakan ke Rasya, lalu saya tutup dengan decision record yang disetujui ketiga anggota (12 November).
+3. **Kelalaian owner diakui.** Pengingat 11 November yang terlewat saya akui terbuka di grup, bukan saya tutupi (12 November).
+
+### Yang masih kurang
+
+- Evaluasi 15 November tidak menetapkan owner dan tanggal review berikutnya, sehingga mekanisme berhenti setelahnya.
+- Cek progres 10 November tidak terdokumentasi, 11 November terlewat, dan 12 November terlambat.
+- Hasil evaluasi 15 November dan konfirmasinya pada 6 Desember hanya lisan, tanpa bukti tertulis.
+- Langkah "pemeriksaan prototype sebelum uji coba" pada rancangan awal tidak dijalankan. Ketua langsung menyetujui uji coba seminggu, dan pemeriksaannya diganti dengan pemeriksaan isi pin.
+
 ## Kompetensi Target
 
 Kompetensi yang ingin saya kembangkan adalah kemampuan mengidentifikasi hambatan antara keinginan dan tindakan (*desire–action gap*), memahami kewenangan pihak yang terlibat, serta membangun kesepakatan yang realistis dan dapat dilaksanakan.
@@ -18,7 +66,7 @@ Melalui kegiatan ini, saya belajar bahwa keberhasilan komunikasi tidak hanya dit
 
 ## Konteks Performance
 
-**Tanggal dan setting:** 5 November 2026, penyusunan skenario simulasi komunikasi dengan konteks diskusi kelompok mahasiswa melalui WhatsApp.
+**Tanggal dan setting:** Rancangan dan skenario simulasi disusun 5 November 2026. Pelaksanaan nyata berlangsung 8–15 November 2026 lewat japri dengan ketua dan grup WhatsApp kelompok, ditutup evaluasi langsung pada 15 November 2026 (lihat [ringkasan](#ringkasan-nyata)).
 
 **Persons dan relationship:**
 
@@ -209,7 +257,11 @@ Perubahan tersebut menunjukkan bahwa negosiasi tidak selalu harus menghasilkan p
 
 Kesepakatan terhadap langkah kecil yang dapat dilaksanakan juga dapat menjadi hasil komunikasi yang bermakna.
 
-## Agreement dan Action Plan
+## Agreement dan Action Plan (rancangan awal 5 November)
+
+::: {.callout-note title="Rancangan yang digantikan"}
+Bagian ini adalah rancangan sebelum percakapan nyata. Agreement yang benar-benar disepakati ada di [ringkasan](#ringkasan-nyata) dan [Agreement 8 November](#bukti-agreement-8nov).
+:::
 
 ### Rumusan Agreement
 
@@ -236,7 +288,7 @@ Kesepakatan tersebut memiliki ruang lingkup sebagai berikut:
 | **Deadline review** | Senin, 9 November 2026 |
 | **Output** | Prototype yang telah diperiksa beserta daftar perbaikan |
 | **Next decision** | Menentukan kelayakan uji coba setelah review |
-| **Status** | Rancangan agreement untuk dikonfirmasi melalui komunikasi nyata |
+| **Status** | Rancangan; digantikan agreement nyata 8 November 2026 dan decision record 12 November 2026 |
 
 Penetapan owner, deadline, dan output bertujuan membuat kesepakatan lebih jelas dan dapat diperiksa pelaksanaannya.
 
@@ -296,7 +348,7 @@ Selain itu, saya tetap menghargai kewenangan ketua kelompok dalam menentukan apa
 ## Evidence
 
 ::: {.callout-note title="Status Evidence"}
-Evidence berikut merupakan artefak rancangan Action & Agreement Challenge. Dialog negosiasi adalah skenario role-play, sedangkan agreement dan jadwal merupakan usulan yang perlu dikonfirmasi. Bukti tindakan aktual ditambahkan setelah pelaksanaan.
+Evidence 1–5 di bawah adalah artefak rancangan; dialog negosiasinya role-play. Bukti tindakan aktual (screenshot 8–12 November 2026) ada di [ringkasan](#ringkasan-nyata) dan [tabel evidence pelaksanaan](#bukti-tabel).
 :::
 
 ::: {.evidence-block}
@@ -352,8 +404,8 @@ Bukti tersebut digunakan untuk memeriksa apakah tindakan yang direncanakan benar
 | **Person & Character** | Target merupakan ketua kelompok yang memiliki tanggung jawab terhadap koordinasi internal. Pendekatan mempertimbangkan keterbatasan waktu dan kewenangan target serta menawarkan kontribusi untuk mengurangi beban pekerjaan. |
 | **Objective & State** | Objective adalah mengubah Desire menjadi Action melalui kesepakatan yang jelas. Initial state berupa Desire with Action Barrier, sedangkan state yang dituju adalah komitmen melakukan pemeriksaan awal prototype. |
 | **Repertoire & Language** | Komunikasi menggunakan negosiasi kolaboratif, pertanyaan terbuka, penawaran alternatif, serta pembagian tanggung jawab. Bahasa dibuat sederhana dan tidak memaksakan persetujuan. |
-| **Response & Adaptation** | Kekhawatiran mengenai waktu dan kesiapan anggota mengubah permintaan dari uji coba langsung menjadi pemeriksaan prototype terlebih dahulu. |
-| **Agreement/Action** | Agreement record memuat owner, reviewer, deadline, output, dan keputusan lanjutan. Action plan menjelaskan langkah yang dapat ditindaklanjuti. |
+| **Response & Adaptation** | Nyata: jawaban Kafka tentang anggota yang sungkan bertanya mengubah usulan dari pin saja menjadi cek progres harian dan jalur japri (8 November); usul Kafka soal frekuensi menghasilkan kompromi dan decision record (12 November). Pada skenario awal, kekhawatiran waktu mengubah permintaan menjadi pemeriksaan prototype. |
+| **Agreement/Action** | Agreement nyata memuat owner (saya), reviewer (Kafka), periode, frekuensi, dan tanggal evaluasi, dan dijalankan di grup 9–15 November. Kekurangannya: indikator keberhasilan tidak tertulis, ada hari yang terlewat, dan evaluasi 15 November tidak menetapkan owner serta review berikutnya. |
 | **Relationship Outcome** | Pendekatan berfokus pada kerja sama, menghargai keputusan target, serta menunjukkan kesediaan untuk ikut bertanggung jawab terhadap solusi. |
 
 ## Penggunaan AI
@@ -416,7 +468,9 @@ Kesepakatan perlu menjelaskan siapa yang bertanggung jawab, apa yang harus dilak
 
 ### Feedback yang Diterima
 
-Berikut merupakan contoh feedback yang digunakan dalam skenario role-play.
+**Feedback nyata:** tiket 1056 dari dosen (bukti agreement dan action masih rancangan), usul Kafka agar cek progres cukup 2–3 hari sekali (12 November), dan penilaian Rasya bahwa jam 20.00 pas serta pin membantu (10 dan 12 November). Feedback nyata ini yang mengubah action plan.
+
+Berikut merupakan contoh feedback yang digunakan dalam skenario role-play sebelum pelaksanaan.
 
 > "Solusinya cukup menarik, tetapi sebaiknya jangan langsung diterapkan ke semua anggota. Kita periksa dulu apakah informasinya sudah benar dan apakah mekanismenya mudah digunakan."
 
@@ -448,7 +502,7 @@ Saya akan membiasakan diri mengajukan pertanyaan seperti:
 
 Dengan cara tersebut, saya dapat memastikan bahwa pihak yang terlibat memiliki pemahaman yang sama mengenai tindakan, tanggung jawab, dan deadline.
 
-## Revisi atas Feedback
+## Revisi atas Feedback {#revisi-atas-feedback}
 
 ::: {.callout-warning title="Feedback tiket 1056 — Perlu revisi (total rubrik 16)"}
 Pemetaan hambatan, kewenangan, dan negosiasi adaptif sudah baik, tetapi bukti agreement dan tindakan aktual masih berupa rancangan tanpa artefak verifikasi eksternal.
@@ -478,7 +532,7 @@ Bagian sebelumnya berisi rancangan dan dialog latihan yang saya susun untuk meng
 **Kaitan dengan minggu ini:** Masukan agar tidak mengerjakan tugas mepet deadline adalah kesepakatan informal yang nyata, tetapi belum memiliki owner, tanggal, dan definisi selesai. Ini menunjukkan *desire–action gap* yang dibahas minggu ini: niat baik sudah ada, tetapi belum menjadi agreement yang bisa diperiksa. Langkah berikutnya adalah mengubah masukan itu menjadi deadline internal per anggota yang tertulis.
 
 
-### Balasan Ketua Kelompok (8 November 2026)
+### Balasan Ketua Kelompok (8 November 2026) {#bukti-desired-state}
 
 Pada 8 November 2026 pukul 23.32, saya mengirim dua pesan kepada ketua kelompok (Kafka) lewat WhatsApp: pesan konfirmasi catatan percakapan dan pertanyaan tentang kondisi koordinasi yang ia harapkan. Ketua membalas pada menit yang sama.
 
@@ -499,7 +553,7 @@ Pada 8 November 2026 pukul 23.32, saya mengirim dua pesan kepada ketua kelompok 
 
 **Kaitan dengan minggu ini:** Jawaban ketua memperjelas *desire–action gap*: keinginannya sudah ada (saling mengingatkan progres, tidak menunggu deadline), tetapi belum ada tindakan yang disepakati. Agreement berikutnya yang paling relevan bukan sekadar memasang pesan pin, melainkan menyepakati **cek progres rutin** dengan owner, jadwal, dan definisi selesai yang jelas.
 
-### Agreement dengan Ketua Kelompok (8 November 2026)
+### Agreement dengan Ketua Kelompok (8 November 2026) {#bukti-agreement-8nov}
 
 Setelah membaca jawaban ketua tentang anggota yang sungkan bertanya dan kebutuhan saling mengingatkan progres, saya mengubah usulan saya. Usulan yang saya kirim pukul 23.39 tidak lagi hanya berisi pesan pin, tetapi juga cek progres harian dan jalur bertanya lewat japri. Ketua menjawab pukul 23.40.
 
@@ -521,7 +575,7 @@ Setelah membaca jawaban ketua tentang anggota yang sungkan bertanya dan kebutuha
 
 **Kaitan dengan minggu ini:** Desire–action gap mulai tertutup: keinginan ketua kini menjadi tindakan dengan owner (saya menyusun dan mengingatkan, ketua memeriksa), periode (8–15 November 2026), dan titik evaluasi. Bukti pelaksanaannya, yaitu pesan pin di grup, catatan pemeriksaan ketua, dan hasil evaluasi 15 November, masih perlu dikumpulkan.
 
-### Pengumuman ke Grup Kelompok (9 November 2026)
+### Pengumuman ke Grup Kelompok (9 November 2026) {#bukti-pengumuman}
 
 Pada 9 November 2026 pukul 15.19, saya menyampaikan usulan yang sudah disetujui ketua ke grup WhatsApp kelompok. Satu menit kemudian (15.20), saya mengirim pesan info kelompok yang akan dipakai sebagai pesan pin.
 
@@ -542,7 +596,7 @@ Pada 9 November 2026 pukul 15.19, saya menyampaikan usulan yang sudah disetujui 
 
 **Kaitan dengan minggu ini:** Ini bukti pertama bahwa agreement berubah menjadi *action*: usulan diumumkan, pesan info dibuat, dan jadwal cek progres ditetapkan (20.00 WIB). Masih perlu dibuktikan: pesan benar-benar disematkan, ketua memeriksa isinya, cek progres harian berjalan, dan hasil evaluasi 15 November.
 
-### Pemeriksaan Isi Pin oleh Ketua (9 November 2026, 15.34)
+### Pemeriksaan Isi Pin oleh Ketua (9 November 2026, 15.34) {#bukti-cek-pin}
 
 Sesuai pembagian tanggung jawab, saya mengirim isi pesan info kelompok kepada ketua lewat japri dan meminta ia memeriksanya. Ketua membalas pada menit yang sama.
 
@@ -577,7 +631,7 @@ Ketua juga membalas pengumuman langsung di grup pukul 15.37. Setelah itu saya me
 
 **Kaitan dengan minggu ini:** Dua action dari agreement sudah terbukti terlaksana: pesan info disematkan dan ketua memeriksa isinya. Pesan baru disematkan setelah pemeriksaan, sehingga untuk pin urutan periksa–publikasi sudah sesuai action plan.
 
-### Pembaruan Pin: Tautan Google Docs (9 November 2026, 15.39–15.40)
+### Pembaruan Pin: Tautan Google Docs (9 November 2026, 15.39–15.40) {#bukti-pin-docs}
 
 Pukul 15.39 saya memberi tahu grup bahwa saya akan memasukkan tautan Google Docs. Pukul 15.40 saya mengirim versi baru pesan info yang sudah berisi tautan pembagian tugas, lalu menyematkannya. Banner pin di bagian atas grup kini menampilkan pesan tersebut. Tautan pada screenshot saya sensor karena halaman portofolio ini dapat diakses publik.
 
@@ -592,7 +646,7 @@ Pukul 15.39 saya memberi tahu grup bahwa saya akan memasukkan tautan Google Docs
 
 **Kaitan dengan minggu ini:** Action "menyusun pesan pin" kini selesai sesuai isi agreement. Namun, pemeriksaan oleh ketua untuk versi ini terlewat, dan ini saya catat sebagai penyimpangan kedua dari action plan.
 
-### Cek Progres Pertama (9 November 2026, 20.03–20.08)
+### Cek Progres Pertama (9 November 2026, 20.03–20.08) {#bukti-cek-progres-1}
 
 Pada malam hari yang sama, saya mengirim pengingat cek progres pertama ke grup pukul 20.03. Saya menuliskan progres saya lebih dulu sebagai contoh, lalu menandai Rasya dan Kafka. Jam pada menu bar laptop di screenshot menunjukkan "Mon 9 Nov 20.12".
 
@@ -614,7 +668,7 @@ Pada malam hari yang sama, saya mengirim pengingat cek progres pertama ke grup p
 
 **Kaitan dengan minggu ini:** Ini bukti action saya sebagai owner pengingat cek progres, sekaligus bukti bahwa anggota benar-benar menjalankannya. Hari 1 dari 7 sudah terdokumentasi; hari berikutnya dan hasil evaluasi masih perlu dikumpulkan.
 
-### Tindak Lanjut ke Rasya (10 November 2026, 14.24–14.25)
+### Tindak Lanjut ke Rasya (10 November 2026, 14.24–14.25) {#bukti-rasya}
 
 Pada cek progres hari pertama, Rasya menyebut masih membutuhkan informasi dari anggota lain. Keesokan harinya saya menindaklanjutinya di grup sekaligus menanyakan pendapatnya tentang jam cek progres dan pesan pin. Tanggal tidak tampak pada screenshot; screenshot diambil dan disimpan pada 10 November 2026 pukul 14.25.
 
@@ -634,7 +688,7 @@ Pada cek progres hari pertama, Rasya menyebut masih membutuhkan informasi dari a
 
 **Kaitan dengan minggu ini:** Bukti ini menunjukkan action berlanjut setelah hari pertama: pengingat menghasilkan laporan, dan laporan itu ditindaklanjuti. Review pin dari Rasya melengkapi pemeriksaan isi oleh ketua (9 November), sehingga mekanisme kini sudah dinilai oleh dua anggota selain saya. Hasil akhir action baru dapat dinilai saat evaluasi bersama pada 15 November 2026.
 
-### Cek Progres 12 November 2026 (21.15–21.24)
+### Cek Progres 12 November 2026 (21.15–21.24) {#bukti-cek-progres-12}
 
 Pada 12 November 2026 saya mengirim pengingat cek progres pukul 21.15, terlambat sekitar satu jam dari jadwal 20.00. Screenshot ini tidak memuat penanda tanggal; tanggalnya berdasarkan catatan saya saat mengambil screenshot.
 
@@ -662,7 +716,7 @@ Pada 12 November 2026 saya mengirim pengingat cek progres pukul 21.15, terlambat
 
 **Kaitan dengan minggu ini:** Ini bukti penyimpangan dari action plan oleh owner-nya sendiri, yaitu saya: pengingat 11 November terlewat dan pengingat 12 November terlambat. Penyimpangan itu saya akui ke grup, lalu saya tutup dengan meminta update dari beberapa hari terakhir. Anggota tetap melapor, sehingga mekanisme tidak berhenti walaupun pelaksanaan saya tidak sempurna.
 
-### Pendapat Anggota tentang Mekanisme (12 November 2026, 21.34–21.35)
+### Pendapat Anggota tentang Mekanisme (12 November 2026, 21.34–21.35) {#bukti-pendapat}
 
 Setelah cek progres, pukul 21.34 saya meminta pendapat terbuka di grup: apakah cek progres pukul 20.00 cocok atau lebih baik diubah, apakah info di pin terpakai, dan apakah Rasya masih kekurangan informasi untuk dokumentasi. Saya menutupnya dengan "kalau ada yang ganggu atau gak enak bilang aja, nanti kita ubah bareng."
 
@@ -685,7 +739,7 @@ Setelah cek progres, pukul 21.34 saya meminta pendapat terbuka di grup: apakah c
 
 **Kaitan dengan minggu ini:** Mekanisme review berjalan sebelum evaluasi akhir: anggota memberi masukan yang dapat langsung mengubah action plan, yaitu frekuensi cek progres. Keputusan perubahan perlu dicatat dengan owner dan tanggal berlakunya.
 
-### Usulan Kompromi Frekuensi Cek Progres (12 November 2026, 21.41)
+### Usulan Kompromi Frekuensi Cek Progres (12 November 2026, 21.41) {#bukti-kompromi}
 
 Untuk menindaklanjuti usulan Kafka, saya merangkum titik sepakat (jam 20.00 dan pesan pin tetap dilanjutkan), menanyakan pendapat Rasya tentang frekuensi, lalu mengajukan kompromi.
 
@@ -705,7 +759,7 @@ Untuk menindaklanjuti usulan Kafka, saya merangkum titik sepakat (jam 20.00 dan 
 
 **Kaitan dengan minggu ini:** Masukan anggota mulai mengubah action plan: jadwal cek progres akan berubah menjadi 2 hari sekali setelah 13 November jika Kafka menyetujui. Perubahan ini perlu dicatat dengan tanggal berlaku dan owner pengingat yang sama, yaitu saya.
 
-### Persetujuan Kafka dan Decision Record (12 November 2026, 21.46–21.47)
+### Persetujuan Kafka dan Decision Record (12 November 2026, 21.46–21.47) {#bukti-decision-record}
 
 Karena Kafka belum menanggapi kompromi, saya menandainya dan menanyakan langsung, lalu menutup diskusi dengan rangkuman keputusan.
 
@@ -733,7 +787,7 @@ Karena Kafka belum menanggapi kompromi, saya menandainya dan menanyakan langsung
 
 **Kaitan dengan minggu ini:** Action plan resmi diperbarui berdasarkan masukan anggota: frekuensi cek progres berubah mulai 14 November 2026, dengan owner pengingat tetap saya. Ini menunjukkan mekanisme review berjalan sebelum evaluasi akhir.
 
-### Evaluasi Bersama (15 November 2026)
+### Evaluasi Bersama (15 November 2026) {#bukti-evaluasi}
 
 Evaluasi uji coba berlangsung sesuai rencana pada 15 November 2026 dalam obrolan langsung, bukan di grup. Yang hadir: saya, Kafka (ketua), dan Rasya.
 
@@ -766,7 +820,7 @@ Untuk mengonfirmasi catatan percakapan setelah kelas, saya mengirim pesan beriku
 
 > "Aku lagi nyatet obrolan kita abis kelas dari awal ngerjain tugas ini buat portofolio: beberapa anggota belum paham tugasnya, kamu jelasin ulang, terus kita saling kasih masukan biar gak ngerjain mepet deadline. Bener gitu kan? Kalau ada yang kurang pas, koreksi aja ya."
 
-### Evidence Pelaksanaan Nyata
+### Evidence Pelaksanaan Nyata {#bukti-tabel}
 
 | Artefak | Status | File |
 |---|---|---|
@@ -790,14 +844,14 @@ Setelah bukti terkumpul, file disimpan di folder `portfolio/images/evidence/` da
 
 ## Self-Assessment
 
-Penilaian berikut didasarkan pada rancangan komunikasi dan bukti nyata yang sudah terkumpul (agreement 8 November, pengumuman dan cek progres hari 1 pada 9 November, serta tindak lanjut dan review pin dari Rasya 10 November). Hasil evaluasi bersama belum tersedia.
+Penilaian berikut didasarkan pada bukti nyata 8–15 November 2026: agreement 8 November, pengumuman dan cek progres 9 November, tindak lanjut Rasya 10 November, cek progres serta decision record 12 November, dan evaluasi bersama 15 November (lisan, tidak direkam).
 
 | Dimensi | Skor 1–4 | Evidence Singkat |
 |---|---:|---|
 | Person & Character | 4 | Target dipilih berdasarkan relevance dan authority, serta pendekatan mempertimbangkan keterbatasan waktu dan tanggung jawab ketua kelompok. |
 | Objective & State | 4 | Desire–action gap, hambatan, initial state, dan objective dirumuskan secara spesifik. |
 | Repertoire, Language & AI | 4 | Negosiasi menggunakan alternatif, trade-off, dan bahasa kolaboratif. AI digunakan secara transparan, tetapi efektivitas pendekatan masih perlu diuji melalui praktik. |
-| Response & Adaptation | 4 | Keberatan target menjadi dasar perubahan strategi dari implementasi langsung menjadi pemeriksaan prototype yang lebih realistis. |
+| Response & Adaptation | 4 | Jawaban Kafka mengubah usulan menjadi cek progres dan japri (8 November); dissent frekuensi diolah menjadi kompromi yang disetujui semua (12 November). |
 | Agreement, Action & Relationship | 3 | Agreement memiliki owner, deadline, output, dan review, sudah dikonfirmasi ketua (8 November), dijalankan di grup (9 November), dan ditindaklanjuti serta dinilai membantu oleh Rasya (10 November). Evaluasi 15 November memutuskan lanjut apa adanya, tetapi tanpa owner dan tanggal review baru sehingga mekanisme kemudian berhenti. |
 
 ### Refleksi Akhir
