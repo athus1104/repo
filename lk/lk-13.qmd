@@ -5,14 +5,18 @@ title: "Lembar Kerja Bab 13"
 # Lembar Kerja Praktis: Satu Gagasan, Empat Bahasa Publik
 ## Bab 13: Berkomunikasi dengan Dunia (Komunikasi Publik yang Bertanggung Jawab)
 
-### **Nama Kelompok:** ____________________  
-### **Anggota Kelompok:** ___________________  
-### **Tanggal & Sesi Kelas:** ______________  
+::: {.callout-important title="Status lembar kerja: perbaikan 12 Desember 2026"}
+Lembar kerja ini diisi pada masa perbaikan (12–18 Desember 2026). Fase 1–3 disusun dari karya yang sudah ada di proyek UAS tema 05 (Case C-V01, Agent Package *Visualization Agent*, paper TAIDA, dan slide 5 menit). Fase 4 hanya diisi dari uji coba nyata kepada rekan di luar Tim 09 dan 10, dengan tanggal pelaksanaannya.
+:::
+
+### **Nama Kelompok:** Tim 09, tema 05 *AI for Visualization & Presentation* (proyek UAS KIPP Triune Academic Commons)
+### **Anggota Kelompok:** Azka Atha'Us Salam (18225011). Lembar kerja ini saya isi sendiri dari karya Tim 09.
+### **Tanggal & Sesi Kelas:** Bab 13; diisi 12 Desember 2026 sebagai perbaikan
 
 ---
 
 ## **A. TUJUAN PEMBELAJARAN**
-Lembar kerja ini dirancang untuk melatih kompetensi **Komunikasi Publik Berlapis** (*Layered Public Communication*). Anda ditantang untuk mengambil satu konsep ilmiah, gagasan teknis, atau program kelompok Anda yang rumit, lalu menyederhanakannya ke dalam **empat format bahasa publik yang berbeda** tanpa mendistorsi atau mengurangi kebenaran esensi ilmiahnya. 
+Lembar kerja ini dirancang untuk melatih kompetensi **Komunikasi Publik Berlapis** (*Layered Public Communication*). Anda ditantang untuk mengambil satu konsep ilmiah, gagasan teknis, atau program kelompok Anda yang rumit, lalu menyederhanakannya ke dalam **empat format bahasa publik yang berbeda** tanpa mendistorsi atau mengurangi kebenaran esensi ilmiahnya.
 
 Ingat aturan emas komunikasi publik di era AI: **AI dapat membantu kita merangkum kata, tetapi manusia bertanggung jawab penuh untuk merawat kebenaran makna dan menjaga kepercayaan publik.**
 
@@ -20,137 +24,144 @@ Ingat aturan emas komunikasi publik di era AI: **AI dapat membantu kita merangku
 
 ## **FASE 1: PEMETAAN GAGASAN INTI (CORE MEANING MAPPING)**
 
-Sebelum menyebarkan pesan ke publik luas, Anda harus mengidentifikasi "harta karun makna" yang tidak boleh hilang atau rusak saat diterjemahkan.
-
 ### **1. Gagasan Teknis / Konsep Ilmiah Pilihan Anda:**
-*(Contoh: Arsitektur basis data terdistribusi dengan enkripsi end-to-end, metode pertanian permakultur untuk lahan kritis, atau algoritma penjadwalan bus listrik).*
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
+> Alur kerja Case C-V01 dan Agent Package *Visualization Agent*: mengubah temuan satu paper menjadi infografik dan slide dengan *Visual Knowledge Specification* (VKS), prompt AI yang dibatasi (P-V01), dan tabel verifikasi angka oleh manusia.
 
 ### **2. Penjelasan Asli (Bahasa Menara Gading / Jargon Akademis):**
-*(Tuliskan penjelasan asli yang biasa Anda gunakan dalam laporan teknis atau makalah ilmiah).*
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
+> Alur ini memisahkan ekstraksi temuan dari pembuatan visual. Setiap klaim kuantitatif dicatat dalam VKS beserta lokasinya di paper dan jenisnya (hasil ukur, perkiraan penulis, atau rasio). Model bahasa hanya diberi peran mengusulkan *encoding* visual; ia dilarang menambah, menghitung ulang, atau memilih temuan, dan dilarang menyatakan visual sudah akurat. Sebelum publikasi, setiap angka pada artefak diverifikasi silang terhadap sumber primer sehingga keterlacakan (*traceability*) terjaga. Pada Case C-V01, sumbernya meta-analisis Freeman dkk. (2014) tentang *active learning* di kelas STEM.
 
 ### **3. Makna Inti (Core Meaning) yang Tidak Boleh Berubah:**
-*(Jika semua istilah rumit di atas dibuang, fakta atau manfaat mendasar apa yang sebenarnya wajib dipahami oleh publik?)*
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
+> Setiap angka di visual harus bisa ditunjukkan asalnya di paper. AI boleh membantu memilih bentuk visual, tetapi tidak boleh menjadi sumber angka, dan manusia yang mencocokkan angka sebelum visual dibagikan.
 
 ---
 
 ## **FASE 2: DETOKS JARGON (3 LANGKAH JELAS)**
 
-Mari bersihkan penjelasan Anda dari kata-kata yang memisahkan Anda dengan pendengar menggunakan formula **Tandai, Terjemahkan, dan Uji**.
-
 | No | Jargon Teknis / Akademis yang Ditandai | Terjemahan Bahasa Publik (Analogi / Istilah Umum) |
 |----|----------------------------------------|----------------------------------------------------|
 | 1  | *Contoh: Enkripsi End-to-End*          | *Penyegelan pesan digital yang hanya bisa dibuka oleh pengirim dan penerima* |
-| 2  |                                        |                                                    |
-| 3  |                                        |                                                    |
-| 4  |                                        |                                                    |
+| 2  | *Visual Knowledge Specification* (VKS) | Daftar belanja angka: setiap angka ditulis bersama halaman dan tabel tempat ia ditemukan |
+| 3  | Traceability / keterlacakan sumber     | Setiap angka punya "alamat rumah" di paper yang bisa didatangi orang lain |
+| 4  | Poin persen vs persen                  | Kalau gagal turun dari 33,8% ke 21,8%, itu turun 12 poin, bukan "turun 12 persen" |
+| 5  | Perkiraan penulis (estimasi)           | Angka tebakan terbaik penulis, bukan hasil hitung langsung, jadi harus diberi label |
+| 6  | Prompt yang dibatasi                   | Perintah ke AI yang sudah diberi pagar: boleh usul bentuk gambar, tidak boleh mengarang angka |
+
+**Uji:** setiap terjemahan saya cocokkan lagi dengan Fase 1 nomor 3. Terjemahan nomor 4 sengaja memakai angka asli dari paper supaya contohnya tidak mengarang.
 
 ---
 
 ## **FASE 3: MERAKIT EMPAT BAHASA PUBLIK**
 
-Sekarang, kemas gagasan inti Anda ke dalam empat lapis format komunikasi yang adaptif terhadap situasi, medium, dan profil audiens yang berbeda.
-
 ---
 
 ### **FORMAT A: BAHASA LISAN KILAT (PITCH 30 DETIK)**
-*   **Target Situasi:** Pertemuan tidak sengaja di lorong, pembuka video pendek (TikTok/Reels), atau pembuka presentasi umum.
-*   **Aturan:** Maksimal 45 kata. Fokus pada daya tarik emosional, relevansi langsung, dan ajakan tanpa taktik bombastis (*no clickbait*).
+*   **Target Situasi:** Pembuka video pendek atau obrolan singkat dengan teman yang sedang mengerjakan poster dari paper.
 *   **Formula:** **Observasi Realitas $\rightarrow$ Kemungkinan Hasil $\rightarrow$ Periksa Ketertarikan**.
 
-> **Naskah Pitch 30 Detik Anda (Maksimal 45 kata):**
-> " ________________________________________________________________________________________
->   ________________________________________________________________________________________
->   ________________________________________________________________________________________ "
->   
-> *Jumlah Kata:* _____ kata.
+> **Naskah Pitch 30 Detik:**
+> "Pernah dapat angka dari AI yang ternyata beda dengan paper aslinya? Tiga dari empat teman yang kami wawancarai pernah. Ada cara sekitar 25 menit supaya setiap angka di infografik kamu bisa dicek ke sumbernya. Mau coba bareng satu paper?"
+>
+> *Jumlah Kata:* 39 kata.
+
+- **Observasi realitas:** angka AI berbeda dari paper; dialami 3 dari 4 responden wawancara Tim 09 (R01–R04).
+- **Kemungkinan hasil:** setiap angka bisa dicek, dalam sekitar 25 menit.
+- **Periksa ketertarikan:** ditutup dengan pertanyaan, bukan perintah. Tidak ada janji "pasti benar".
 
 ---
 
 ### **FORMAT B: BAHASA LISAN MEKANIS (PENJELASAN 3 MENIT)**
-*   **Target Situasi:** Penjelasan di depan forum warga, sesi tanya jawab setelah presentasi, atau naskah video penjelasan (*explainer video*).
-*   **Aturan:** Menjelaskan mekanisme "bagaimana solusi bekerja" secara masuk akal menggunakan analogi sehari-hari tanpa membuang tabel atau diagram penting.
-*   **Formula:** **Analogi Sederhana $\rightarrow$ Mekanisme Kerja $\rightarrow$ Batasan Jujur (Risiko/Keterbatasan)**.
+*   **Target Situasi:** Penjelasan di sesi tanya jawab setelah presentasi atau naskah video penjelasan.
+*   **Formula:** **Analogi Sederhana $\rightarrow$ Mekanisme Kerja $\rightarrow$ Batasan Jujur**.
 
-> **Naskah Penjelasan 3 Menit Anda:**
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
+> **Naskah Penjelasan 3 Menit:**
+>
+> Bayangkan kamu mau masak dari resep, lalu minta teman membacakan resepnya sambil kamu masak. Teman itu cepat, tetapi kadang salah baca: dua sendok jadi dua gelas. Kalau kamu tidak pernah melirik resep aslinya, kesalahan itu baru ketahuan setelah masakannya jadi. AI yang meringkas paper mirip teman itu. Dalam wawancara kami, tiga dari empat mahasiswa pernah mendapat angka dari AI yang berbeda dari paper aslinya.
+>
+> Alur yang kami buat punya empat langkah. Pertama, sebelum membuka AI, kamu menulis sendiri angka-angka penting beserta "alamatnya", misalnya halaman dan tabel di paper. Kedua, setiap angka diberi label: hasil ukur, perkiraan penulis, atau perbandingan. Label ini penting karena perkiraan sering tampil di poster seolah-olah hasil ukur. Ketiga, baru kamu minta AI mengusulkan bentuk visual, misalnya grafik batang atau ikon. Prompt kami melarang AI menambah angka, menghitung ulang, atau bilang visualnya sudah akurat. Usulan yang memunculkan angka baru langsung ditolak. Keempat, sebelum visual dibagikan, setiap angka dicocokkan lagi ke paper lewat tabel verifikasi, lalu satu teman diminta menyebutkan pesan utama visualmu.
+>
+> Contoh nyatanya ada di Case C-V01, yang memakai paper Freeman dan rekan tahun 2014 tentang *active learning* di kelas sains dan teknik. Saat 12 angka dicocokkan, kami menemukan tiga kesalahan di draf kami sendiri. Draf menulis "semua disiplin", padahal paper hanya meneliti kelas STEM. Draf menulis "turun 12 persen", padahal tingkat gagal turun dari 33,8% ke 21,8%, jadi yang benar 12 poin persen. Draf juga menulis "hingga 6%" untuk angka yang sebenarnya perkiraan penulis.
+>
+> Batasannya perlu saya sampaikan terbuka. Uji pembaca baru dilakukan pada dua orang di luar Tim 09 dan 10, dan keduanya dari prodi dan angkatan yang sama. Bagian presentasi belum diuji pengguna. Prompt kami diuji pada satu layanan AI, jadi hasilnya bisa berbeda di model lain. Alur ini juga tidak membuat visual otomatis benar; ia hanya membuat kesalahan lebih mudah ketahuan sebelum tersebar.
 
 ---
 
 ### **FORMAT C: BAHASA TULISAN PROFESIONAL (RINGKASAN 200 KATA)**
-*   **Target Situasi:** Siaran pers (*press release*), draf surat usulan kepada pengambil kebijakan, atau draf artikel populer di media massa.
-*   **Aturan:** Terstruktur, objektif, menggunakan kalimat aktif, menghindari kalimat pasif berbelit-belit, dan menyertakan bukti pendukung secara transparan.
+*   **Target Situasi:** Draf artikel singkat untuk buletin himpunan atau usulan kepada pengelola commons kelas.
 
-> **Draf Ringkasan 200 Kata Anda:**
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
+> **Draf Ringkasan:**
+>
+> **Alur 25 Menit agar Angka di Infografik Bisa Dicek**
+>
+> Mahasiswa makin sering memakai AI untuk mengubah paper menjadi infografik dan slide. Risikonya nyata: dalam wawancara Tim 09 KIPP terhadap empat mahasiswa, tiga pernah menerima angka dari AI yang berbeda dari sumbernya.
+>
+> Tim 09 menyusun alur kerja terbuka di KIPP Triune Academic Commons untuk mengurangi risiko itu. Pengguna mencatat angka penting beserta lokasinya di paper, memberi label hasil ukur atau perkiraan penulis, lalu meminta AI mengusulkan bentuk visual. Prompt P-V01 melarang AI menambah atau menghitung ulang angka. Sebelum visual dibagikan, setiap angka dicocokkan ke paper melalui tabel verifikasi.
+>
+> Pada Case C-V01, yang memakai meta-analisis Freeman dkk. (2014) tentang *active learning* di kelas STEM, pencocokan 12 angka menemukan tiga kesalahan draf, termasuk selisih 12 poin persen yang ditulis "12 persen". Dua pengguna di luar Tim 09 dan 10 menjawab benar lima dari lima pertanyaan uji pembaca.
+>
+> Hasil ini masih terbatas. Kedua penguji berasal dari prodi dan angkatan yang sama, bagian presentasi belum diuji, dan prompt baru diuji pada satu layanan AI.
+>
+> Panduan tersedia di Learning Path tema 05. Umpan balik dapat dikirim melalui Issue #50 di repositori kelas.
+
+*Jumlah kata (isi, tanpa judul):* 177 kata. Sumber angka: Freeman dkk. (2014), *PNAS* 111(23), <https://doi.org/10.1073/pnas.1319030111>; wawancara R01–R04 dan tabel verifikasi di Case C-V01.
 
 ---
 
 ### **FORMAT D: BAHASA VISUAL / STRUKTUR DIAGRAM**
-*   **Target Situasi:** Poster infografis, slide presentasi utama, atau konten visual media sosial.
-*   **Aturan:** Jelaskan bagaimana Anda akan memvisualisasikan gagasan ini. Gambarkan sketsa kasarnya atau tuliskan rancangan elemen visual dan teks alternatifnya.
+*   **Target Situasi:** Poster infografis satu halaman atau slide pembuka.
 
 ```
 +-----------------------------------------------------------------------------------+
-| RANCANGAN SKETSA VISUAL / STRUKTUR LAYOUT                                         |
-| (Gambarkan kotak-kotak informasi, panah alur proses, dan judul utama)             |
+|  SETIAP ANGKA BISA DICEK                                                          |
+|  Alur 25 menit untuk infografik dari satu paper                                   |
 |                                                                                   |
+|  [1] Catat angka     -->  [2] Beri label   -->  [3] AI usul    -->  [4] Cocokkan  |
+|      + alamatnya          ukur/perkiraan/       bentuk visual       ke paper,     |
+|      di paper             rasio                 (tanpa angka baru)  lalu tanya    |
+|                                                                     rekan         |
 |                                                                                   |
+|  CONTOH KOREKSI (Case C-V01)                                                      |
+|  "turun 12 persen"  -->  "turun 12 poin persen (33,8% ke 21,8%)"                  |
 |                                                                                   |
-|                                                                                   |
-|                                                                                   |
-|                                                                                   |
-|                                                                                   |
-|                                                                                   |
+|  Batas: diuji 2 pembaca di luar tim; presentasi belum diuji.                      |
+|  Sumber: Freeman dkk. (2014), PNAS 111(23).   Umpan balik: Issue #50              |
 +-----------------------------------------------------------------------------------+
 ```
-*   **Judul Visual (Tanpa Clickbait):** ______________________________________________________
-*   **Deskripsi Teks Alternatif (Alt Text) untuk Aksesibilitas:**  
-    *(Tuliskan 1-2 kalimat penjelasan visual untuk pembaca layar/layanan tunanetra)*  
-    > ______________________________________________________________________________________
+*   **Judul Visual (Tanpa Clickbait):** Setiap Angka Bisa Dicek: Alur 25 Menit untuk Infografik dari Satu Paper
+*   **Deskripsi Teks Alternatif (Alt Text):**
+    > Diagram empat langkah dari kiri ke kanan: catat angka beserta lokasinya di paper, beri label jenis angka, minta AI mengusulkan bentuk visual tanpa angka baru, lalu cocokkan ke paper. Di bawahnya ada contoh koreksi dari "turun 12 persen" menjadi "turun 12 poin persen, dari 33,8% ke 21,8%".
+
+**Catatan tanggung jawab:** baris "Batas" sengaja dimasukkan ke visual, bukan hanya ke caption, karena visual sering di-screenshot tanpa caption (*context collapse*).
 
 ---
 
 ## **FASE 4: EVALUASI JALUR GANDA (EVALUATION ROADMAP)**
 
-Lakukan uji coba draf Anda kepada rekan kelompok lain (yang berperan sebagai "Publik Umum" yang tidak tahu detail teknis proyek Anda). Mintalah mereka memberikan penilaian jujur berdasarkan bukti perilaku yang mereka rasakan.
+::: {.callout-warning title="Belum diisi: menunggu uji nyata"}
+Fase ini diisi setelah draf Format A–D diuji kepada minimal dua rekan di luar Tim 09 dan 10. Tuliskan nama atau kode penguji, tanggal uji, dan kutipan masukan apa adanya. Jangan mengisi skor sebelum uji benar-benar dilakukan.
+:::
 
 ### **Lembar Penilaian Rekan Sejawat (Skala 1 - 3)**
 *   **Skor 1:** Kurang/Membingungkan (Masih banyak jargon, distorsi makna, atau terasa manipulatif/clickbait).
 *   **Skor 2:** Cukup/Cukup Jelas (Esensi tersampaikan, namun analogi masih agak kaku atau ada beberapa detail yang menggantung).
 *   **Skor 3:** Sangat Baik/Jernih (Sangat mudah dipahami, bebas jargon, jujur menyertakan keterbatasan, dan menjaga martabat relasi).
 
+**Penguji dan tanggal uji:** —
+
 | Dimensi Penilaian Publik | Skor (1-3) | Bukti Perilaku & Catatan Masukan dari Pengamat |
 |--------------------------|------------|------------------------------------------------|
-| **1. Kejernihan Esensi**  
-*(Apakah makna inti tersampaikan dengan benar tanpa distorsi?)* | | |
-| **2. Kemerdekaan Audien**  
-*(Apakah bebas dari kesan menakut-nakuti atau memaksa?)* | | |
-| **3. Kelenturan Analogi**  
-*(Apakah analogi yang dipakai relevan dengan dunia publik?)* | | |
-| **4. Kejujuran Batas**  
-*(Apakah risiko/keterbatasan solusi disampaikan terbuka?)* | | |
+| **1. Kejernihan Esensi** *(Apakah makna inti tersampaikan dengan benar tanpa distorsi?)* | — | — |
+| **2. Kemerdekaan Audien** *(Apakah bebas dari kesan menakut-nakuti atau memaksa?)* | — | — |
+| **3. Kelenturan Analogi** *(Apakah analogi yang dipakai relevan dengan dunia publik?)* | — | — |
+| **4. Kejujuran Batas** *(Apakah risiko/keterbatasan solusi disampaikan terbuka?)* | — | — |
+
+**Pertanyaan pemeriksa makna yang saya ajukan ke penguji:** "Setelah membaca/mendengar ini, apa satu hal yang menurutmu paling penting?" Jawaban yang sesuai makna inti: angka di visual harus bisa dicek ke paper, dan AI bukan sumber angka.
 
 ### **Rekomendasi Perbaikan untuk Putaran Kedua:**
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
+> — *(diisi dari masukan penguji)*
+
+---
+
+### **Pernyataan Penggunaan AI secara Bertanggung Jawab (AI Transparency Statement)**
+*   **Apakah AI digunakan?** Ya. AI generatif membantu menyusun draf Format A–D dari paper TAIDA, slide 5 menit, dan Case C-V01 yang sudah ada.
+*   **Pemeriksaan:** setiap angka (3 dari 4 responden, 33,8% dan 21,8%, 12 angka diverifikasi, 5 dari 5 uji pembaca, sekitar 25 menit) saya cocokkan ke paper TAIDA dan Case C-V01. Jumlah kata Format A dan C dihitung ulang.
+*   **Yang tetap keputusan saya:** batasan mana yang wajib tampil di setiap format, dan pilihan untuk tidak memakai klaim "pasti akurat".
